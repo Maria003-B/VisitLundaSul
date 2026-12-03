@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#f9bc45", "background": "#051329", "on-secondary-container": "#392600", "secondary": "#f9bc45", "inverse-primary": "#006a61", "on-secondary": "#422d00", "on-tertiary-fixed-variant": "#39475f", "surface-variant": "#28354c", "on-primary": "#003732", "primary-container": "#35d6c5", "on-secondary-fixed": "#271900", "tertiary-fixed-dim": "#b8c7e4", "primary-fixed-dim": "#3fdccb", "on-error-container": "#ffdad6", "primary-fixed": "#64f9e7", "tertiary-container": "#b2c1de", "secondary-fixed": "#ffdea8", "surface-bright": "#2c3951", "surface-container-low": "#0d1c32", "on-background": "#d6e3ff", "on-tertiary-fixed": "#0c1c32", "secondary-container": "#bc8708", "outline": "#859491", "on-primary-fixed-variant": "#005049", "surface-tint": "#3fdccb", "on-surface-variant": "#bacac6", "surface-container-lowest": "#010e24", "on-tertiary-container": "#414f67", "on-primary-container": "#005951", "primary": "#5df3e1", "error": "#ffb4ab", "on-error": "#690005", "surface-container-highest": "#28354c", "surface-dim": "#051329", "on-primary-fixed": "#00201c", "inverse-on-surface": "#233148", "tertiary-fixed": "#d5e3ff", "tertiary": "#ceddfa", "error-container": "#93000a", "surface-container-high": "#1d2a41", "surface-container": "#122036", "on-secondary-fixed-variant": "#5e4200", "inverse-surface": "#d6e3ff", "outline-variant": "#3c4a47", "on-surface": "#d6e3ff", "surface": "#051329", "on-tertiary": "#223148" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-2xl": "4rem", "space-md": "1rem", "margin-tablet": "2.5rem", "space-sm": "0.5rem", "space-3xl": "6rem", "gutter": "1.5rem", "margin": "1rem", "space-lg": "1.5rem", "margin-desktop": "5rem", "gutter-desktop": "2rem", "space-xl": "2.5rem" }, "fontFamily": { "title-md": [ "Inter" ], "body-lg": [ "Inter" ], "label-caps": [ "Inter" ], "headline-md": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "body-md": [ "Inter" ], "display-hero-mobile": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "body-sm": [ "Inter" ], "headline-lg-mobile": [ "Playfair Display" ], "display-hero": [ "Playfair Display" ], "button-text": [ "Inter" ] }, "fontSize": { "title-md": [ "18px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "36px", "fontWeight": "500" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "display-hero-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "36px", "fontWeight": "600" } ], "display-hero": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "button-text": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg" data-path="inicio" href="#"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface tracking-tight uppercase">VisitLundaSul</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase -mt-0.5 tracking-widest">Governo Provincial</span></div></a></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="inicio" href="#">Início</a><a aria-current="page" class="px-3.5 py-2 transition-colors duration-200 bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm" data-path="explorar" href="#">Explorar</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="investir" href="#">Investir</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="empresas" href="#">Empresas</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="noticias-e-agenda" href="#">Notícias e Agenda</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="galeria-multimedia" href="#">Galeria Multimédia</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md shrink-0"><div class="flex items-center p-0.5 rounded-full bg-surface-container-high/80"><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary shadow-sm transition-all" type="button">PT</button><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" type="button">EN</button></div><button aria-label="Pesquisar directório e serviços" class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed hover:text-on-secondary transition-all shadow-[0_4px_16px_rgba(245,185,66,0.25)]" data-path="explorar" href="#">Descubra a Lunda Sul</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- SECTION 1: EDITORIAL HEADER & FILTER BAR -->
+<section class="relative w-full pt-space-xl pb-space-2xl px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop overflow-hidden">
+<!-- Ambient Luminous Glow Backgrounds -->
+<div class="absolute -top-32 -left-20 w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none"></div>
+<div class="absolute top-1/2 -right-32 w-[30rem] h-[30rem] rounded-full bg-secondary/10 blur-[140px] pointer-events-none"></div>
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg relative z-10">
+<!-- Breadcrumb & Kicker -->
+<div class="flex items-center gap-space-xs font-label-caps text-label-caps tracking-widest text-primary uppercase">
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>Guia Oficial Lunda Sul</span>
+<span class="text-outline-variant">/</span>
+<span class="text-secondary">Guia Completo de Destinos</span>
+</div>
+<!-- Main Heading & Narrative Block -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight leading-tight">
+            Explorar a Lunda Sul: <span class="italic font-normal text-secondary">Natureza Viva</span> e Tradição Ancestral
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+            Conheça os 4 municípios históricos da província — Saurimo, Dala, Cacolo e Muconda —, suas quedas de água cristalinas, trilhos selvagens e a incomparável herança cultural do secular povo Chokwe.
+          </p>
+</div>
+<div class="lg:col-span-4 flex lg:justify-end items-center gap-space-md">
+<div class="flex items-center gap-space-sm p-space-sm bg-surface-container rounded-xl shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">4 Municípios</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">24+ Roteiros Catalogados</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Filter Bar -->
+<div class="pt-space-md">
+<div class="flex items-center gap-space-xs overflow-x-auto pb-2 scrollbar-none" id="destinations-filter-group">
+<button class="px-5 py-2.5 rounded-full font-button-text text-button-text whitespace-nowrap transition-all duration-200 bg-secondary text-on-secondary shadow-md hover:bg-secondary-fixed" type="button">
+            Todos os Destinos
+          </button>
+<button class="px-5 py-2.5 rounded-full font-button-text text-button-text whitespace-nowrap transition-all duration-200 bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface" type="button">
+            Municípios
+          </button>
+<button class="px-5 py-2.5 rounded-full font-button-text text-button-text whitespace-nowrap transition-all duration-200 bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface" type="button">
+            Quedas de Água &amp; Rios
+          </button>
+<button class="px-5 py-2.5 rounded-full font-button-text text-button-text whitespace-nowrap transition-all duration-200 bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface" type="button">
+            Residências &amp; Sítios Culturais
+          </button>
+<button class="px-5 py-2.5 rounded-full font-button-text text-button-text whitespace-nowrap transition-all duration-200 bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface" type="button">
+            Natureza &amp; Ecoturismo
+          </button>
+<button class="px-5 py-2.5 rounded-full font-button-text text-button-text whitespace-nowrap transition-all duration-200 bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface" type="button">
+            Gastronomia &amp; Roteiros
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: OS 4 MUNICÍPIOS DA LUNDA SUL (Vertical Cards 3:4 Grid) -->
+<section class="w-full py-space-2xl px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-xl">
+<!-- Section Kicker & Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Divisão Territorial Oficial</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">
+            Os 4 Municípios Soberanos
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Cada região guarda uma identidade singular — da efervescência diamantífera da capital à imponência fluvial e florestas virgens preservadas.
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Território total:</span>
+<span class="font-title-md text-title-md text-secondary">77.637 km²</span>
+</div>
+</div>
+<!-- 4 Vertical Cards Grid (Strict 3:4 Vertical Aspect Ratio) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- Card 1: Saurimo -->
+<article class="group relative flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl">
+<!-- Strict Vertical Photo (3:4) -->
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Vertical aerial photograph of Saurimo city skyline at golden hour with cathedral tower, diamond hub infrastructure, modern avenues lined with tropical trees, deep navy sky with warm golden sun rays, crisp luxury travel photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-_3KQQXxN3ZSbFuty-jwZ7CSxQtxfSQuBT82N0J7AJE3PEKf_RkTFN3wHN1z4GdS2AG1wew9IxmB679s4gOza7PTRt3s2X9BQn_N_toGGAZX8jwiJ-94jS5g6hQt0H-7mEFw3Eik9NLp2Auhu-kDrfgwy-Nt02MxShsVexXWz238rTNCJJh4G6bNfGuRa5Y4_QYJZZGLIi9oWeOPnz-3tPK0cGqYXU-tjkkrXbAs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<!-- Badges -->
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-secondary uppercase">
+                Sede Provincial
+              </span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">diamond</span>
+</span>
+</div>
+<!-- In-Photo Metric Overlay -->
+<div class="absolute bottom-4 left-4 right-4 flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary">location_city</span>
+<span class="font-label-caps text-label-caps text-on-surface tracking-wider">Centro Institucional</span>
+</div>
+</div>
+<!-- Content Body -->
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                Saurimo — A Capital Vibrante
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                O coração administrativo e económico da província. Ponto de partida ideal com excelentes hotéis, centros culturais, o pólo de lapidação e acesso às quedas do Chicapa.
+              </p>
+</div>
+<!-- Metadata List -->
+<div class="pt-space-xs flex flex-col gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">group</span> População</span>
+<span class="font-semibold text-on-surface">~500.000</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">flight_takeoff</span> Aeroporto</span>
+<span class="font-semibold text-on-surface">Deolinda Rodrigues</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">thermostat</span> Clima</span>
+<span class="font-semibold text-on-surface">Tropical Húmido</span>
+</div>
+</div>
+<!-- CTA -->
+<a class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg font-button-text text-button-text bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface transition-all" data-path="explorar-saurimo" href="#">
+<span>Explorar Saurimo</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 2: Dala -->
+<article class="group relative flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl">
+<!-- Strict Vertical Photo (3:4) -->
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Vertical dramatic portrait shot of Cascata do Dala waterfall with immense cascading water rushing over ancient stone cliff face, framed by lush emerald green jungle canopy, mist reflecting golden afternoon light, fine art nature photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR4A-LLctvAc90O4zFLfuIwa_a5pPTYfFY1ho72UoMSvtwgN4VEvUZTniut6zcF849E64kOF2-JkFy4AC-JSbAUd1BnC8GhuO3b46qKjEPXrfKcc32c6gimTTNYQKSPGdfYe5l6AXRsv3Db4-f_0lcMYEQKAQNtziUYSShS8B7WcAWgxXMutNkTqwFaTeK7gT53ewlogi-FbrNzicFonHn4CTfkhbia_6fNMAomns"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-primary uppercase">
+                Destino Célebre
+              </span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">water_drop</span>
+</span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary">landscape</span>
+<span class="font-label-caps text-label-caps text-on-surface tracking-wider">Cataratas Monumentais</span>
+</div>
+</div>
+<!-- Content Body -->
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                Dala — A Jóia das Quedas
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Famoso pelas suas impressionantes cataratas e pontes suspensas, o município do Dala oferece as paisagens naturais mais dramáticas e fotogénicas de toda a região leste.
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">distance</span> De Saurimo</span>
+<span class="font-semibold text-on-surface">160 km (EN180)</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">kayaking</span> Bacia Hidrográfica</span>
+<span class="font-semibold text-on-surface">Rio Chiumbe</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">hiking</span> Destaque</span>
+<span class="font-semibold text-on-surface">Turismo de Aventura</span>
+</div>
+</div>
+<a class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg font-button-text text-button-text bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface transition-all" data-path="explorar-dala" href="#">
+<span>Explorar Dala</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 3: Cacolo -->
+<article class="group relative flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl">
+<!-- Strict Vertical Photo (3:4) -->
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Vertical photograph of dense mist rolling through ancient tall virgin tropical forest of Cacolo Angola, emerald ferns, ancient timber trees, sunbeams piercing through dense canopy foliage, ethereal serene botanical atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-TSfeRBv1nVJJHR19qY-2dpCNuO_1gNJU4GetxLerMsQL6ZVUFbUybFZoFORgzMZ-4ZvR3DYSsVnbefClHTHCrtevGckzrE3mI6F7-sAv5p9EWgxlcT8enoAfLJe6weV36dv2aFE5sIQAyO2y5bRlTtnz1ut9Z4zvfReJXFFbNNsAhLDTddpPj2yYFF73WQcSyXgt6k-r16v1hqqMZwFcHbHUlPeA2pycNX3Cx70"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-primary uppercase">
+                Santuário Ecológico
+              </span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">forest</span>
+</span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary">park</span>
+<span class="font-label-caps text-label-caps text-on-surface tracking-wider">Florestas Sagradas</span>
+</div>
+</div>
+<!-- Content Body -->
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                Cacolo — Biodiversidade Pura
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Guardião da Reserva Florestal do Cacolo e de rios prístinos. Um santuário de ar puro, botânica rara, madeiras nobres e trilhos para turismo de natureza sustentável.
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">altitude</span> Altitude Média</span>
+<span class="font-semibold text-on-surface">1.100 m</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">waves</span> Rio Principal</span>
+<span class="font-semibold text-on-surface">Rio Cuilo</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">eco</span> Vocaciomento</span>
+<span class="font-semibold text-on-surface">Ecoturismo Botânico</span>
+</div>
+</div>
+<a class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg font-button-text text-button-text bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface transition-all" data-path="explorar-cacolo" href="#">
+<span>Explorar Cacolo</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 4: Muconda -->
+<article class="group relative flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl">
+<!-- Strict Vertical Photo (3:4) -->
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Vertical golden sunset photo over a vast calm lake in Muconda Lunda Sul, traditional wooden dugout canoes silhouettes with fishermen casting nets, reeds and wild water lilies in foreground, dramatic peaceful African twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMUCptl13Hmd4OK0cAobHLWSLASPfu1hV40JVrlrEug0pAoThN_uYGkO7mD5xk-aJvRBCGx2cYiPrv-9Pq2n3W0bQ9c9o-auqpLY3ukbgkr9rTthjaXOBrXpZqFtwF1Zmm0ZhfkoX9OoHI8B1YJH7zKIrd4wuAjSR6T2m9u2zYqqIXIL5JKiDke5-bR-0LjvKoDGjB5MWVM8GmDa2WPL8UDY0semJ7n_j_L--Jduc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-secondary uppercase">
+                Herança Tradicional
+              </span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">sailing</span>
+</span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary">water</span>
+<span class="font-label-caps text-label-caps text-on-surface tracking-wider">Lagos e Tradição</span>
+</div>
+</div>
+<!-- Content Body -->
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                Muconda — Raízes &amp; Tranquilidade
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Terra de comunidades acolhedoras, lagoas serenas e agricultura familiar rica. Destaca-se pelo artesanato local autêntico e pela contemplação pacífica da savana.
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">map</span> Localização</span>
+<span class="font-semibold text-on-surface">Fronteira com a RDC</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">brush</span> Artesanato</span>
+<span class="font-semibold text-on-surface">Cestaria &amp; Cerâmica</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low px-2.5 rounded-lg">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">diversity_1</span> Perfil</span>
+<span class="font-semibold text-on-surface">Turismo Comunitário</span>
+</div>
+</div>
+<a class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg font-button-text text-button-text bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface transition-all" data-path="explorar-muconda" href="#">
+<span>Explorar Muconda</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- SECTION 3: PONTOS TURÍSTICOS E EXPERIÊNCIAS NATURAIS (4 Vertical Editorial Cards) -->
+<section class="w-full py-space-3xl px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop relative overflow-hidden">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-2xl">
+<!-- Headline & Curated Intro -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Experiências Emblemáticas</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+            Atracções Imperdíveis da Província
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Dos estrondosos desfiladeiros fluviais aos recantos de preservação artística dos mestres entalhadores Chokwe.
+          </p>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-3 py-1.5 rounded-full font-label-caps text-label-caps bg-surface-container-high text-primary">
+            Roteiros Guiados Disponíveis
+          </span>
+</div>
+</div>
+<!-- Vertical Cards Grid (Strict 3:4 or 4:5 Verticality) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- Experience 1: Chicapa -->
+<div class="group relative flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vertical dynamic landscape shot of Cataratas do Chicapa rapids and waterfalls with wooden observation walkways and viewing platform, tourists in lifejackets boarding motorized river safari boat, turquoise water foam, bright equatorial sun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEogvxnyqTeOjtU8wHZ8FSNE_wR6HR3vCO6r4PzAgVgXcJDKvW-XDZSHYF98AGx8uwsFU7oCwAI3Ra6V6r30I6LwXTEBrd-WKDLHs02zgPNWNL7E8fdy-ptkK9OpzYrjaXtJn7tw04M3i1Hxv7IiMdjFLxmt63aXA_eBeYJXuXgF5xMqDYeqGoihPfrS3RTEPNR-gKg_VwvT39K1YIoGaoVDYIGzrtE3rMayzIHaE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<span class="absolute top-4 left-4 px-3 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-primary">
+              Saurimo • Rio Chicapa
+            </span>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-surface">
+<span class="font-label-caps text-label-caps bg-secondary/20 text-secondary px-2 py-0.5 rounded">Passeios Náuticos</span>
+<span class="material-symbols-outlined text-primary text-[20px]">directions_boat</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">
+                Cataratas do Chicapa
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Miradouros panorâmicos com passarelas de observação, áreas para piqueniques familiares e passeios de barco guiados por monitores locais experientes.
+              </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">schedule</span> 15 min do Centro
+              </span>
+<span class="font-label-caps text-label-caps text-primary uppercase font-semibold">Visita Guiada</span>
+</div>
+</div>
+</div>
+<!-- Experience 2: Reserva do Cuilo -->
+<div class="group relative flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vertical intimate shot of an eco-trekker hiking along the dense Cuilo river forest trail with indigenous guide pointing toward rare tropical hornbill bird in canopy, exotic wild purple orchids blooming on tree trunk, dappled jungle sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXf4nWAlGt0ezDwVO8xNET7FTvlvd8UXmDfqtEcvQ2kiBnns5ONbxMtWtuUUo5qLGXK1S8jQQWd24H93puBMxIcBImQMvAA1oCH1Q7YADRW7GWVZbWH91RyAkMa72CP5YwhDbSEwKboNie5oM-2f3YrJJd1hDPVNAWFjrlgOTHk8pLsfaMBDlBHADQ1x6Q6Iqr0tve3qJfzitweUkEvzTwhZM79V_dSAzme7MGa3A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<span class="absolute top-4 left-4 px-3 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-primary">
+              Cacolo • Reserva Cuilo
+            </span>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-surface">
+<span class="font-label-caps text-label-caps bg-primary/20 text-primary px-2 py-0.5 rounded">Observação de Aves</span>
+<span class="material-symbols-outlined text-primary text-[20px]">flutter_dash</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">
+                Reserva Florestal e Trilhos do Cuilo
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Caminhadas ecológicas imersivas conduzidas por biólogos e rastreadores florestais para observação de macacos, orquídeas selvagens e aves endémicas.
+              </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">hiking</span> 4 Trilhos Oficiais
+              </span>
+<span class="font-label-caps text-label-caps text-primary uppercase font-semibold">Ecoturismo</span>
+</div>
+</div>
+</div>
+<!-- Experience 3: Rio Chiumbe Bridge & Viewpoint -->
+<div class="group relative flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vertical dramatic composition of historical steel suspension bridge spanning wide granite canyon over roaring Rio Chiumbe river in Dala, surrounded by majestic sheer rock walls and lush green rainforest under dramatic cloudscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUK7uQ53F17wRKCeAMqQ4hrXUcFwMBb11NbMH_A8W-WtfQZM2eeWjbA5F2DFQPa6hfBF2bVsYYQ-UNEb0ei8gN-qX5jBB7dZx5pbfKKH_Evo0zkhW_46qrcyoE5rSL1vl3r7R4D8lmCf8vrm8sQf-nWeMD0wB6ZLZnYE_pKDBUJqFUzQSoswbGw0TkQfKuRlu82EJQBJmt6xVfLB11GEgY789QJxEoRjod-0_5Vao"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<span class="absolute top-4 left-4 px-3 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-primary">
+              Dala • Rio Chiumbe
+            </span>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-surface">
+<span class="font-label-caps text-label-caps bg-secondary/20 text-secondary px-2 py-0.5 rounded">Património Histórico</span>
+<span class="material-symbols-outlined text-primary text-[20px]">photo_camera</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">
+                Miradouro e Ponte Histórica de Chiumbe
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Ponto panorâmico icónico e vertiginoso que entrelaça a história das pontes fluviais à beleza agreste e indomada do vale rochoso.
+              </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">visibility</span> Vista 360°
+              </span>
+<span class="font-label-caps text-label-caps text-primary uppercase font-semibold">Fotografia</span>
+</div>
+</div>
+</div>
+<!-- Experience 4: Centro Cultural e Artesanato Chokwe -->
+<div class="group relative flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vertical close-up cultural photograph inside museum gallery, master Chokwe elder craftsman carving intricate Cikungu royal wood mask with chisels, surrounded by ancient sand ideograms and Sona geometric patterns under museum spot lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRdP97meC0WJ3oHFbjHz7rj4BemthyQ3oDwWp993Qd0-UVQjUJaENd4INPjsoGBo9CwzVglGpsfchYxfZQFHmehQiCTPeoJwYdhXNH0Kty31y3KPgvqGPBVU7VF_rVElLFenmLA7I3QV6DOOmHpiJ1p6H5FhjkdUee51poAFRW5Qz12p_CBuG7NjdaWzIDBMNHykNsThNRk5fKaGBZn4-MvnFahXqCS_anavDlPp4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<span class="absolute top-4 left-4 px-3 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-secondary">
+              Saurimo • Museu Central
+            </span>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-surface">
+<span class="font-label-caps text-label-caps bg-secondary/20 text-secondary px-2 py-0.5 rounded">Herança Imaterial</span>
+<span class="material-symbols-outlined text-primary text-[20px]">palette</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">
+                Museu &amp; Artesanato Chokwe
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Exposição de máscaras rituais Mwana Pwo e Cikungu, colecções de instrumentos tradicionais e demonstrações ao vivo da lendária geometria Sona.
+              </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">auto_stories</span> Ter a Dom
+              </span>
+<span class="font-label-caps text-label-caps text-primary uppercase font-semibold">Cultura Viva</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: DICAS PRÁTICAS PARA O VISITANTE & MAPA CTA -->
+<section class="w-full py-space-3xl px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-2xl">
+<!-- Informative Pillar Panel in Slate Blue -->
+<div class="bg-surface-container rounded-2xl p-6 sm:p-space-xl lg:p-space-2xl shadow-xl flex flex-col gap-space-xl relative overflow-hidden">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Informações Essenciais</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">
+            Planeie a Sua Viagem à Lunda Sul
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+            Tudo o que o turista e visitante institucional precisa de saber para uma experiência segura, enriquecedora e memorável.
+          </p>
+</div>
+<!-- 3 Columns Breakdown -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Column 1: Como Chegar -->
+<div class="bg-surface-container-high p-space-lg rounded-xl flex flex-col gap-space-sm shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">flight</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">
+              Como Chegar
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Voos regulares Luanda — Saurimo operados pela companhia nacional <strong>TAAG</strong> (Aeroporto Deolinda Rodrigues). Conexões rodoviárias estruturadas pelas estradas nacionais EN180 e EN230 ligando a província à Lunda Norte e ao Moxico.
+            </p>
+<div class="pt-2 mt-auto">
+<span class="font-label-caps text-label-caps text-primary uppercase">Duração voo: 1h15 de Luanda</span>
+</div>
+</div>
+<!-- Column 2: Melhor Época -->
+<div class="bg-surface-container-high p-space-lg rounded-xl flex flex-col gap-space-sm shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">wb_sunny</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">
+              Melhor Época para Visitar
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              A <strong>Estação do Cacimbo</strong> (estamos secos entre Maio e Setembro) proporciona céus límpidos, temperaturas amenas (18°C – 26°C) e excelentes condições para passeios ecológicos, trilhos ribeirinhos e fotografia de cataratas com óptima visibilidade.
+            </p>
+<div class="pt-2 mt-auto">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Período ideal: Maio a Setembro</span>
+</div>
+</div>
+<!-- Column 3: Hospitalidade & Guias -->
+<div class="bg-surface-container-high p-space-lg rounded-xl flex flex-col gap-space-sm shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">verified_user</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">
+              Hospitalidade &amp; Guias Credenciados
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Recomendamos a contratação exclusiva de <strong>guias certificados</strong> pelo Gabinete Provincial da Cultura e Turismo. Hotéis de padrão executivo em Saurimo oferecem serviço de transfer seguro e agendamento prévio de visitas às reservas.
+            </p>
+<div class="pt-2 mt-auto">
+<span class="font-label-caps text-label-caps text-primary uppercase">Linha Apoio: (+244) 252 220 100</span>
+</div>
+</div>
+</div>
+<!-- Download Banner CTA inside the Panel -->
+<div class="bg-surface-container-highest p-space-lg rounded-xl flex flex-col lg:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center text-on-secondary shrink-0 shadow-lg">
+<span class="material-symbols-outlined text-[32px]">map</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-md text-title-md text-on-surface">
+                Descarregar Mapa Turístico Oficial da Província
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Edição 2025 de alta resolução com coordenadas GPS, rede rodoviária, pontos de apoio médico e atrações catalogadas (PDF • 14 MB).
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full lg:w-auto shrink-0">
+<a class="w-full lg:w-auto inline-flex items-center justify-center gap-space-xs px-6 py-3 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed shadow-lg hover:shadow-secondary/20 transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>Descarregar Mapa Oficial (PDF)</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple micro-interaction for destination filter tabs
+  document.addEventListener('DOMContentLoaded', () => {
+    const filterContainer = document.getElementById('destinations-filter-group');
+    if (!filterContainer) return;
+    const buttons = filterContainer.querySelectorAll('button');
+    
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => {
+          b.className = 'px-5 py-2.5 rounded-full font-button-text text-button-text whitespace-nowrap transition-all duration-200 bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface';
+        });
+        btn.className = 'px-5 py-2.5 rounded-full font-button-text text-button-text whitespace-nowrap transition-all duration-200 bg-secondary text-on-secondary shadow-md hover:bg-secondary-fixed';
+      });
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface mt-space-3xl"><div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-space-3xl pb-space-2xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><span class="font-title-md text-title-md text-on-surface uppercase tracking-tight">VisitLundaSul</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Portal Institucional e Oficial de Promoção Turística, Dinamização Cultural e Captação de Investimento Privado do Governo Provincial da Lunda Sul, República de Angola.</p><div class="flex items-center gap-space-sm pt-space-xs"><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/10 text-primary uppercase">Saurimo Capital</span><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary/10 text-secondary uppercase">Terra dos Diamantes</span></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Municípios</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary transition-colors cursor-pointer">Saurimo</li><li class="hover:text-primary transition-colors cursor-pointer">Dala</li><li class="hover:text-primary transition-colors cursor-pointer">Cacolo</li><li class="hover:text-primary transition-colors cursor-pointer">Muconda</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Guias &amp; Investimento</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-secondary transition-colors cursor-pointer">Guia do Investidor 2025</li><li class="hover:text-secondary transition-colors cursor-pointer">Balcão Único BUE Saurimo</li><li class="hover:text-secondary transition-colors cursor-pointer">Roteiros Culturais Chokwe</li><li class="hover:text-secondary transition-colors cursor-pointer">Directório de Hospitalidade</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Contactos Oficiais</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">location_on</span>Palácio do Governo Provincial, Saurimo, Angola</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">call</span>Linha do Turista: (+244) 252 220 100</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">mail</span>invest@lundasul.gov.ao</p></div></div></div><div class="mt-space-2xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant/80"><p>© 2025 República de Angola - Governo Provincial da Lunda Sul. Todos os direitos reservados.</p><div class="flex items-center gap-space-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Termos de Uso</span><span class="hover:text-on-surface transition-colors cursor-pointer">Política de Privacidade</span><span class="hover:text-on-surface transition-colors cursor-pointer">Acessibilidade</span></div></div></div></footer></body></html>

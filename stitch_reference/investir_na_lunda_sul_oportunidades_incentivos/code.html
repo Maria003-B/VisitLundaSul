@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#f9bc45", "background": "#051329", "on-secondary-container": "#392600", "secondary": "#f9bc45", "inverse-primary": "#006a61", "on-secondary": "#422d00", "on-tertiary-fixed-variant": "#39475f", "surface-variant": "#28354c", "on-primary": "#003732", "primary-container": "#35d6c5", "on-secondary-fixed": "#271900", "tertiary-fixed-dim": "#b8c7e4", "primary-fixed-dim": "#3fdccb", "on-error-container": "#ffdad6", "primary-fixed": "#64f9e7", "tertiary-container": "#b2c1de", "secondary-fixed": "#ffdea8", "surface-bright": "#2c3951", "surface-container-low": "#0d1c32", "on-background": "#d6e3ff", "on-tertiary-fixed": "#0c1c32", "secondary-container": "#bc8708", "outline": "#859491", "on-primary-fixed-variant": "#005049", "surface-tint": "#3fdccb", "on-surface-variant": "#bacac6", "surface-container-lowest": "#010e24", "on-tertiary-container": "#414f67", "on-primary-container": "#005951", "primary": "#5df3e1", "error": "#ffb4ab", "on-error": "#690005", "surface-container-highest": "#28354c", "surface-dim": "#051329", "on-primary-fixed": "#00201c", "inverse-on-surface": "#233148", "tertiary-fixed": "#d5e3ff", "tertiary": "#ceddfa", "error-container": "#93000a", "surface-container-high": "#1d2a41", "surface-container": "#122036", "on-secondary-fixed-variant": "#5e4200", "inverse-surface": "#d6e3ff", "outline-variant": "#3c4a47", "on-surface": "#d6e3ff", "surface": "#051329", "on-tertiary": "#223148" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-2xl": "4rem", "space-md": "1rem", "margin-tablet": "2.5rem", "space-sm": "0.5rem", "space-3xl": "6rem", "gutter": "1.5rem", "margin": "1rem", "space-lg": "1.5rem", "margin-desktop": "5rem", "gutter-desktop": "2rem", "space-xl": "2.5rem" }, "fontFamily": { "title-md": [ "Inter" ], "body-lg": [ "Inter" ], "label-caps": [ "Inter" ], "headline-md": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "body-md": [ "Inter" ], "display-hero-mobile": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "body-sm": [ "Inter" ], "headline-lg-mobile": [ "Playfair Display" ], "display-hero": [ "Playfair Display" ], "button-text": [ "Inter" ] }, "fontSize": { "title-md": [ "18px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "36px", "fontWeight": "500" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "display-hero-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "36px", "fontWeight": "600" } ], "display-hero": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "button-text": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg" data-path="inicio" href="#"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface tracking-tight uppercase">VisitLundaSul</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase -mt-0.5 tracking-widest">Governo Provincial</span></div></a></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="inicio" href="#">Início</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="explorar" href="#">Explorar</a><a aria-current="page" class="px-3.5 py-2 transition-colors duration-200 bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm" data-path="investir" href="#">Investir</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="empresas" href="#">Empresas</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="noticias-e-agenda" href="#">Notícias e Agenda</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="galeria-multimedia" href="#">Galeria Multimédia</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md shrink-0"><div class="flex items-center p-0.5 rounded-full bg-surface-container-high/80"><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary shadow-sm transition-all" type="button">PT</button><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" type="button">EN</button></div><button aria-label="Pesquisar directório e serviços" class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed hover:text-on-secondary transition-all shadow-[0_4px_16px_rgba(245,185,66,0.25)]" data-path="explorar" href="#">Descubra a Lunda Sul</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO DO INVESTIDOR & KPI DOSSIER -->
+<section class="relative w-full overflow-hidden bg-surface-container-lowest">
+<!-- Atmospheric Ambient Elements -->
+<div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary/10 blur-[120px] pointer-events-none"></div>
+<div class="absolute top-1/2 -right-32 w-[30rem] h-[30rem] rounded-full bg-secondary/10 blur-[150px] pointer-events-none"></div>
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-space-2xl pb-space-3xl relative z-10">
+<!-- Top Sovereign Ribbon & Breadcrumb Meta -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-xl">
+<div class="flex items-center gap-space-xs font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+          Gabinete de Desenvolvimento Económico · Governo Provincial
+        </div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface-variant">
+<span class="inline-flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+            Enquadramento Legal AIPEX Zona D
+          </span>
+<span class="text-outline-variant">•</span>
+<span>Saurimo · Lunda Sul</span>
+</div>
+</div>
+<!-- Main Editorial Headline Stack -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-end pb-space-2xl">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest px-3 py-1.5 rounded-full bg-surface-container-high w-fit">
+            Oportunidades de Investimento Privado &amp; Parcerias Público-Privadas
+          </span>
+<h1 class="font-headline-lg text-headline-lg lg:font-display-hero lg:text-display-hero text-on-surface tracking-tight leading-[1.08]">
+            Investir na Lunda Sul: <br class="hidden sm:inline"/>
+<span class="italic text-secondary font-headline-lg lg:font-display-hero">O Novo Horizonte</span> Económico de Angola.
+          </h1>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            Com recursos minerais superlativos, solos férteis, potencial hídrico e a proximidade privilegiada ao Corredor do Lobito e à RDC, a Lunda Sul assegura soberania jurídica, estabilidade e incentivos fiscais de escala internacional.
+          </p>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<a class="inline-flex items-center gap-space-xs px-5 py-3 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-all shadow-[0_4px_20px_rgba(249,188,69,0.25)]" href="#manifestacao">
+<span>Submeter Projeto de Investimento</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-4 py-3 rounded-xl font-button-text text-button-text bg-surface-container-high text-on-surface hover:bg-surface-variant transition-colors" href="#incentivos">
+<span class="material-symbols-outlined text-[18px] text-primary">download</span>
+<span>Regime Fiscal</span>
+</a>
+</div>
+</div>
+</div>
+<!-- 4 Compact Key Metric Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Metric 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between gap-space-md shadow-lg group hover:bg-surface-container-high transition-all">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[28px]">payments</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase bg-secondary/10 px-2 py-0.5 rounded">CapEx 2024-2027</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">+US$ 1.2B</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Investimento em infraestruturas industriais, energia hídrica e minas em curso.</p>
+</div>
+<div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-4/5"></div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between gap-space-md shadow-lg group hover:bg-surface-container-high transition-all">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-[28px]">diamond</span>
+<span class="font-label-caps text-label-caps text-primary uppercase bg-primary/10 px-2 py-0.5 rounded">Cluster de Lapidação</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">Polo Diamantífero</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Saurimo Hub com infraestrutura energética contínua, aduaneira e telecomunicações.</p>
+</div>
+<div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-full"></div>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between gap-space-md shadow-lg group hover:bg-surface-container-high transition-all">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[28px]">percent</span>
+<span class="font-label-caps text-label-caps text-primary uppercase bg-primary/10 px-2 py-0.5 rounded">AIPEX Zona D</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">Isenções Fiscais</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Redução de até 80% no Imposto Industrial e direitos alfandegários por até 15 anos.</p>
+</div>
+<div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-3/4"></div>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between gap-space-md shadow-lg group hover:bg-surface-container-high transition-all">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-[28px]">currency_exchange</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase bg-secondary/10 px-2 py-0.5 rounded">Soberania de Capital</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">100% Repatriamento</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Garantia legal de transferência de dividendos e capitais investidos para o exterior.</p>
+</div>
+<div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-full"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: OS 5 SECTORES ESTRATÉGICOS (Vertical Aspect Visual Cards) -->
+<section class="w-full bg-surface py-space-3xl">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-2xl">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Vetores de Crescimento</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">5 Sectores Prioritários de Investimento</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            A Lunda Sul combina um ecossistema produtivo consolidado com frentes de expansão inexploradas. Conheça as oportunidades com projetos piloto prontos para implantação.
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Eixo Provincial</span>
+<div class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-caps text-label-caps uppercase">
+            Saurimo • Dala • Cacolo • Muconda
+          </div>
+</div>
+</div>
+<!-- 5 Vertical Sector Cards Grid (3:4 aspect ratio imagery) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-gutter">
+<!-- Sector 1: Turismo e Hotelaria -->
+<div class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+<!-- Aspect Ratio 3:4 Vertical Image -->
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern luxury eco-lodge situated on the banks of the Chicapa River in Lunda Sul, Angola. Architectural timber and slate decks overlooking misty tropical river waters, sunset warm golden lighting mixed with deep navy evening tones, refined African boutique hospitality style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXzQWbnkggRnC3ShJsSyGpdi4zYVAVTUy7o1HU9_BN1jRlSfIusPJDpO0Pc1mw-HAk2-Ygn0BIJs8_h29gsQWUU3yNnrk-VTf8T4QbecWBjlfgkZpV5VxBN40XdY1EzHMbTOv4wC8pLwfOtAIh_DWfUx9TXDquH6v6oDm6eZ15gKv5UUDkdm8O_msYQQP_4l8w2gjMwo5s3utPAXgON6ZM0DKayhartuUHIqob9uk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-secondary font-label-caps text-label-caps uppercase tracking-wider">
+                Hospitalidade
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold drop-shadow-md">Turismo e Hotelaria</span>
+</div>
+</div>
+<!-- Details -->
+<div class="p-space-md flex flex-col justify-between flex-1 gap-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Oportunidades para construção de hotéis executivos corporativos em Saurimo, eco-resorts sustentáveis nas quedas de água do Dala e infraestruturas para congressos e turismo cultural Chokwe.
+            </p>
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified_user</span> Incentivo AIPEX
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Isenção aduaneira em equipamentos e redução de IR até 10 anos.</span>
+</div>
+</div>
+</div>
+<!-- Sector 2: Agricultura e Agroindústria -->
+<div class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Vast fertile agricultural plains in eastern Angola, deep red soil with lush green cereal crops and modern center-pivot irrigation systems under dramatic African afternoon skies. Golden hour lighting casting amber tones over organized tractor tracks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8n2sjAuQJQOLc3CMHa9bpNF_40jyJQoV8urzQ7ThETJnC2D7NSU9IpXsltjTa4uhW2PuGOwJrUeVxY5zydXV7ctzBb2qwpLzbvmz1pT6UJiIdrhxQ03x4boevO9xaLyOQHki77LAkP_VeSbnRy5wLYACie-KuroBA3feV62L_zB4cvgszrpm7_SkfQgu0gDndxIOGknG3PIJ2xQVB8yK765434x4Y4guNMYLrRvk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary font-label-caps text-label-caps uppercase tracking-wider">
+                Agronegócio
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold drop-shadow-md">Agricultura &amp; Agroindústria</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col justify-between flex-1 gap-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Mais de 500.000 hectares de terras aráveis com bacias hidrográficas perenes. Cultivo e transformação industrial de mandioca, milho, soja, arroz e pomares de citrinos tropicais de alto rendimento.
+            </p>
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified_user</span> Vantagem Operacional
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Concessões de terra desburocratizadas e linhas de crédito BDA/PAC.</span>
+</div>
+</div>
+</div>
+<!-- Sector 3: Recursos Minerais e Cadeias de Valor -->
+<div class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High-tech diamond cutting and laser evaluation facility in Saurimo Diamond Development Hub. African gemologists and engineers in precision uniforms working with high-grade optical microscopes and rough diamond specimens under cool clean laboratory lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlsKv2hqCxOM74yHcU23B_fqPtXy_NjLd6NXWw3zRYIhj1Z8FPSWlbQtvc6KbTRktEhGepRyUMAay-5-G0eoYzgPFcvy5un5HwQ7CCxmJ0njzS80YDD4VFl2BcTtqSsHsN7dlps87fROAUafzK0mxkZvebVE9Zd6xJsgT8-peAfz8z01ia_N70rJO9WW0VsnyC7Tlpbe6yiXvverLgCCwROqHwtIRZ5Veny6EdkPw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-secondary font-label-caps text-label-caps uppercase tracking-wider">
+                Mineração de Valor
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold drop-shadow-md">Mineração &amp; Lapidação</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col justify-between flex-1 gap-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Berço das maiores jazidas kimberlíticas do planeta (Catoca e Luele). Atração direta para fábricas de lapidação, serviços especializados de perfuração e valorização mineral no Polo de Saurimo.
+            </p>
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified_user</span> Hub Especial
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Polo de Saurimo: segurança 24/7, energia garantida e regime aduaneiro rápido.</span>
+</div>
+</div>
+</div>
+<!-- Sector 4: Infra-estruturas e Logística -->
+<div class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern paved logistics corridor in eastern Angola connecting to the Lobito Railway corridor. Freight trucks on smooth asphalt bridge crossing a scenic river basin with solar-powered illumination towers during twilight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZsd2cEycOE1kU9mv5UoDUU3tMwYZDHWjO9OMj0Ww-1R4CInI-jUxMQ5bPBz4Sd7Vxb8sR6jbOwdIcHlruHIsR3PekX9VJk7sDr0D7PZ2uj9KSDjLmkcm50bsedqRGMYxaZ2f2Y4OgR-5whhyRBEdDntm6jabELU6dU7Z7eVTCO16s4OrP9YBjY1u_taP7pYK86UJfosIle2XfT57rMmmf17hr4BDVtK8lKGcgKf4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary font-label-caps text-label-caps uppercase tracking-wider">
+                Conectividade
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold drop-shadow-md">Infraestruturas &amp; Logística</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col justify-between flex-1 gap-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Conectividade rodoferroviária estratégica ligando o leste angolano ao Corredor do Lobito e aos mercados de exportação da RDC (Katanga). Plataformas de cadeia de frio, armazéns alfandegados e frotas de carga.
+            </p>
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified_user</span> Modelo PPP
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Contratos de concessão com garantias soberanas de longo curso.</span>
+</div>
+</div>
+</div>
+<!-- Sector 5: Tecnologia e Inovação -->
+<div class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-xl hover:-translate-y-1.5 transition-all duration-300 group">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Young Angolan computer scientists, engineers, and digital innovators in a sleek technology academy and telecommunications operations center in Saurimo. High-definition control dashboards, fiber optic cable monitors, modern glass architectural interior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpllamj8_p3GEHTzERa7jTFCc_a2gE9bsa6XC5b-Fq1ysbvqLSIdGiPmjz12g5Sb7oUmxVrTVFdQfipu1flMFADjn-4TSS9kC8__vasp-5kJEpUpPCo10Gtp_L6YPC08mm9Oysy5ihiRiVLpem847n5FVZ4rIFBEBReidrgVaFylDz3AmAs-DjHXj2ZkNd9dnZbns9_D32ZikEDJvg0jEM97EfkZYw3gzmHnAF84A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary font-label-caps text-label-caps uppercase tracking-wider">
+                Futuro Digital
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold drop-shadow-md">Tecnologia &amp; Inovação</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col justify-between flex-1 gap-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Expansão de centros de dados, infraestrutura de telemedicina regional, micro-redes de energia solar fotovoltaica e incubadoras para capacitação de talento técnico angolano.
+            </p>
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified_user</span> Regime Inovação
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Tarifa zero na importação de servidores, telecomunicações e software especializado.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: QUADRO DE INCENTIVOS FISCAIS AIPEX (Regime Zona D) -->
+<section class="w-full bg-surface-container-lowest py-space-3xl" id="incentivos">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop">
+<div class="p-space-xl lg:p-space-2xl rounded-2xl bg-surface-container flex flex-col gap-space-xl shadow-2xl relative overflow-hidden">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/10 text-secondary w-fit font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[16px]">account_balance</span>
+              Lei do Investimento Privado · República de Angola
+            </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Quadro Soberano de Incentivos Fiscais (Zona D)</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Por ser classificada na Zona D de desenvolvimento territorial prioritário, a Província da Lunda Sul oferece o patamar mais elevado de benefícios tributários e cambiais de Angola.
+            </p>
+</div>
+<div class="shrink-0 flex items-center gap-space-sm">
+<div class="px-4 py-3 rounded-xl bg-surface-container-high text-center">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Até 80%</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Redução Tributária</span>
+</div>
+<div class="px-4 py-3 rounded-xl bg-surface-container-high text-center">
+<span class="font-headline-sm text-headline-sm text-secondary font-semibold">15 Anos</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Duração dos Benefícios</span>
+</div>
+</div>
+</div>
+<!-- Matrix Table of Incentives -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Benefit 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container-high flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">receipt_long</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Imposto Industrial (IR)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Redução de até 80% da taxa de tributação ordinária sobre o lucro tributável por um período ininterrupto de até 15 anos para novas unidades fabris e agroindustriais.
+              </p>
+</div>
+<div class="pt-space-xs font-label-caps text-label-caps text-primary uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> Regime Contratual AIPEX
+            </div>
+</div>
+<!-- Benefit 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container-high flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">local_shipping</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Isenção de Direitos Aduaneiros</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Isenção total de direitos e taxas alfandegárias na importação de bens de capital, máquinas, tratores, tecnologia e matérias-primas industriais não disponíveis localmente.
+              </p>
+</div>
+<div class="pt-space-xs font-label-caps text-label-caps text-secondary uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> Desembaraço em Saurimo
+            </div>
+</div>
+<!-- Benefit 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container-high flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">badge</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Mobilidade de Peritos &amp; Vistos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Canal expresso institucional para tramitação de vistos de trabalho e autorizações de residência para quadros técnicos e quadros superiores internacionais dos investidores.
+              </p>
+</div>
+<div class="pt-space-xs font-label-caps text-label-caps text-primary uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> Balcão Rápido BUE / SME
+            </div>
+</div>
+</div>
+<!-- Institutional Note -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-lowest">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">info</span>
+<span class="font-body-sm text-body-sm text-on-surface">Projetos estruturantes superiores a <strong>US$ 10 Milhões</strong> podem negociar condições personalizadas em Conselho de Ministros.</span>
+</div>
+<button class="shrink-0 font-button-text text-button-text text-primary hover:text-primary-fixed underline transition-colors" type="button">
+            Consultar Lei N.º 10/18
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: FORMULÁRIO INSTITUCIONAL DE MANIFESTAÇÃO DE INTERESSE -->
+<section class="w-full bg-surface py-space-3xl relative" id="manifestacao">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left Column: Context & Support Dossier -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Canal Oficial Direto</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">
+              Gabinete de Apoio ao Investidor da Província da Lunda Sul
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Submeta a sua manifestação de interesse ou projeto de viabilidade preliminar. A nossa equipa técnica de acompanhamento institucional garante resposta formal e agendamento de reuniões técnicas em até <strong>72 horas úteis</strong>.
+            </p>
+</div>
+<!-- Feature List -->
+<div class="flex flex-col gap-space-md pt-space-xs">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div>
+<span class="font-title-md text-title-md text-on-surface font-semibold block">Acompanhamento BUE &amp; AIPEX</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tramitação unificada para licenciamento ambiental, títulos fundiários e registo comercial.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary/10 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[18px]">security</span>
+</div>
+<div>
+<span class="font-title-md text-title-md text-on-surface font-semibold block">Garantia de Sigilo Industrial</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Todos os dados submetidos são salvaguardados sob estrita confidencialidade pelo Governo Provincial.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">domain</span>
+</div>
+<div>
+<span class="font-title-md text-title-md text-on-surface font-semibold block">Facilitação de Missões Empresariais</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Apoio logístico em terra para missões técnicas aos municípios de Saurimo, Dala, Cacolo e Muconda.</span>
+</div>
+</div>
+</div>
+<!-- Direct Contacts Card -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-sm mt-space-sm">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Gabinete Técnico Permanente</span>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+              Palácio do Governo Provincial, Saurimo, Lunda Sul
+            </div>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">mail</span>
+              invest@lundasul.gov.ao · dpe@lundasul.gov.ao
+            </div>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">phone</span>
+              (+244) 252 220 144 / (+244) 938 120 400
+            </div>
+</div>
+</div>
+<!-- Right Column: Investment Form Panel -->
+<div class="lg:col-span-7 bg-surface-container rounded-2xl p-space-lg sm:p-space-xl shadow-2xl relative">
+<div class="flex flex-col gap-space-sm pb-space-md">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Protocolo de Registo Pré-AIPEX</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Registo de Manifestação de Interesse</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Preencha os dados institucionais para abertura do dossier de avaliação.</p>
+</div>
+<form class="flex flex-col gap-space-md" id="investForm" onsubmit="event.preventDefault(); document.getElementById('formSuccess').classList.remove('hidden'); document.getElementById('investForm').classList.add('opacity-40', 'pointer-events-none');">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<!-- Full Name -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider" for="investor_name">
+                  Nome Completo / Representante Legal *
+                </label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="investor_name" placeholder="Ex: Dr. Manuel dos Santos" required="" type="text"/>
+</div>
+<!-- Company / Fund Name -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider" for="investor_org">
+                  Empresa / Consórcio / Fundo de Investimento *
+                </label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="investor_org" placeholder="Ex: Atlantic Minerals &amp; Energy Ltd" required="" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<!-- Professional Email -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider" for="investor_email">
+                  Email Profissional / Corporativo *
+                </label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="investor_email" placeholder="invest@empresa.com" required="" type="email"/>
+</div>
+<!-- WhatsApp / Phone with country code -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider" for="investor_phone">
+                  Telefone / WhatsApp (Com Indicativo) *
+                </label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="investor_phone" placeholder="+244 923 000 000" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<!-- Sector Selector -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider" for="investor_sector">
+                  Sector Estratégico de Interesse *
+                </label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary transition-all appearance-none cursor-pointer" id="investor_sector" required="">
+<option disabled="" selected="" value="">Selecione um sector</option>
+<option value="turismo">Turismo e Hotelaria</option>
+<option value="agricultura">Agricultura e Agroindústria</option>
+<option value="mineracao">Recursos Minerais e Cadeias de Valor</option>
+<option value="logistica">Infra-estruturas e Logística</option>
+<option value="tecnologia">Tecnologia e Inovação</option>
+<option value="outro">Outro Sector Não Listado</option>
+</select>
+</div>
+<!-- Capital Band -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider" for="investor_amount">
+                  Montante Previsto de Investimento *
+                </label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary transition-all appearance-none cursor-pointer" id="investor_amount" required="">
+<option disabled="" selected="" value="">Selecione a faixa de CapEx</option>
+<option value="low">&lt; US$ 500.000</option>
+<option value="mid">US$ 500.000 – US$ 2.000.000</option>
+<option value="high">US$ 2.000.000 – US$ 10.000.000</option>
+<option value="mega">&gt; US$ 10.000.000 (Regime Estruturante)</option>
+</select>
+</div>
+</div>
+<!-- Municipality -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider" for="investor_muni">
+                Município Preferencial de Implantação
+              </label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary transition-all appearance-none cursor-pointer" id="investor_muni">
+<option selected="" value="indiferente">Indiferente / Requer Recomendação Técnica Governamental</option>
+<option value="saurimo">Saurimo (Capital Económica &amp; Polo Diamantífero)</option>
+<option value="dala">Dala (Turismo &amp; Grande Potencial Hidroelétrico)</option>
+<option value="cacolo">Cacolo (Terras Aráveis &amp; Corredor de Escoamento)</option>
+<option value="muconda">Muconda (Fronteira com RDC &amp; Agro-pecuária)</option>
+</select>
+</div>
+<!-- Brief Project Description -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider" for="investor_desc">
+                Breve Descrição do Projeto &amp; Necessidades Estratégicas *
+              </label>
+<textarea class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="investor_desc" placeholder="Descreva o escopo, cronograma estimado de implantação, necessidade de concessão de terras ou incentivos aduaneiros específicos..." required="" rows="4"></textarea>
+</div>
+<!-- Consent & Confidentiality Check -->
+<div class="flex items-start gap-space-xs pt-space-xs">
+<input class="mt-1 rounded bg-surface-container-low accent-secondary h-4 w-4 cursor-pointer" id="investor_consent" required="" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface-variant" for="investor_consent">
+                Declaro a veracidade das informações e autorizo o tratamento dos dados pelo Gabinete de Apoio ao Investidor do Governo Provincial da Lunda Sul, nos termos da Lei de Proteção de Dados e Legislação do Investimento Privado da República de Angola.
+              </label>
+</div>
+<!-- Submit Button -->
+<button class="w-full py-4 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-all duration-200 flex items-center justify-center gap-space-xs shadow-[0_4px_24px_rgba(249,188,69,0.3)] mt-space-sm" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Submeter Manifestação de Interesse</span>
+</button>
+<!-- Confidentiality Micro-Note -->
+<p class="font-label-caps text-label-caps text-on-surface-variant text-center tracking-wider pt-space-xs">
+              CONFIDENCIALIDADE ASSEGURADA · PROTOCOLO GOVERNAMENTAL OFICIAL · DIRECÇÃO PROVINCIAL DE DESENVOLVIMENTO ECONÓMICO INTEGRADO
+            </p>
+</form>
+<!-- Success State Notice (Hidden by default, triggered by submission) -->
+<div class="hidden absolute inset-0 bg-surface-container/95 backdrop-blur-md rounded-2xl flex flex-col items-center justify-center p-space-xl text-center gap-space-md z-20" id="formSuccess">
+<div class="w-16 h-16 rounded-full bg-secondary/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[36px]">task_alt</span>
+</div>
+<div class="flex flex-col gap-1 max-w-md">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Protocolo Submetido com Sucesso</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Manifestação Registada no Sistema</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                O seu dossier institucional foi atribuído à comissão técnica de acolhimento. Um gestor de investimento da Província entrará em contacto via e-mail e telefone para os passos de homologação.
+              </p>
+</div>
+<button class="px-6 py-2.5 rounded-lg bg-surface-container-high text-on-surface font-button-text text-button-text hover:bg-surface-variant transition-colors" onclick="document.getElementById('formSuccess').classList.add('hidden'); document.getElementById('investForm').classList.remove('opacity-40', 'pointer-events-none'); document.getElementById('investForm').reset();" type="button">
+              Nova Submissão
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-lowest text-on-surface mt-space-3xl"><div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-space-3xl pb-space-2xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><span class="font-title-md text-title-md text-on-surface uppercase tracking-tight">VisitLundaSul</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Portal Institucional e Oficial de Promoção Turística, Dinamização Cultural e Captação de Investimento Privado do Governo Provincial da Lunda Sul, República de Angola.</p><div class="flex items-center gap-space-sm pt-space-xs"><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/10 text-primary uppercase">Saurimo Capital</span><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary/10 text-secondary uppercase">Terra dos Diamantes</span></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Municípios</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary transition-colors cursor-pointer">Saurimo</li><li class="hover:text-primary transition-colors cursor-pointer">Dala</li><li class="hover:text-primary transition-colors cursor-pointer">Cacolo</li><li class="hover:text-primary transition-colors cursor-pointer">Muconda</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Guias &amp; Investimento</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-secondary transition-colors cursor-pointer">Guia do Investidor 2025</li><li class="hover:text-secondary transition-colors cursor-pointer">Balcão Único BUE Saurimo</li><li class="hover:text-secondary transition-colors cursor-pointer">Roteiros Culturais Chokwe</li><li class="hover:text-secondary transition-colors cursor-pointer">Directório de Hospitalidade</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Contactos Oficiais</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">location_on</span>Palácio do Governo Provincial, Saurimo, Angola</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">call</span>Linha do Turista: (+244) 252 220 100</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">mail</span>invest@lundasul.gov.ao</p></div></div></div><div class="mt-space-2xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant/80"><p>© 2025 República de Angola - Governo Provincial da Lunda Sul. Todos os direitos reservados.</p><div class="flex items-center gap-space-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Termos de Uso</span><span class="hover:text-on-surface transition-colors cursor-pointer">Política de Privacidade</span><span class="hover:text-on-surface transition-colors cursor-pointer">Acessibilidade</span></div></div></div></footer></body></html>

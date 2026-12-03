@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#f9bc45", "background": "#051329", "on-secondary-container": "#392600", "secondary": "#f9bc45", "inverse-primary": "#006a61", "on-secondary": "#422d00", "on-tertiary-fixed-variant": "#39475f", "surface-variant": "#28354c", "on-primary": "#003732", "primary-container": "#35d6c5", "on-secondary-fixed": "#271900", "tertiary-fixed-dim": "#b8c7e4", "primary-fixed-dim": "#3fdccb", "on-error-container": "#ffdad6", "primary-fixed": "#64f9e7", "tertiary-container": "#b2c1de", "secondary-fixed": "#ffdea8", "surface-bright": "#2c3951", "surface-container-low": "#0d1c32", "on-background": "#d6e3ff", "on-tertiary-fixed": "#0c1c32", "secondary-container": "#bc8708", "outline": "#859491", "on-primary-fixed-variant": "#005049", "surface-tint": "#3fdccb", "on-surface-variant": "#bacac6", "surface-container-lowest": "#010e24", "on-tertiary-container": "#414f67", "on-primary-container": "#005951", "primary": "#5df3e1", "error": "#ffb4ab", "on-error": "#690005", "surface-container-highest": "#28354c", "surface-dim": "#051329", "on-primary-fixed": "#00201c", "inverse-on-surface": "#233148", "tertiary-fixed": "#d5e3ff", "tertiary": "#ceddfa", "error-container": "#93000a", "surface-container-high": "#1d2a41", "surface-container": "#122036", "on-secondary-fixed-variant": "#5e4200", "inverse-surface": "#d6e3ff", "outline-variant": "#3c4a47", "on-surface": "#d6e3ff", "surface": "#051329", "on-tertiary": "#223148" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-2xl": "4rem", "space-md": "1rem", "margin-tablet": "2.5rem", "space-sm": "0.5rem", "space-3xl": "6rem", "gutter": "1.5rem", "margin": "1rem", "space-lg": "1.5rem", "margin-desktop": "5rem", "gutter-desktop": "2rem", "space-xl": "2.5rem" }, "fontFamily": { "title-md": [ "Inter" ], "body-lg": [ "Inter" ], "label-caps": [ "Inter" ], "headline-md": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "body-md": [ "Inter" ], "display-hero-mobile": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "body-sm": [ "Inter" ], "headline-lg-mobile": [ "Playfair Display" ], "display-hero": [ "Playfair Display" ], "button-text": [ "Inter" ] }, "fontSize": { "title-md": [ "18px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "36px", "fontWeight": "500" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "display-hero-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "36px", "fontWeight": "600" } ], "display-hero": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "button-text": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg" data-path="inicio" href="#"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface tracking-tight uppercase">VisitLundaSul</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase -mt-0.5 tracking-widest">Governo Provincial</span></div></a></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="inicio" href="#">Início</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="explorar" href="#">Explorar</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="investir" href="#">Investir</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="empresas" href="#">Empresas</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="noticias-e-agenda" href="#">Notícias e Agenda</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="galeria-multimedia" href="#">Galeria Multimédia</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md shrink-0"><div class="flex items-center p-0.5 rounded-full bg-surface-container-high/80"><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary shadow-sm transition-all" type="button">PT</button><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" type="button">EN</button></div><button aria-label="Pesquisar directório e serviços" class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed hover:text-on-secondary transition-all shadow-[0_4px_16px_rgba(245,185,66,0.25)]" data-path="explorar" href="#">Descubra a Lunda Sul</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- 1. HERO SECTION (100vh FULLSCREEN BLEED) -->
+<section class="relative w-full h-screen min-h-[700px] -mt-20 flex flex-col justify-between overflow-hidden bg-surface-container-lowest">
+<!-- Panorâmica de Fundo com Scrim Sofisticado -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-1000 scale-105" data-alt="Majestic panoramic aerial view of the Chicapa River cascades and surrounding verdant Angolan savannah plateaus in Lunda Sul at golden sunset. Lush tropical riverbanks, dramatic mist, and glowing amber sunlight reflecting on sweeping river bends, conveying cinematic luxury, sovereignty, and pristine natural expanse under a deep blue dusk sky." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCR3C3mJXyhmuRAvBVAOwDnZ6EhNUvl0h8QDvHoi1PYrQGrUjnKvfRMX4UaMHX6AIe-xk6l698q_ABy8U5Ffi6nTk_q0bEXfvyvxGMLbdYnWkySfj-LgPT5PYV3CEddbVGM7pNJ6Nxa1DEeHxPCZYtP_ekgQdiZX9UCXlCppucNJVfEprQNkksp7SvGSkcrerQcScp59z9eUFhGf3r_eUg1wNIJ3Be_BVdAVjNVfUQ')"></div>
+<!-- Scrim em camadas: Azul-marinho profundo (#010E24) a 80% e gradiente radial -->
+<div class="absolute inset-0 bg-surface-container-lowest/80 backdrop-blur-[2px]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/50 to-surface-container-lowest/90"></div>
+<div class="absolute -right-40 top-1/4 w-[600px] h-[600px] rounded-full bg-primary/10 blur-[130px] pointer-events-none"></div>
+<div class="absolute -left-40 bottom-10 w-[500px] h-[500px] rounded-full bg-secondary/10 blur-[120px] pointer-events-none"></div>
+<!-- Hero Content -->
+<div class="relative z-10 max-w-[1440px] w-full mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-32 sm:pt-40 flex flex-col justify-center flex-1">
+<div class="max-w-4xl flex flex-col items-start">
+<!-- Sovereign Crest Badge -->
+<div class="inline-flex items-center gap-space-xs px-3.5 py-1.5 rounded-full bg-primary/10 text-primary mb-space-lg shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-label-caps tracking-widest uppercase text-primary">Portal Oficial da Província da Lunda Sul • República de Angola</span>
+</div>
+<!-- Grand Title in Playfair Display -->
+<h1 class="font-display-hero text-display-hero sm:text-[68px] sm:leading-[76px] text-on-surface mb-space-md tracking-tight font-headline-lg">
+          Descubra a <span class="italic text-transparent bg-clip-text bg-gradient-to-r from-secondary via-secondary-fixed to-primary">Lunda Sul</span>
+</h1>
+<!-- Editorial Subtitle in Inter -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-space-xl leading-relaxed">
+          Uma terra de oportunidades, cultura milenar e belezas naturais incomparáveis no coração do leste angolano. Onde o prestígio da tradição Chokwe encontra o dinamismo do crescimento económico sustentável.
+        </p>
+<!-- Call to Actions -->
+<div class="flex flex-wrap items-center gap-space-md">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3.5 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary shadow-lg shadow-secondary/20 hover:bg-secondary-fixed transition-all duration-300 hover:translate-y-[-2px]" href="#destinos">
+<span>Explorar a Província</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3.5 rounded-xl font-button-text text-button-text text-primary bg-primary/10 hover:bg-primary/20 transition-all duration-300" href="#investimento">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+<span>Oportunidades de Investimento</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Quick Search / Filter Dock Bar at the Bottom -->
+<div class="relative z-10 w-full pb-8">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop">
+<div class="w-full bg-surface-container/95 backdrop-blur-xl rounded-2xl p-space-md shadow-2xl shadow-surface-container-lowest/80">
+<form class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-center" onsubmit="event.preventDefault();">
+<!-- Category Search Field -->
+<div class="md:col-span-5 flex items-center gap-space-sm bg-surface-container-lowest rounded-xl px-space-md py-3 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[22px]">explore</span>
+<div class="flex flex-col w-full min-w-0">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="search-category">O que procura?</label>
+<select class="bg-transparent font-body-sm text-body-sm text-on-surface focus:outline-none cursor-pointer w-full" id="search-category">
+<option class="bg-surface-container text-on-surface" value="todos">Todos os Serviços &amp; Atracções</option>
+<option class="bg-surface-container text-on-surface" value="destinos">Destinos Turísticos &amp; Ecoturismo</option>
+<option class="bg-surface-container text-on-surface" value="investimento">Investimento &amp; Oportunidades</option>
+<option class="bg-surface-container text-on-surface" value="empresas">Empresas &amp; Directório Comercial</option>
+<option class="bg-surface-container text-on-surface" value="eventos">Cultura, Agenda &amp; Eventos</option>
+</select>
+</div>
+</div>
+<!-- Municipality Dropdown -->
+<div class="md:col-span-4 flex items-center gap-space-sm bg-surface-container-lowest rounded-xl px-space-md py-3 text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[22px]">location_on</span>
+<div class="flex flex-col w-full min-w-0">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase" for="search-municipality">Município</label>
+<select class="bg-transparent font-body-sm text-body-sm text-on-surface focus:outline-none cursor-pointer w-full" id="search-municipality">
+<option class="bg-surface-container text-on-surface" value="todos">Todos os Municípios</option>
+<option class="bg-surface-container text-on-surface" value="saurimo">Saurimo (Capital)</option>
+<option class="bg-surface-container text-on-surface" value="dala">Dala</option>
+<option class="bg-surface-container text-on-surface" value="cacolo">Cacolo</option>
+<option class="bg-surface-container text-on-surface" value="muconda">Muconda</option>
+</select>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="md:col-span-3 flex items-center h-full">
+<button class="w-full h-full py-3.5 px-space-md rounded-xl font-button-text text-button-text bg-secondary hover:bg-secondary-fixed text-on-secondary flex items-center justify-center gap-space-xs transition-colors shadow-md" type="submit">
+<span class="material-symbols-outlined text-[20px]">search</span>
+<span>Pesquisar Directório</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Scroll Indicator Hint -->
+<div class="flex items-center justify-center gap-space-xs pt-4 text-on-surface-variant/70">
+<span class="material-symbols-outlined text-[18px] animate-bounce text-primary">keyboard_double_arrow_down</span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Deslize para descobrir a província</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. SECÇÃO: DESTINOS EM DESTAQUE (Cartões Verticais 3:4) -->
+<section class="w-full bg-surface-container-low py-space-3xl relative" id="destinos">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-2xl gap-space-md">
+<div>
+<div class="inline-flex items-center gap-space-xs text-primary font-label-caps text-label-caps tracking-widest uppercase mb-space-xs">
+<span>01 / NATUREZA &amp; ECOTURISMO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Destinos Inesquecíveis da Lunda Sul
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Explore rios caudalosos, cataratas exuberantes e refúgios ecológicos preservados através dos quatro municípios da província.
+        </p>
+</div>
+<!-- 4 Vertical Cards Grid (Aspect Ratio 3:4) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Card 1: Quedas do Chicapa -->
+<article class="group flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:translate-y-[-4px]">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Majestic vertical shot of the Chicapa river waterfalls in Saurimo, Angola. Powerful white cascading water crashing into turquoise natural pools surrounded by emerald rainforest vegetation and exposed dark granite boulders under warm sunny skies with dramatic spray mist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaVe6qmjFnZDe68utxoPnzVXW8kR-8KMau42Rg6xqYiAPVs1cR_XuYOVQHKNB3Was99k38rEfkAIPFgrDGcWo2qOerlxC5lKd850DVbf4_ZVl0P1z6I8I32h2uIHUDIe9vS8xgZM-llwcw5SvsbNJhUo-E-aj3mx5phmFSnTC5J70RW52MTVChscH5rtSzyWrmwfWbysBdeppd1sQHH5Ki5jMgAx_VXQBAxpZkaoA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-primary/20 backdrop-blur-md text-primary uppercase">Ecoturismo</span>
+</div>
+<div class="absolute bottom-3 left-4 flex items-center gap-1 text-secondary text-body-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Saurimo</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mb-space-xs">
+                Quedas do Rio Chicapa
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+                Quedas de água espetaculares, miradouros naturais e passeios fluviais cercados por vegetação intocada e biodiversidade exuberante.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs text-primary font-button-text text-button-text">
+<span>Ver Itinerário Fluvial</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Card 2: Rio Cuilo -->
+<article class="group flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:translate-y-[-4px]">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical ecological landscape of the Cuilo River and Forest Reserve in Cacolo, Lunda Sul. Dense tropical gallery forest framing a clear reflective river with native birds in flight, sunrays breaking through tall tree canopies, rich mosses and serene wilderness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8pL2G2P_D7OQ1BGv-odgcjkW79-gZokXIecMjraTCuSy59ABTSWV6UTCucQDnV4ahXquP43eLCd3KX__2PPnkcYGHBYccAT07IvMBH71Rj75ySXl478sMzhkANZjmbajPRmj5pGU2ven31RAJDkfz7jLiLo5TD8L1H7J4rIRrNVfxCFbrmC7KmjXZGPtaDbCAyv5JoQNdAPSlL3NONWF1eWYMj2jLpXBKG_Q-YjM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-primary/20 backdrop-blur-md text-primary uppercase">Aventura</span>
+</div>
+<div class="absolute bottom-3 left-4 flex items-center gap-1 text-secondary text-body-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Cacolo</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mb-space-xs">
+                Reserva Florestal e Rio Cuilo
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+                Santuário de biodiversidade tropical, trilhos ecológicos e observação de fauna nativa no coração verdejante do leste de Angola.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs text-primary font-button-text text-button-text">
+<span>Explorar Trilhos</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Card 3: Sítios do Dala -->
+<article class="group flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:translate-y-[-4px]">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical dramatic composition of ancient granite rock formations and panoramic scenic viewpoints in Dala, Lunda Sul. Vast vistas across the Cassai river basin, ancient geological stones, warm dusk light, and red soil pathways leading to majestic lookouts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlwCcif_yuAyawFApcqTNhTE3TgyOcA5oKVubBnNN1DmvI26mtKeWCccErRVezD8OW9X3YXnxYfQvASpHwyEUiFrcWMVnC5cHBGfIFnkRrsaV3q2r6PwV7uriyZYoYod0MprLJkP8PBP32HkeG9ci0kljoOBpOSa83d0eLaBHpt-otCeJBQkqO-ltkd8RXiYuYazgZtMCn_3G1qHzv4ntFCp_ptkta9VASoLxU28w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-secondary/20 backdrop-blur-md text-secondary uppercase">Património</span>
+</div>
+<div class="absolute bottom-3 left-4 flex items-center gap-1 text-secondary text-body-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Dala</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mb-space-xs">
+                Sítios Arqueológicos do Dala
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+                Formações rochosas ancestrais, miradouros com vistas panorâmicas sobre a bacia do Cassai e herança geográfica lendária.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs text-primary font-button-text text-button-text">
+<span>Descobrir Roteiro</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Card 4: Lagos de Muconda -->
+<article class="group flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:translate-y-[-4px]">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical serene photography of peaceful freshwater lakes and rolling savannah valleys in Muconda, Lunda Sul, Angola. Calm glassy water reflecting the golden hour sky, traditional wooden canoes on the shoreline, and tranquil distant plateau ridges." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjhMGoVy5zupzCuWZ1mlSlltL7YrGgfuHgK5C5gptwFT28U3LP1V1NwjbyDrfudcheQJXQabrKCBytAO7lvnazNkoVQhxna4B7utm887d0lAV952HSMISaCn5U2n6IwJzKj-yVStUpNYynQLX5Pbo9DOWg7wnh5ApT6l5JR8x9M9phsYRnOWaEJZVNDbHjL3Pv1vVJT2HnLc8QJBXu-sfmpLUEeLDlwjQ4tVOmsv8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-primary/20 backdrop-blur-md text-primary uppercase">Tranquilidade</span>
+</div>
+<div class="absolute bottom-3 left-4 flex items-center gap-1 text-secondary text-body-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Muconda</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mb-space-xs">
+                Lagos e Vales de Muconda
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+                Espelhos de água serenos ideais para pesca desportiva, refúgio de descanso e contemplação da savana verdejante do leste.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs text-primary font-button-text text-button-text">
+<span>Ver Detalhes</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 3. SECÇÃO: CULTURA E TRADIÇÕES (Cartões Verticais 2:3) -->
+<section class="w-full bg-surface-container-lowest py-space-3xl relative overflow-hidden">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop relative z-10">
+<!-- Section Header -->
+<div class="max-w-2xl mb-space-2xl">
+<div class="inline-flex items-center gap-space-xs text-secondary font-label-caps text-label-caps tracking-widest uppercase mb-space-xs">
+<span>02 / IDENTIDADE &amp; ANCESTRALIDADE</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+          O Berço da Arte e Tradição Chokwe
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          A Lunda Sul preserva um dos acervos etnográficos mais nobres e reverenciados do continente africano, transmitido com orgulho através de gerações de mestres entalhadores, músicos e sábios.
+        </p>
+</div>
+<!-- 3 Vertical Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Chokwe 1: Máscaras -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-xl group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[2/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical museum-grade photograph of an authentic Chokwe Mwana Pwo carved wooden mask from Lunda Sul Angola. Intricate braided raffia coiffure, symmetrical scarification patterns (cingelyengelye), brass studs, illuminated with directional soft museum spotlight against deep navy dark background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZvatHwLSAz6nyBzRiRd0jbEt_woGpPOyp_6MFGwSRs6-qlPKJdODIokzHjLtQ4JDC3_Jw6fuc3qWVDS5SCZF0InIH6gVO13qzPwQT2np3FzWN2Wb90Qee0bgrGM1aEaQ3QEth7C1rr9IG57CZFEozAjJFv-7Qm3TeRgUrEn8EZMscYQapYA4wOXO37qz2LjyNWFdvBReESuU3dz_dt0kjsQkihFRtKwA3geqGSr4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/10 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary font-bold uppercase shadow-sm">Arte Régia</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Escultura Chokwe</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors mt-1 mb-space-sm">
+                Máscaras Mwana Pwo e Cihongo
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Esculturas sagradas em madeira que celebram a sabedoria ancestral, a fertilidade e a dignidade soberana feminina e masculina na cosmovisão Chokwe.
+              </p>
+</div>
+<div class="pt-space-md">
+<a class="inline-flex items-center gap-space-xs font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors" href="#">
+<span>Conhecer o Significado Ritual</span>
+<span class="material-symbols-outlined text-[18px]">read_more</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Chokwe 2: Rituais Mukanda -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-xl group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[2/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical high-speed photograph of traditional Chokwe dancers performing at twilight in Lunda Sul. Performers wearing elaborate woven ceremonial attire, tall feathered headdresses, ngoma drum players in sync, warm campfire sparks glowing in the background, celebrating the sacred Mukanda heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrpyAjb7kAshckLthQ9tD9YxHVA4iN0cuzsQrhGKxe3RFmyMns_wj_A7zmeUcOudZVoUiJssmOeoN44NeftYSfZh9W9He6VraUE4sp5BjqyNjJPPuX_NLGLlEWw2SP8zYzpyrRlnfgects1d_X74xu_k5B6HmAklk6dK9vEPZbABWn4cS4FqjiKNS60tqPUkmHJagZ2Fk6qPlhtkr1K0ijDDbmZxqLRbRwfFl4-GQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/10 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-primary text-on-primary font-bold uppercase shadow-sm">Tradição Viva</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Expressão Sonora &amp; Rito</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors mt-1 mb-space-sm">
+                Rituais Mukanda e Danças Típicas
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Celebrações rítmicas com tambores ngoma, trajes cerimoniosos e cantos polifónicos preservados com reverência através dos tempos.
+              </p>
+</div>
+<div class="pt-space-md">
+<a class="inline-flex items-center gap-space-xs font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors" href="#">
+<span>Assistir Demonstrações Culturais</span>
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Chokwe 3: Tusona -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-xl group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[2/3] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical close-up artistic view of an Angolan Chokwe elder drawing intricate geometric Sona sand ideograms (Tusona) using two fingers and grid points in smooth red Kalahari sand. Warm rim lighting accentuating the continuous mathematical lines and sacred cultural wisdom." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN85KmwmMXBoTIAy74vKbnSsP-tzhnVQmdZg2-Z3qM4HtLIeMf6rr0P6w-sGyu74TGEcd-iQyVCddd-aXFnM12UKW4NKdP7bX-30NlF85BMJdkNpMri5r2TpsWOYHUkby-Au7Z1zg2HT2G4m39OI_sjNJFXCIIu-GzPbhxw2nv2vIkIfidGrxzuv5ITJBuGx5Z6YvLZm5b_k-eNNDEMgc1kRx4qe8Hf-aXmXiF6DE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/10 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary font-bold uppercase shadow-sm">Património Imaterial</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Filosofia &amp; Geometria</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors mt-1 mb-space-sm">
+                Geometria Sagrada dos Sonas
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Tradição milenar de escrita na areia (Tusona), classificada como tesouro intelectual, narrando provérbios, cosmologia e memória ancestral.
+              </p>
+</div>
+<div class="pt-space-md">
+<a class="inline-flex items-center gap-space-xs font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors" href="#">
+<span>Explorar os Ideogramas</span>
+<span class="material-symbols-outlined text-[18px]">history_edu</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 4. SECÇÃO: GASTRONOMIA TÍPICA DA LUNDA SUL (Cartões Verticais 3:4) -->
+<section class="w-full bg-surface-container-low py-space-3xl relative">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-2xl gap-space-md">
+<div>
+<div class="inline-flex items-center gap-space-xs text-primary font-label-caps text-label-caps tracking-widest uppercase mb-space-xs">
+<span>03 / SABORES AUTÊNTICOS</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Gastronomia Tradicional &amp; Ingredientes da Terra
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Pratos elaborados com ingredientes orgânicos locais, pescados frescos de rio e o saber culinário refinado das cozinhas tradicionais da província.
+        </p>
+</div>
+<!-- 3 Gastronomy Cards in Strict Vertical Format -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Gastronomia 1 -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical culinary photograph of authentic Angolan Calulu de Peixe de Rio served in a handcrafted clay bowl alongside steaming smooth funje de bombó (cassava porridge). Fresh okra, tender sweet potato leaves, red palm oil shimmer, garnished with hot peppers and herbs on a rustic dark wooden table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsqnGm3jpki9QImcISNSQZi5AfO8yuMCBV78rZ2up33oRB-F5_0qwzagZMcRNRFnM-Or6m5X-NcMW4N9GpLA19x0WBMQlqtasYS7euZZfGsjGgE37TEndR2G6eGeA81sMjEf2ZT__hj4sWwATa_HXYpEZWD7mzPCQ7Fz5dpv7uk0H19uo3j3COhdS985vU9PdurXpS8bUDwcVPPgFWrDGf4thPM9Cub56TKLcUYDY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 text-secondary uppercase font-semibold">Prato Emblemático</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Cozinha Fluvial</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mt-1 mb-space-xs">
+                Calulu de Peixe com Funje de Bombó
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Peixe fresco dos afluentes do Chicapa preparado com óleo de palma puro, quiabos frescos e rama de batata doce, servido com o autêntico funje da terra.
+              </p>
+</div>
+<div class="pt-space-md text-on-surface-variant font-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">restaurant</span>
+<span>Disponível nos restaurantes de Saurimo &amp; Dala</span>
+</div>
+</div>
+</article>
+<!-- Gastronomia 2 -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical food photography of traditional Kizaca prepared with smoked river fish and rich ground peanut paste (ginguba). Dark emerald cassava leaf stew cooked in traditional copper vessel with aromatic local spices, served with roasted plantains on slate platter in dark ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdJCuKowh6E43BkoSCTV-w3LWiZc_Xg3bsc3MSopVPw89jHzxj3rwmNxO7yEPKidLM1NBDuc_mYhoO34ycQu0iwV5MEUlxHi3pcW9UjYeGWqOX-pehqAUWUJpzSQ6scEACjYDqzsG8HS_4tIUZS1iYyBD7bcnhmlyT5iQYlZJn11dZakEGJwsRndfrcjbbQyPRbyAPWjCSvSKFxRztfBcWovlxBLGnRgVPOgZtRbM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 text-secondary uppercase font-semibold">Receita Secular</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Iguaria Regional</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mt-1 mb-space-xs">
+                Kizaca com Peixe Fumado e Amendoim
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Prato icónico de folhas tenras de mandioca piladas à mão, cozidas em pasta de ginguba artesanal e acompanhadas de peixe seco aromatizado no fumeiro.
+              </p>
+</div>
+<div class="pt-space-md text-on-surface-variant font-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">restaurant</span>
+<span>Especialidade de Cacolo e Muconda</span>
+</div>
+</div>
+</article>
+<!-- Gastronomia 3 -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical gourmet still-life photography of pure wild forest honey dripping from a wooden comb into a hand-carved stone jar, surrounded by wild wild berries and exotic tropical fruits native to the Lunda Sul Cuilo forests. Dark moody luxury lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5V_1kLT9gYRg36rG_VnI9QqZIXKhMG6r3ONGhbi6j2X4tEocrktbCG8UhdkIBi37tGKnn3EtwjLypI7Cyk-FP0VQcuBUhDL-G7lL7299RmUKDfWEiPlhiyFCXopONGI_qiKz728V82KhD-tcI2jRClv-ZkwyjGrkFeEcuCTYf0NiQp2necwFUzEFb-zZr8fhKB7AeMFuQ-k-EhQUQhVZlewRUwi4JNhWFWxmyiYY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 text-secondary uppercase font-semibold">100% Biológico</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase">Produtos Silvestres</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mt-1 mb-space-xs">
+                Mel Silvestre do Cuilo &amp; Frutas Nativas
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Doçura orgânica pura colhida sustentavelmente em colmeias ancestrais nas florestas do Cuilo, acompanhada de frutos silvestres da savana leste.
+              </p>
+</div>
+<div class="pt-space-md text-on-surface-variant font-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">eco</span>
+<span>Comércio Comunitário Certificado</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 5. SECÇÃO: OPORTUNIDADES DE INVESTIMENTO (Painel & Cartões Verticais) -->
+<section class="w-full bg-surface-container-lowest py-space-3xl relative" id="investimento">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop">
+<!-- Institutional Header with Gold Accent -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-2xl gap-space-md">
+<div>
+<div class="inline-flex items-center gap-space-xs text-secondary font-label-caps text-label-caps tracking-widest uppercase mb-space-xs">
+<span>04 / CRESCIMENTO ECONÓMICO &amp; DIVERSIFICAÇÃO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Investir na Lunda Sul: Potencial Ilimitado
+          </h2>
+</div>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-colors shadow-md shadow-secondary/10" href="#">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>Consulte o Guia do Investidor 2025</span>
+</a>
+</div>
+<!-- Economic Metrics Highline Bar -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md mb-space-2xl bg-surface-container p-space-lg rounded-2xl">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Polo Diamantífero</span>
+<span class="font-headline-md text-headline-md text-secondary font-bold mt-1">N.º 1</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">em lapidação e valor acrescentado</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Terras Aráveis</span>
+<span class="font-headline-md text-headline-md text-primary font-bold mt-1">+2.4M ha</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">com abundância hídrica contínua</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Incentivos Fiscais</span>
+<span class="font-headline-md text-headline-md text-secondary font-bold mt-1">Zona D</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">máximos benefícios tributários</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Energia Renovável</span>
+<span class="font-headline-md text-headline-md text-primary font-bold mt-1">100% Verde</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">matriz hidroelétrica Chicapa</span>
+</div>
+</div>
+<!-- 3 Key Pillars: Vertical Aspect Ratio Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Sector 1: Diamantes & Indústria -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-xl group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical high-tech industrial photograph of modern diamond cutting, polishing and sorting facilities at Saurimo Diamond Hub, Lunda Sul. High-precision laser equipment, master cutters examining brilliant cut gemstones under bright laboratory lights, state-of-the-art clean technology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHClzNE4vvTSyEZaKVB8Fd3pMA4K87Dn2z4V3m4wTS7JA6xrwNNv_T8uvbde0PM5dottNERd3rm9fUxMqsgePDZRloz6M11Lb-chdAru9JfyIPRrwftZZlbML1Tt4RWyX8cGss8Xd-spx7TS9gUqOdL_gKwVcR7xF7-zPAaSKpPnDP0aRLjWoamHOQMQ8q90id-Nxrf8ZKu8__f1MTGu6G54EyfhGJmXn1Le9OTNk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary font-bold uppercase shadow-sm">Recursos Minerais</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Indústria de Ponta</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors mt-1 mb-space-sm">
+                Polo Diamantífero de Saurimo
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Ecossistema industrial integrado com unidades de lapidação, centro de formação tecnológica e serviços especializados para investidores internacionais.
+              </p>
+</div>
+<div class="pt-space-md">
+<a class="inline-flex items-center gap-space-xs font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors" href="#">
+<span>Dossiê do Polo de Lapidação</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Sector 2: Agroindústria -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-xl group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical agricultural panorama in Lunda Sul high plateaus showing modern mechanized farming on fertile soils. Golden fields of grain and emerald green cassava crops under wide blue skies with automated irrigation systems and transport tractors, symbolizing food sovereignty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP_-QTAVWn_lKIs31gMrQYiDcoHzb--wmyzhhU8Lnk8bry93AncBSOEgDKieNQ2Buykd22fELxdp0OfhMTQQyg-aoIYbRbi2FOCItn5IBhdk14LcYp-y18RtXv2XCXDt2AjhR-V-YowdwtFTV_xkbHy_eNsXZ7IvzGghL1PvQ8JYQ5xsVLSBWk8VcPmxlR1M3CHC_95jAIpWKbb1CBSFqVbt0ZPSkFxcFUC4J3Xc0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-primary text-on-primary font-bold uppercase shadow-sm">Agricultura &amp; Pecuária</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wider">Planaltos Férteis</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mt-1 mb-space-sm">
+                Agroindústria em Expansão
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Vastas áreas aráveis com alta precipitação pluvial, ideais para cultivo mecanizado de soja, milho, arroz, mandioca e produção intensiva pecuária.
+              </p>
+</div>
+<div class="pt-space-md">
+<a class="inline-flex items-center gap-space-xs font-button-text text-button-text text-primary hover:text-primary-fixed transition-colors" href="#">
+<span>Plano Diretor Agrícola</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Sector 3: Turismo e Hotelaria -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-xl group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical architectural visualization of a sustainable luxury eco-resort nestled along the riverbanks in Lunda Sul Angola. Modern tropical wooden architecture, infinity pool overlooking mist-covered river valleys, solar panels, and sophisticated ambient warm lighting at dusk." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClUQeFWMj54nKZ4gDE6ewYd5Yk-TpJaq01iImuXSzTw1wlN4vcZFnG6eFJvuffPHYYIw9VvWrRydMjaQ4AM_1apHJD8bggZXnWVabzcSRoCO3zEA1PFfTJlzdzkM4Cwowrqqe-SVdpnomYiTEJvr9GJb5-p1loK8IilI08dqUdtr5nJwoRXt1S6BzFIbWLCUsC6C6eYph_VRuNAhQUKew_0b3ANRROZmdYnyMnufQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary font-bold uppercase shadow-sm">Hospitalidade</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Infraestrutura Turística</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors mt-1 mb-space-sm">
+                Hotelaria &amp; Rotas Ecológicas
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Incentivos prioritários do Governo Provincial para implantação de resorts ecológicos, unidades hoteleiras urbanas e centros de convenções em Saurimo.
+              </p>
+</div>
+<div class="pt-space-md">
+<a class="inline-flex items-center gap-space-xs font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors" href="#">
+<span>Oportunidades Hoteleiras</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 6. SECÇÃO: NOTÍCIAS E AGENDA EM DESTAQUE (Cartões Verticais 3:4) -->
+<section class="w-full bg-surface-container-low py-space-3xl relative">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-2xl gap-space-md">
+<div>
+<div class="inline-flex items-center gap-space-xs text-primary font-label-caps text-label-caps tracking-widest uppercase mb-space-xs">
+<span>05 / ATUALIDADE PROVINCIAL</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Notícias &amp; Agenda em Destaque
+          </h2>
+</div>
+<a class="inline-flex items-center gap-space-xs font-button-text text-button-text text-primary hover:text-primary-fixed transition-colors" href="#">
+<span>Ver todas as notícias e comunicados</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- 3 Vertical News Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Notícia 1 -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical photograph of an international economic and investment forum held in Saurimo, Lunda Sul. Sovereign Angolan government delegates, African trade representatives, and foreign investors sitting in an auditorium with digital displays, modern conference lighting and official state emblems." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs84LmMSyZwhOYoV1G9WKpnrtc94KYLC6KkZVkATvFUFJJze5zMGqWKY20CIY9VavDVz1WnkP-Nxc0fa_Zu5XQM8iG5LDhl2UQhHI5Yo7nPhP1XXvv8opQ7u4TFSGgnu076dxtH3NjRqw7b_yG2jGgyeIBK4P7z_7cxWTEsZKPDekD0ts6wHej9ApnHDUiiftfR9UO70_JPH9qTalyKO1pUz4oMc4NbOSHR8Sr8kM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-primary text-on-primary font-bold uppercase shadow-sm">Fórum 2025</span>
+</div>
+<div class="absolute bottom-3 left-4 flex items-center gap-2 text-primary font-body-sm">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>18 de Outubro de 2025</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mb-space-xs">
+                Abertura Oficial do Fórum Económico e Turístico Lunda Sul 2025 em Saurimo
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Governador Provincial reúne líderes empresariais globais para apresentação das garantias de investimento e parcerias público-privadas.
+              </p>
+</div>
+<div class="pt-space-md flex items-center gap-space-xs text-primary font-button-text text-button-text">
+<span>Ler Comunicado Completo</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Notícia 2 -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical festival scene of the Chokwe Cultural Fair in Dala, Lunda Sul. Outdoor celebration with traditional wooden pavilions, youth and elders playing marimbas and drums, colorful Angolan textiles, and international visitors photographing folk artists under clear skies." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4AlC6PUq4LDfLZaEGnCi38m77kM3UPL9cC9ckkqcBkJZDLpn9RY8Q7kBbimAjc60gRLW9VBhehTPKiKPKbLXiwzGO6TgcZTSwvCxhuqU64pYw8VDjjlvt3hyoyuFGT4t2OyvedK_Zz4GJNRQ0Yl4r_wSgtVMtb4w35I8PM6tWJLnWlGEx7hZj_OgZCHaX_BtHl7TdGOJhGLtcHVa2OcRxAKdIVttZ3zRTGxHi0GU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary font-bold uppercase shadow-sm">Cultura Viva</span>
+</div>
+<div class="absolute bottom-3 left-4 flex items-center gap-2 text-secondary font-body-sm">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>24 de Outubro de 2025</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors mb-space-xs">
+                Festival Provincial de Cultura Chokwe atrai visitantes nacionais e estrangeiros ao Dala
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Celebração imersiva de artes plásticas, oratória tradicional e gastronomia ancestral fortalece a rota cultural do leste angolano.
+              </p>
+</div>
+<div class="pt-space-md flex items-center gap-space-xs text-secondary font-button-text text-button-text">
+<span>Ver Galeria e Programa</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Notícia 3 -->
+<article class="flex flex-col bg-surface-container rounded-2xl overflow-hidden shadow-lg group hover:shadow-2xl transition-all duration-300">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vertical infrastructure construction photograph in Lunda Sul Angola. Heavy road grading machinery building a modern paved multi-lane asphalt highway connecting Saurimo, Cacolo, and Muconda, with Angolan engineers holding blueprints under sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6kkVfnfJO-eicskd1AvjdPqXZaurnFTJ98yKHSs4aWm3xQRvKiVzEtuVIFicCo8aOCOT_u7o5dvFOH0GmenJ74dP_3BG8Qmv-J9IBdDc0ZyWaXT7JLuzGYsKCzybiA60JhXKeJbZm_4Dc1xkmQjSndhNDsGGKfAk_swiXqd1n0Z3ELQQFFIpDMRBl20szC_odiRH6ri1kR_M8ssPwfuyaRSilSPcA4IAYicmU7gw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-caps text-label-caps bg-primary text-on-primary font-bold uppercase shadow-sm">Desenvolvimento</span>
+</div>
+<div class="absolute bottom-3 left-4 flex items-center gap-2 text-primary font-body-sm">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>02 de Novembro de 2025</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors mb-space-xs">
+                Novo Plano Diretor de Infraestruturas reforça conectividade rodoviária entre municípios
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Obras estratégicas de pavimentação facilitam o escoamento agrícola e o fluxo de turistas entre Saurimo, Cacolo, Dala e Muconda.
+              </p>
+</div>
+<div class="pt-space-md flex items-center gap-space-xs text-primary font-button-text text-button-text">
+<span>Aceder aos Detalhes da Obra</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. CHAMADA INSTITUCIONAL FINAL (Imersiva e Solene) -->
+<section class="w-full bg-surface-container-lowest py-space-3xl relative overflow-hidden">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop">
+<div class="relative bg-surface-container rounded-3xl p-8 sm:p-space-2xl overflow-hidden shadow-2xl">
+<!-- Ambient decorative backlights -->
+<div class="absolute -right-20 -top-20 w-96 h-96 rounded-full bg-secondary/10 blur-[90px] pointer-events-none"></div>
+<div class="absolute -left-20 -bottom-20 w-96 h-96 rounded-full bg-primary/10 blur-[90px] pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-space-xl">
+<div class="max-w-2xl">
+<div class="inline-flex items-center gap-space-xs px-3.5 py-1.5 rounded-full bg-secondary/10 text-secondary mb-space-md">
+<span class="material-symbols-outlined text-[18px]">hotel_class</span>
+<span class="font-label-caps text-label-caps tracking-widest uppercase font-semibold">Gabinete de Atendimento Provincial</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-md font-headline-md">
+              Descubra. Visite. Invista.
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              A Província da Lunda Sul acolhe investidores, turistas e investigadores de braços abertos. Solicite apoio direto à delegação provincial para agendamento de visitas oficiais, roteiros exclusivos e análise de projetos económicos prioritários.
+            </p>
+<div class="flex flex-wrap items-center gap-space-md mt-space-md text-on-surface-variant font-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Balcão Único BUE Saurimo</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Apoio Institucional Personalizado</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Guias Oficiais Multilíngues</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row lg:flex-col gap-space-md shrink-0">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-4 rounded-xl font-button-text text-button-text bg-secondary hover:bg-secondary-fixed text-on-secondary font-bold transition-all shadow-lg shadow-secondary/20 hover:translate-y-[-2px]" href="mailto:invest@lundasul.gov.ao">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span>Falar com o Gabinete do Investidor</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-4 rounded-xl font-button-text text-button-text text-primary bg-primary/10 hover:bg-primary/20 transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+<span>Baixar Guia Oficial (PDF)</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-lowest text-on-surface mt-space-3xl"><div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-space-3xl pb-space-2xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><span class="font-title-md text-title-md text-on-surface uppercase tracking-tight">VisitLundaSul</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Portal Institucional e Oficial de Promoção Turística, Dinamização Cultural e Captação de Investimento Privado do Governo Provincial da Lunda Sul, República de Angola.</p><div class="flex items-center gap-space-sm pt-space-xs"><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/10 text-primary uppercase">Saurimo Capital</span><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary/10 text-secondary uppercase">Terra dos Diamantes</span></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Municípios</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary transition-colors cursor-pointer">Saurimo</li><li class="hover:text-primary transition-colors cursor-pointer">Dala</li><li class="hover:text-primary transition-colors cursor-pointer">Cacolo</li><li class="hover:text-primary transition-colors cursor-pointer">Muconda</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Guias &amp; Investimento</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-secondary transition-colors cursor-pointer">Guia do Investidor 2025</li><li class="hover:text-secondary transition-colors cursor-pointer">Balcão Único BUE Saurimo</li><li class="hover:text-secondary transition-colors cursor-pointer">Roteiros Culturais Chokwe</li><li class="hover:text-secondary transition-colors cursor-pointer">Directório de Hospitalidade</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Contactos Oficiais</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">location_on</span>Palácio do Governo Provincial, Saurimo, Angola</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">call</span>Linha do Turista: (+244) 252 220 100</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">mail</span>invest@lundasul.gov.ao</p></div></div></div><div class="mt-space-2xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant/80"><p>© 2025 República de Angola - Governo Provincial da Lunda Sul. Todos os direitos reservados.</p><div class="flex items-center gap-space-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Termos de Uso</span><span class="hover:text-on-surface transition-colors cursor-pointer">Política de Privacidade</span><span class="hover:text-on-surface transition-colors cursor-pointer">Acessibilidade</span></div></div></div></footer></body></html>

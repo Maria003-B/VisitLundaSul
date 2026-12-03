@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#f9bc45", "background": "#051329", "on-secondary-container": "#392600", "secondary": "#f9bc45", "inverse-primary": "#006a61", "on-secondary": "#422d00", "on-tertiary-fixed-variant": "#39475f", "surface-variant": "#28354c", "on-primary": "#003732", "primary-container": "#35d6c5", "on-secondary-fixed": "#271900", "tertiary-fixed-dim": "#b8c7e4", "primary-fixed-dim": "#3fdccb", "on-error-container": "#ffdad6", "primary-fixed": "#64f9e7", "tertiary-container": "#b2c1de", "secondary-fixed": "#ffdea8", "surface-bright": "#2c3951", "surface-container-low": "#0d1c32", "on-background": "#d6e3ff", "on-tertiary-fixed": "#0c1c32", "secondary-container": "#bc8708", "outline": "#859491", "on-primary-fixed-variant": "#005049", "surface-tint": "#3fdccb", "on-surface-variant": "#bacac6", "surface-container-lowest": "#010e24", "on-tertiary-container": "#414f67", "on-primary-container": "#005951", "primary": "#5df3e1", "error": "#ffb4ab", "on-error": "#690005", "surface-container-highest": "#28354c", "surface-dim": "#051329", "on-primary-fixed": "#00201c", "inverse-on-surface": "#233148", "tertiary-fixed": "#d5e3ff", "tertiary": "#ceddfa", "error-container": "#93000a", "surface-container-high": "#1d2a41", "surface-container": "#122036", "on-secondary-fixed-variant": "#5e4200", "inverse-surface": "#d6e3ff", "outline-variant": "#3c4a47", "on-surface": "#d6e3ff", "surface": "#051329", "on-tertiary": "#223148" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-2xl": "4rem", "space-md": "1rem", "margin-tablet": "2.5rem", "space-sm": "0.5rem", "space-3xl": "6rem", "gutter": "1.5rem", "margin": "1rem", "space-lg": "1.5rem", "margin-desktop": "5rem", "gutter-desktop": "2rem", "space-xl": "2.5rem" }, "fontFamily": { "title-md": [ "Inter" ], "body-lg": [ "Inter" ], "label-caps": [ "Inter" ], "headline-md": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "body-md": [ "Inter" ], "display-hero-mobile": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "body-sm": [ "Inter" ], "headline-lg-mobile": [ "Playfair Display" ], "display-hero": [ "Playfair Display" ], "button-text": [ "Inter" ] }, "fontSize": { "title-md": [ "18px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "36px", "fontWeight": "500" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "display-hero-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "36px", "fontWeight": "600" } ], "display-hero": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "button-text": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg" data-path="inicio" href="#"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface tracking-tight uppercase">VisitLundaSul</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase -mt-0.5 tracking-widest">Governo Provincial</span></div></a></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="inicio" href="#">Início</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="explorar" href="#">Explorar</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="investir" href="#">Investir</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="empresas" href="#">Empresas</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="noticias-e-agenda" href="#">Notícias e Agenda</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="galeria-multimedia" href="#">Galeria Multimédia</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md shrink-0"><div class="flex items-center p-0.5 rounded-full bg-surface-container-high/80"><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary shadow-sm transition-all" type="button">PT</button><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" type="button">EN</button></div><button aria-label="Pesquisar directório e serviços" class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed hover:text-on-secondary transition-all shadow-[0_4px_16px_rgba(245,185,66,0.25)]" data-path="explorar" href="#">Descubra a Lunda Sul</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Sovereign Header / Hero Context -->
+<section class="relative w-full pt-10 pb-16 px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop overflow-hidden bg-surface-container-lowest">
+<!-- Subtle glow shapes -->
+<div class="absolute top-0 right-1/4 w-96 h-96 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-secondary/5 blur-3xl pointer-events-none"></div>
+<div class="relative max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<!-- Breadcrumb & Authority Marker -->
+<div class="flex flex-wrap items-center gap-space-sm font-label-caps text-label-caps tracking-widest uppercase">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Início</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface-variant">Investir &amp; Negócios</span>
+<span class="text-outline-variant">/</span>
+<span class="text-secondary font-semibold">Directório de Empresas</span>
+<span class="ml-auto hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-primary text-[10px]">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+          Actualizado 2025 • Governo Provincial
+        </span>
+</div>
+<!-- Main Page Title & Intro -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<span class="font-label-caps text-label-caps uppercase text-primary tracking-widest">Portal Corporativo &amp; Registo Oficial</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Directório Empresarial da Província da Lunda Sul
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
+            Conecte-se às principais forças produtivas, sociedades mineiras, operadores logísticos e instituições que impulsionam o crescimento económico da província. Uma plataforma segura para fomento de parcerias estratégicas, atracção de capitais e fornecimento de bens e serviços locais.
+          </p>
+</div>
+<!-- Metric Highlight Badge -->
+<div class="lg:col-span-4 flex flex-row lg:flex-col justify-between lg:items-end gap-space-md p-space-md rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[32px] text-secondary">verified_user</span>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface font-semibold">180+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Empresas &amp; Unidades Registadas</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-caps text-[10px] uppercase">
+              Certificação BUE
+            </span>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary/10 text-secondary font-label-caps text-[10px] uppercase">
+              Polo AIPEX
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter & Search Console Section -->
+<section class="w-full px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop -mt-6 z-20">
+<div class="max-w-[1440px] mx-auto bg-surface-container rounded-xl p-space-md sm:p-space-lg shadow-xl backdrop-blur-md">
+<form class="flex flex-col gap-space-md" id="filterForm" onsubmit="event.preventDefault(); filterCards();">
+<!-- Search Input Bar -->
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-[22px]">search</span>
+<input class="w-full pl-12 pr-28 py-3.5 rounded-lg bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:outline-none focus:ring-2 focus:ring-primary shadow-inner transition-all" id="searchInput" placeholder="Pesquisar por nome da empresa, NIF ou actividade económica (ex.: Luele, Mineração, AIPEX)..." type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 px-4 py-2 rounded-lg font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-colors shadow-sm" type="submit">
+            Filtrar
+          </button>
+</div>
+<!-- Filter Selectors -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-2">
+<!-- Município Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">location_city</span>
+              Município
+            </label>
+<select class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="municipioFilter" onchange="filterCards()">
+<option value="todos">Todos os Municípios</option>
+<option value="Saurimo">Saurimo (Sede Provincial)</option>
+<option value="Dala">Dala</option>
+<option value="Cacolo">Cacolo</option>
+<option value="Muconda">Muconda</option>
+</select>
+</div>
+<!-- Sector Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">domain</span>
+              Sector de Actividade
+            </label>
+<select class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="sectorFilter" onchange="filterCards()">
+<option value="todos">Todos os Sectores</option>
+<option value="Mineracao">Mineração &amp; Diamantes</option>
+<option value="Institucional">Fomento &amp; Investimento Institucional</option>
+<option value="Agroindustria">Agroindústria &amp; Produção</option>
+<option value="Energia">Energia, Saneamento &amp; Recursos Hídricos</option>
+<option value="Desporto">Desporto, Formação &amp; Cultura</option>
+<option value="Hospitalidade">Hospitalidade &amp; Negócios Corporativos</option>
+</select>
+</div>
+<!-- Certificação Filter -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+              Regime de Certificação
+            </label>
+<select class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="certFilter" onchange="filterCards()">
+<option value="todos">Todas as Credenciais</option>
+<option value="aipex">Certificadas AIPEX / Polo Leste</option>
+<option value="local">Fornecedor Local Qualificado (PRODESI)</option>
+<option value="estatal">Entidade Tutelada / Pública</option>
+</select>
+</div>
+</div>
+<!-- Filter Tags / Quick Links -->
+<div class="flex flex-wrap items-center gap-space-xs pt-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase mr-2">Filtros Rápidos:</span>
+<button class="px-3 py-1 rounded-full text-xs font-medium bg-surface-container-high text-on-surface hover:text-primary hover:bg-surface-bright transition-colors" onclick="setQuickFilter('Mineracao')" type="button">
+            Diamantes &amp; Mineração
+          </button>
+<button class="px-3 py-1 rounded-full text-xs font-medium bg-surface-container-high text-on-surface hover:text-primary hover:bg-surface-bright transition-colors" onclick="setQuickFilter('Agroindustria')" type="button">
+            Polo Agro-Cacolo
+          </button>
+<button class="px-3 py-1 rounded-full text-xs font-medium bg-surface-container-high text-on-surface hover:text-primary hover:bg-surface-bright transition-colors" onclick="setQuickFilter('Institucional')" type="button">
+            Apoio ao Investidor (AIPEX)
+          </button>
+<button class="ml-auto text-xs text-primary hover:underline flex items-center gap-1" onclick="resetFilters()" type="button">
+<span class="material-symbols-outlined text-[14px]">refresh</span> Repor Filtros
+          </button>
+</div>
+</form>
+</div>
+</section>
+<!-- Companies Directory Section -->
+<section class="w-full px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-space-2xl pb-space-3xl">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-xl">
+<!-- Section Meta & Counter -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm pb-space-sm">
+<div>
+<span class="font-label-caps text-label-caps uppercase text-secondary tracking-widest">Empresas Âncora &amp; Fornecedores</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Grandes Operadores &amp; Instituições da Lunda Sul</h2>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="resultsCount">A apresentar 8 empresas prioritárias</span>
+</div>
+</div>
+<!-- 8 Anchor Corporate Cards (Vertical Aspect Ratio Pattern) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop" id="companyGrid">
+<!-- CARD 1: AIPEX -->
+<article class="company-card group flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_36px_-8px_rgba(53,214,197,0.18)]" data-cert="aipex" data-municipio="Saurimo" data-name="AIPEX Agência de Investimento Privado e Promoção das Exportações" data-nif="5418290119" data-sector="Institucional">
+<!-- Card Visual & Logo Container -->
+<div class="relative h-48 w-full bg-surface-container-low overflow-hidden flex items-center justify-center p-6">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent z-10"></div>
+<!-- Entity Emblem Placeholder -->
+<div class="relative z-20 flex flex-col items-center justify-center text-center">
+<div class="w-20 h-20 rounded-2xl bg-surface-container-high flex items-center justify-center shadow-md p-3 group-hover:scale-105 transition-transform duration-300">
+<span class="material-symbols-outlined text-[42px] text-secondary">account_balance</span>
+</div>
+<span class="font-label-caps text-[10px] text-secondary tracking-widest uppercase mt-2 font-semibold">Polo Regional Leste</span>
+</div>
+<!-- Institutional Badge -->
+<span class="absolute top-3 right-3 z-20 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary/15 text-secondary text-[11px] font-medium shadow-sm">
+<span class="material-symbols-outlined text-[13px]">verified</span> Oficial
+            </span>
+</div>
+<!-- Card Content Body -->
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-md">
+<div class="flex flex-col gap-2.5">
+<!-- Sector Pill -->
+<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-caps text-label-caps uppercase">
+                Apoio ao Investidor &amp; BUE
+              </span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">
+                AIPEX - Pólo Lunda Sul
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Agência estatal de facilitação e concessão de incentivos fiscais, atracção de investimento directo estrangeiro e nacional, assegurando tramitação única célere em Saurimo.
+              </p>
+</div>
+<!-- Meta & Info Pills -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Saurimo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">groups</span> 35+ Técnicos</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant/80">
+<span>NIF: 5418290119</span>
+<span class="text-primary font-medium">Janela Única Activa</span>
+</div>
+<!-- Button CTA -->
+<button class="w-full mt-3 py-2.5 px-4 rounded-lg font-button-text text-button-text bg-surface-container-high text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-all flex items-center justify-center gap-2" onclick="openCompanyModal('AIPEX - Polo Regional Lunda Sul', 'Instituição Pública de Fomento', 'Edifício do Governo Provincial, Saurimo', '+244 252 220 440', 'invest@aipex.gov.ao', 'Incentivos fiscais, regimes aduaneiros simplificados, enquadramento no Polo de Desenvolvimento Diamantífero de Saurimo.')" type="button">
+<span>Consultar Perfil &amp; Contacto</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- CARD 2: Sociedade Mineira do Luele -->
+<article class="company-card group flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_36px_-8px_rgba(245,185,66,0.18)]" data-cert="aipex" data-municipio="Saurimo" data-name="Sociedade Mineira do Luele Kimberlito Saurimo" data-nif="5000184421" data-sector="Mineracao">
+<!-- Card Image & Logo Background -->
+<div class="relative h-48 w-full bg-surface-container-low overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Massive open pit diamond mine machinery at Luele in Lunda Sul Angola with majestic earth movers, modern processing industrial plant under bright sky with teal and golden ambient tones" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCVonb_cWDptJN9S6ujUmY-PSf99C6BV8rZwlAzwO2h-RoYvU6d5gzAofaIPJplYhAy1A6s5CldQhtWsWlmlAHxA1GBTwlBZ7nDTZKqpAQyXDMQu1TcOAoLsmLyQUqaOEbH7mnCf7TdS5R_0qL8HWFHz1oEZ1rQ91IAd12tTdXgSkzL5W7jDDuNdfvvZ9iqBOFuQwFRTd7pb4S4gJGrAfbzZOtN7FD9R3AxbtDyez4')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container-lowest/60 to-transparent z-10"></div>
+<div class="relative z-20 flex flex-col items-center">
+<div class="w-16 h-16 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center shadow-lg p-2.5">
+<span class="material-symbols-outlined text-[36px] text-secondary">diamond</span>
+</div>
+</div>
+<span class="absolute top-3 right-3 z-20 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary text-[11px] font-medium">
+<span class="material-symbols-outlined text-[13px]">military_tech</span> Mega Projecto
+            </span>
+</div>
+<!-- Card Body -->
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-md">
+<div class="flex flex-col gap-2.5">
+<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-caps text-label-caps uppercase">
+                Mineração &amp; Diamantes
+              </span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">
+                Sociedade Mineira do Luele
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Um dos maiores depósitos kimberlíticos do planeta. Polo de tecnologia de ponta, sustentabilidade ambiental de classe internacional e fomento directo de postos de trabalho.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Saurimo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">groups</span> 2.500+ Colab.</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant/80">
+<span>NIF: 5000184421</span>
+<span class="text-secondary font-medium">Kimberlito Luele</span>
+</div>
+<button class="w-full mt-3 py-2.5 px-4 rounded-lg font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-all flex items-center justify-center gap-2 font-semibold shadow-sm" onclick="openCompanyModal('Sociedade Mineira do Luele', 'Extracção e Transformação de Diamantes', 'Concessão Mineira do Luele, Município de Saurimo', '+244 252 290 800', 'procurement@luele.ao', 'Fornecimento industrial, contratos de bens e serviços de apoio à mina, iniciativas de responsabilidade social e ambiental.')" type="button">
+<span>Consultar Perfil &amp; Contacto</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- CARD 3: Sociedade Mineira de Catoca -->
+<article class="company-card group flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_36px_-8px_rgba(245,185,66,0.18)]" data-cert="local" data-municipio="Saurimo" data-name="Sociedade Mineira de Catoca Diamantes" data-nif="5402001923" data-sector="Mineracao">
+<div class="relative h-48 w-full bg-surface-container-low overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Industrial processing facility and terraced landscape of Catoca diamond mine in Angola with dramatic evening horizon and high contrast metallic infrastructure" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAG4Ankma25hfvVkjMg5lW8-gd1mNk0_kfAvYK3sx_hN6C7ySLdNmQPdhcu-3p5jKkdNl29ibUDowFJcu9nPF3ABiYmGFrBZgRHdprnqWjbNSlK1Z_lIh-eCmbg3AROTQF18-IdTxddFnI78NlsU2kxyzKhuzJEtVamv2fx22GlRD0vN7riOYKbB5Qok8FGK_6gp1os3bW2PmPXivFN15GeFCyMG9kSGkUJlYkNxf8')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container-lowest/60 to-transparent z-10"></div>
+<div class="relative z-20 flex flex-col items-center">
+<div class="w-16 h-16 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center shadow-lg p-2.5">
+<span class="material-symbols-outlined text-[36px] text-secondary">precision_manufacturing</span>
+</div>
+</div>
+<span class="absolute top-3 right-3 z-20 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-secondary text-[11px] font-medium">
+              4º Maior Mundial
+            </span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-md">
+<div class="flex flex-col gap-2.5">
+<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-caps text-label-caps uppercase">
+                Mineração &amp; Diamantes
+              </span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">
+                Sociedade Mineira de Catoca
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Principal empresa de extracção de diamantes em Angola, responsável pela esmagadora maioria da produção nacional e com vasto programa de desenvolvimento comunitário regional.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Saurimo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">groups</span> 4.000+ Colab.</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant/80">
+<span>NIF: 5402001923</span>
+<span class="text-secondary font-medium">Polo Catoca</span>
+</div>
+<button class="w-full mt-3 py-2.5 px-4 rounded-lg font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-all flex items-center justify-center gap-2 font-semibold shadow-sm" onclick="openCompanyModal('Sociedade Mineira de Catoca', 'Líder Diamantífero Nacional', 'Complexo Catoca, EN-230, Saurimo', '+244 252 221 000', 'compras@catoca.com', 'Portal de compras para fornecedores locais certificados, programas de estágio técnico e parcerias agro-florestais comunitárias.')" type="button">
+<span>Consultar Perfil &amp; Contacto</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- CARD 4: Endiama E.P. (Direcção Regional Leste) -->
+<article class="company-card group flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_36px_-8px_rgba(53,214,197,0.18)]" data-cert="estatal" data-municipio="Saurimo" data-name="Endiama E.P. Direcção Regional Leste Saurimo" data-nif="5401004128" data-sector="Mineracao">
+<div class="relative h-48 w-full bg-surface-container-low overflow-hidden flex items-center justify-center p-6">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent z-10"></div>
+<div class="relative z-20 flex flex-col items-center justify-center text-center">
+<div class="w-20 h-20 rounded-2xl bg-surface-container-high flex items-center justify-center shadow-md p-3 group-hover:scale-105 transition-transform duration-300">
+<span class="material-symbols-outlined text-[42px] text-primary">corporate_fare</span>
+</div>
+<span class="font-label-caps text-[10px] text-primary tracking-widest uppercase mt-2 font-semibold">Empresa Nacional de Diamantes</span>
+</div>
+<span class="absolute top-3 right-3 z-20 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary/15 text-primary text-[11px] font-medium shadow-sm">
+              Regulação
+            </span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-md">
+<div class="flex flex-col gap-2.5">
+<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-caps text-label-caps uppercase">
+                Concessões &amp; Regulação
+              </span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">
+                Endiama E.P. (Região Leste)
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Concessionária nacional dos direitos mineiros de diamantes em Angola, responsável pela prospecção, avaliação e dinamização da cadeia industrial no Polo Tecnológico.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Saurimo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">groups</span> 320+ Quadros</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant/80">
+<span>NIF: 5401004128</span>
+<span class="text-primary font-medium">Sede Regional</span>
+</div>
+<button class="w-full mt-3 py-2.5 px-4 rounded-lg font-button-text text-button-text bg-surface-container-high text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-all flex items-center justify-center gap-2" onclick="openCompanyModal('Endiama E.P. - Direcção Regional Leste', 'Regulação e Operações Diamantíferas', 'Bairro Sambapanda, Saurimo', '+244 252 220 511', 'regional.leste@endiama.ao', 'Regulação de cooperativas semi-industriais, projectos de lapidação no Polo de Saurimo e acordos operacionais.')" type="button">
+<span>Consultar Perfil &amp; Contacto</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- CARD 5: Biocom / Cooperativas Agrícolas do Cacolo -->
+<article class="company-card group flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_36px_-8px_rgba(53,214,197,0.18)]" data-cert="local" data-municipio="Cacolo" data-name="Biocom Cooperativas Agricolas do Cacolo Mandioca Graos Citrinos" data-nif="5408332190" data-sector="Agroindustria">
+<div class="relative h-48 w-full bg-surface-container-low overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Fertile undulating agricultural fields and crop harvest in Cacolo Lunda Sul under golden hour light with modern tractors and lush vegetation" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCoLgrukjqHpTLgDtMMxr0Q3DnKMNeZluijbnTvc4CwVu9mUr32qNxAQiA10MtV9ozyx8Oezu523JbMvvmzPoRl7RaEqB-gn3KMM6Ohe3nVWyd8W36e1Cq1kXfBcGZKWt6ZUllKNq8ZQsckO10iSAJGBwaNs1YuUmCeYL1f1mwdWzbdiEMQZ0iALaX5ddW2E8k1981CiLCtlbAdV9viFqIId-c11Y3yEGzMKj2dC4s')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container-lowest/60 to-transparent z-10"></div>
+<div class="relative z-20 flex flex-col items-center">
+<div class="w-16 h-16 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center shadow-lg p-2.5">
+<span class="material-symbols-outlined text-[36px] text-primary">agriculture</span>
+</div>
+</div>
+<span class="absolute top-3 right-3 z-20 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary text-[11px] font-medium">
+              Cinturão Verde
+            </span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-md">
+<div class="flex flex-col gap-2.5">
+<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-caps text-label-caps uppercase">
+                Agroindústria Sustentável
+              </span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">
+                Cooperativas Agrícolas do Cacolo
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Polo produtor estratégico de mandioca, milho, leguminosas e citrinos com parcerias industriais para abastecimento alimentar dos grandes centros mineiros e exportação interna.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Cacolo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">groups</span> 850+ Produtores</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant/80">
+<span>NIF: 5408332190</span>
+<span class="text-primary font-medium">Produção Local</span>
+</div>
+<button class="w-full mt-3 py-2.5 px-4 rounded-lg font-button-text text-button-text bg-surface-container-high text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-all flex items-center justify-center gap-2" onclick="openCompanyModal('Cooperativas Agrícolas do Cacolo &amp; Biocom', 'Agropecuária e Transformação Alimentar', 'Sede Municipal do Cacolo, Estrada Cacolo-Saurimo', '+244 923 118 720', 'agro.cacolo@lundasul.gov.ao', 'Fornecimento de milho, fuba de mandioca certificada, frutas cítricas e oportunidades de co-investimento em regadio.')" type="button">
+<span>Consultar Perfil &amp; Contacto</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- CARD 6: Clube Desportivo da Lunda Sul -->
+<article class="company-card group flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_36px_-8px_rgba(245,185,66,0.18)]" data-cert="local" data-municipio="Saurimo" data-name="Clube Desportivo da Lunda Sul CDLS Girabola CAF" data-nif="5412993801" data-sector="Desporto">
+<div class="relative h-48 w-full bg-surface-container-low overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Modern football stadium in Saurimo Lunda Sul illuminated at dusk with enthusiastic supporters waving banners in vibrant turquoise and gold sports atmosphere" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDbsjwsYIeYf_Aa8OzsM-HaxfloFoXDjYRNX92VeyNh7p64vGoqUhd1fmEm-vyREBRVYTVJSM_pV72r34w6CF6_epUrUlV6uyErZ2zCHLZ1sUCzf4vuinXiYX6VpncWgrSvTX6jJ7yGQ9fk10NZEdMQu1ZxKwE4LzCZdWCXa4iplbvzGkgmS6XKRKhTGXISxKE5hutGopqh6TJVqoR7mr4whAaoSN0gNiqWE-ugb3w')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container-lowest/60 to-transparent z-10"></div>
+<div class="relative z-20 flex flex-col items-center">
+<div class="w-16 h-16 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center shadow-lg p-2.5">
+<span class="material-symbols-outlined text-[36px] text-secondary">sports_soccer</span>
+</div>
+</div>
+<span class="absolute top-3 right-3 z-20 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-secondary text-[11px] font-medium">
+              Girabola &amp; CAF
+            </span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-md">
+<div class="flex flex-col gap-2.5">
+<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-caps text-label-caps uppercase">
+                Desporto &amp; Dinamização Cultural
+              </span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">
+                Clube Desportivo da Lunda Sul
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Orgulho desportivo da província no Girabola e palcos africanos da CAF. Motor de dinamização jovem, escolas de formação de futebol e marca identitária da região.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Saurimo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">groups</span> 120+ Atletas</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant/80">
+<span>NIF: 5412993801</span>
+<span class="text-secondary font-medium">Estádio das Mangueiras</span>
+</div>
+<button class="w-full mt-3 py-2.5 px-4 rounded-lg font-button-text text-button-text bg-surface-container-high text-on-surface group-hover:bg-secondary group-hover:text-on-secondary transition-all flex items-center justify-center gap-2 font-medium" onclick="openCompanyModal('Clube Desportivo da Lunda Sul (CDLS)', 'Entidade Desportiva e Cultural', 'Estádio Municipal das Mangueiras, Saurimo', '+244 934 502 119', 'direccao@cdlundasul.ao', 'Patrocínios corporativos, academia de formação juvenil, marketing institucional e eventos desportivos provinciais.')" type="button">
+<span>Consultar Perfil &amp; Contacto</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- CARD 7: EPAS - Empresa Provincial de Águas e Saneamento -->
+<article class="company-card group flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_36px_-8px_rgba(53,214,197,0.18)]" data-cert="estatal" data-municipio="Saurimo" data-name="Empresa Provincial de Aguas e Saneamento de Saurimo EPAS" data-nif="5419082345" data-sector="Energia">
+<div class="relative h-48 w-full bg-surface-container-low overflow-hidden flex items-center justify-center p-6">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent z-10"></div>
+<div class="relative z-20 flex flex-col items-center justify-center text-center">
+<div class="w-20 h-20 rounded-2xl bg-surface-container-high flex items-center justify-center shadow-md p-3 group-hover:scale-105 transition-transform duration-300">
+<span class="material-symbols-outlined text-[42px] text-primary">water_drop</span>
+</div>
+<span class="font-label-caps text-[10px] text-primary tracking-widest uppercase mt-2 font-semibold">Infraestrutura Básica</span>
+</div>
+<span class="absolute top-3 right-3 z-20 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary/15 text-primary text-[11px] font-medium shadow-sm">
+              Empresa Pública
+            </span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-md">
+<div class="flex flex-col gap-2.5">
+<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-caps text-label-caps uppercase">
+                Águas &amp; Recursos Hídricos
+              </span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">
+                EPAS - Saurimo
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Concessionária provincial da captação, tratamento e distribuição potável de água, bem como da expansão das redes de saneamento sustentável nas zonas urbanas e industriais.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Saurimo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">groups</span> 190+ Técnicos</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant/80">
+<span>NIF: 5419082345</span>
+<span class="text-primary font-medium">ETA Chicapa</span>
+</div>
+<button class="w-full mt-3 py-2.5 px-4 rounded-lg font-button-text text-button-text bg-surface-container-high text-on-surface group-hover:bg-primary group-hover:text-on-primary transition-all flex items-center justify-center gap-2" onclick="openCompanyModal('EPAS - Saurimo', 'Empresa Pública de Águas e Saneamento', 'Rua 1º de Maio, Saurimo', '+244 252 220 890', 'geral@epas-saurimo.ao', 'Ligações industriais para novos empreendimentos, projectos de expansão nas sedes municipais de Dala, Cacolo e Muconda.')" type="button">
+<span>Consultar Perfil &amp; Contacto</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- CARD 8: Saurimo Hotel & Business Center -->
+<article class="company-card group flex flex-col rounded-xl bg-surface-container overflow-hidden shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_36px_-8px_rgba(245,185,66,0.18)]" data-cert="local" data-municipio="Saurimo" data-name="Saurimo Hotel Business Center Convencoes Hospitalidade" data-nif="5413389021" data-sector="Hospitalidade">
+<div class="relative h-48 w-full bg-surface-container-low overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Luxury modern executive hotel facade and luminous lobby entrance at Saurimo Hotel in Lunda Sul with warm architectural lighting reflecting on polished stone" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA16V37mr1wS05EmBTbEu2gHMzLf_Y-ubtjxQF691ZSOD1lYquhK7kk8CXpdE09AwHuluzHmw7V6TjDGsxZq7AJZfayCIhYddtOA0rlgaw606EvCByuogA7fKedpdjSCRgETRx0o3mwljTvKlWBExP3hbFFQGZNeTw86tGyiCBVo5dxDJ7cI58XsfosoosumuAENepG4UvSG39OPClZCV-2c2JvKAHx-hJtyPFSJHE')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container-lowest/60 to-transparent z-10"></div>
+<div class="relative z-20 flex flex-col items-center">
+<div class="w-16 h-16 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center shadow-lg p-2.5">
+<span class="material-symbols-outlined text-[36px] text-secondary">hotel</span>
+</div>
+</div>
+<span class="absolute top-3 right-3 z-20 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-secondary text-[11px] font-medium">
+              4 Estrelas Executivo
+            </span>
+</div>
+<div class="flex flex-col flex-1 p-space-md justify-between gap-space-md">
+<div class="flex flex-col gap-2.5">
+<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-caps text-label-caps uppercase">
+                Hospitalidade &amp; Negócios
+              </span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-secondary transition-colors">
+                Saurimo Hotel &amp; Business
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Referência máxima de alojamento corporativo e convenções na capital da província. Salas multiusos para cúpulas executivas e delegações internacionais.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Saurimo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">groups</span> 110+ Colab.</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant/80">
+<span>NIF: 5413389021</span>
+<span class="text-secondary font-medium">Centro de Congressos</span>
+</div>
+<button class="w-full mt-3 py-2.5 px-4 rounded-lg font-button-text text-button-text bg-surface-container-high text-on-surface group-hover:bg-secondary group-hover:text-on-secondary transition-all flex items-center justify-center gap-2" onclick="openCompanyModal('Saurimo Hotel &amp; Business Center', 'Hospitalidade e Turismo de Negócios', 'Avenida Principal de Saurimo', '+244 252 222 150', 'reservas@saurimohotel.com', 'Alojamento executivo, catering corporativo, centro de conferências equipado com tradução simultânea.')" type="button">
+<span>Consultar Perfil &amp; Contacto</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- No Results Feedback State (Hidden by default) -->
+<div class="hidden flex-col items-center justify-center p-12 text-center rounded-xl bg-surface-container-low" id="noResultsState">
+<span class="material-symbols-outlined text-[48px] text-on-surface-variant mb-2">manage_search</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Nenhuma empresa encontrada com estes critérios</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-1 mb-4">Tente alargar os termos da pesquisa por sector ou seleccionar "Todos os Municípios".</p>
+<button class="px-5 py-2 rounded-lg font-button-text text-button-text bg-secondary text-on-secondary" onclick="resetFilters()">
+          Limpar Filtros de Busca
+        </button>
+</div>
+</div>
+</section>
+<!-- Register Company & Economic Synergy Banner (BUE / Balcão Único) -->
+<section class="w-full px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pb-space-3xl">
+<div class="max-w-[1440px] mx-auto relative rounded-2xl overflow-hidden bg-surface-container-low shadow-2xl">
+<!-- Sovereign Decorative Background -->
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container to-surface-container-high opacity-90 z-0"></div>
+<div class="absolute -right-20 -bottom-20 w-96 h-96 rounded-full bg-secondary/10 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 p-8 sm:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Text & Call to Action -->
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/15 text-secondary font-label-caps text-label-caps uppercase tracking-wider self-start">
+<span class="material-symbols-outlined text-[16px]">how_to_reg</span>
+            Adesão Oficial ao Directório Provincial
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Registe a sua Empresa e Torne-se Fornecedor Qualificado da Lunda Sul
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            Seja uma Sociedade Comercial, PME ou Cooperativa em Saurimo, Dala, Cacolo ou Muconda, o registo no Balcão Único da Empresa (BUE) confere visibilidade aos megaprojectos da província e certificação oficial de fornecimento de bens e serviços.
+          </p>
+<!-- Key Advantages Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md pt-2">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">verified</span>
+<div>
+<p class="font-button-text text-button-text text-on-surface">Homologação BUE</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Reconhecimento institucional provincial</p>
+</div>
+</div>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">handshake</span>
+<div>
+<p class="font-button-text text-button-text text-on-surface">Cadeia Mineira</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Acesso a concursos das minas de diamantes</p>
+</div>
+</div>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">paid</span>
+<div>
+<p class="font-button-text text-button-text text-on-surface">Incentivos Fiscais</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Apoio contínuo e regimes do Polo AIPEX</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Submission Trigger & Modal Action -->
+<div class="lg:col-span-4 flex flex-col items-start lg:items-end gap-space-md">
+<div class="w-full bg-surface-container-high/60 backdrop-blur-md p-6 rounded-xl flex flex-col gap-4 text-center items-center shadow-lg">
+<span class="material-symbols-outlined text-[48px] text-secondary">app_registration</span>
+<div>
+<p class="font-title-md text-title-md text-on-surface font-semibold">Registo Gratuito &amp; Obrigatório</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Para operadores comerciais e prestadores de serviços</p>
+</div>
+<button class="w-full py-3.5 px-6 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-all font-semibold shadow-[0_4px_20px_rgba(245,185,66,0.3)] flex items-center justify-center gap-2" onclick="openRegistrationModal()" type="button">
+<span class="material-symbols-outlined text-[18px]">add_business</span>
+              Registar Nova Empresa
+            </button>
+<p class="font-label-caps text-label-caps text-on-surface-variant/70 uppercase">Prazo de Validação: Até 48 Horas</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Detail Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-surface-container-lowest/80 backdrop-blur-xl p-4 transition-opacity" id="companyModal">
+<div class="relative w-full max-w-2xl bg-surface-container rounded-2xl p-6 sm:p-8 shadow-2xl flex flex-col gap-space-md max-h-[921px] overflow-y-auto">
+<button aria-label="Fechar" class="absolute top-5 right-5 p-2 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" onclick="closeCompanyModal()">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<div class="flex items-center gap-3">
+<span class="p-3 rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[32px]">domain_verification</span>
+</span>
+<div>
+<span class="font-label-caps text-label-caps uppercase text-secondary" id="modalCategory">Directório Provincial</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold" id="modalTitle">Nome da Empresa</h3>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low flex flex-col gap-2.5">
+<p class="font-label-caps text-label-caps text-primary uppercase">Âmbito de Fornecimento &amp; Actividade</p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="modalDescription">Detalhes da entidade...</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm font-body-sm text-body-sm">
+<div class="p-3 rounded-lg bg-surface-container-high/50 flex flex-col gap-0.5">
+<span class="text-on-surface-variant font-label-caps text-[10px] uppercase">Localização / Sede</span>
+<span class="text-on-surface font-medium" id="modalLocation">Saurimo</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-high/50 flex flex-col gap-0.5">
+<span class="text-on-surface-variant font-label-caps text-[10px] uppercase">Contacto Telefónico</span>
+<span class="text-secondary font-medium" id="modalPhone">+244 252 000 000</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-high/50 flex flex-col gap-0.5 sm:col-span-2">
+<span class="text-on-surface-variant font-label-caps text-[10px] uppercase">Endereço de Correio Electrónico Oficial</span>
+<span class="text-primary font-medium" id="modalEmail">contacto@empresa.ao</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-end gap-3 pt-2">
+<button class="w-full sm:w-auto px-5 py-2.5 rounded-lg font-button-text text-button-text bg-surface-container-high text-on-surface hover:bg-surface-bright transition-colors" onclick="closeCompanyModal()" type="button">
+          Fechar
+        </button>
+<a class="w-full sm:w-auto px-6 py-2.5 rounded-lg font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-colors flex items-center justify-center gap-2" href="#" id="modalEmailLink">
+<span class="material-symbols-outlined text-[18px]">outgoing_mail</span>
+          Enviar Mensagem / Pedido de Fornecimento
+        </a>
+</div>
+</div>
+</div>
+<!-- Registration Modal (BUE Form) -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-surface-container-lowest/80 backdrop-blur-xl p-4" id="registrationModal">
+<div class="relative w-full max-w-xl bg-surface-container rounded-2xl p-6 sm:p-8 shadow-2xl flex flex-col gap-space-md max-h-[942px] overflow-y-auto">
+<button aria-label="Fechar" class="absolute top-5 right-5 p-2 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" onclick="closeRegistrationModal()">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<div>
+<span class="font-label-caps text-label-caps uppercase text-secondary">Governo Provincial da Lunda Sul</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Formulário de Registo de Empresa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Preencha os dados institucionais para inclusão na base do Balcão Único de Saurimo.</p>
+</div>
+<form class="flex flex-col gap-space-sm" id="newCompanyForm" onsubmit="handleRegistrationSubmit(event)">
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Denominação Social Completa</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-sm focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="ex: Soluções Logísticas da Lunda Sul, Lda." required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">NIF da Empresa</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-sm focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="5400000000" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Município da Sede</label>
+<select class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-sm focus:outline-none focus:ring-2 focus:ring-secondary">
+<option>Saurimo</option>
+<option>Dala</option>
+<option>Cacolo</option>
+<option>Muconda</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Sector de Actividade</label>
+<select class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-sm focus:outline-none focus:ring-2 focus:ring-secondary">
+<option>Mineração &amp; Diamantes</option>
+<option>Agroindústria &amp; Pesca</option>
+<option>Construção &amp; Engenharia</option>
+<option>Transportes &amp; Logística</option>
+<option>Comércio Geral &amp; Serviços</option>
+<option>Hotelaria &amp; Turismo</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Telefone de Contacto</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-sm focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="+244 9XX XXX XXX" required="" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">E-mail Corporativo</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-sm focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="contacto@suaempresa.ao" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant">Breve Descrição dos Bens ou Serviços</label>
+<textarea class="w-full px-3.5 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-sm focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Resumo dos serviços prestados, capacidade operacional e clientes de referência..." rows="3"></textarea>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<input class="rounded bg-surface-container-high text-primary focus:ring-0 w-4 h-4" id="termsCheck" required="" type="checkbox"/>
+<label class="text-xs text-on-surface-variant" for="termsCheck">Declaro a veracidade dos dados para efeitos do Registo Empresarial da Província da Lunda Sul.</label>
+</div>
+<div class="flex items-center justify-end gap-3 pt-3">
+<button class="px-4 py-2 rounded-lg font-button-text text-button-text bg-surface-container-high text-on-surface" onclick="closeRegistrationModal()" type="button">Cancelar</button>
+<button class="px-6 py-2 rounded-lg font-button-text text-button-text bg-secondary text-on-secondary font-semibold hover:bg-secondary-fixed" type="submit">Submeter Candidatura</button>
+</div>
+</form>
+</div>
+</div>
+<script>
+    function filterCards() {
+      const searchVal = document.getElementById('searchInput').value.toLowerCase().trim();
+      const municipioVal = document.getElementById('municipioFilter').value;
+      const sectorVal = document.getElementById('sectorFilter').value;
+      const certVal = document.getElementById('certFilter').value;
+      
+      const cards = document.querySelectorAll('.company-card');
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const name = (card.getAttribute('data-name') || '').toLowerCase();
+        const nif = (card.getAttribute('data-nif') || '').toLowerCase();
+        const municipio = card.getAttribute('data-municipio') || '';
+        const sector = card.getAttribute('data-sector') || '';
+        const cert = card.getAttribute('data-cert') || '';
+
+        const matchesSearch = !searchVal || name.includes(searchVal) || nif.includes(searchVal);
+        const matchesMunicipio = (municipioVal === 'todos') || (municipio === municipioVal);
+        const matchesSector = (sectorVal === 'todos') || (sector === sectorVal);
+        const matchesCert = (certVal === 'todos') || (cert === certVal);
+
+        if (matchesSearch && matchesMunicipio && matchesSector && matchesCert) {
+          card.classList.remove('hidden');
+          card.classList.add('flex');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+          card.classList.remove('flex');
+        }
+      });
+
+      const countLabel = document.getElementById('resultsCount');
+      const noResults = document.getElementById('noResultsState');
+
+      if (countLabel) {
+        countLabel.textContent = `A apresentar ${visibleCount} de ${cards.length} empresas`;
+      }
+
+      if (noResults) {
+        if (visibleCount === 0) {
+          noResults.classList.remove('hidden');
+          noResults.classList.add('flex');
+        } else {
+          noResults.classList.add('hidden');
+          noResults.classList.remove('flex');
+        }
+      }
+    }
+
+    function setQuickFilter(sectorName) {
+      const select = document.getElementById('sectorFilter');
+      if (select) {
+        select.value = sectorName;
+        filterCards();
+      }
+    }
+
+    function resetFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('municipioFilter').value = 'todos';
+      document.getElementById('sectorFilter').value = 'todos';
+      document.getElementById('certFilter').value = 'todos';
+      filterCards();
+    }
+
+    function openCompanyModal(title, category, location, phone, email, description) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalCategory').textContent = category;
+      document.getElementById('modalLocation').textContent = location;
+      document.getElementById('modalPhone').textContent = phone;
+      document.getElementById('modalEmail').textContent = email;
+      document.getElementById('modalDescription').textContent = description;
+      document.getElementById('modalEmailLink').href = 'mailto:' + email + '?subject=Contacto%20via%20VisitLundaSul';
+      
+      const modal = document.getElementById('companyModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCompanyModal() {
+      const modal = document.getElementById('companyModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openRegistrationModal() {
+      const modal = document.getElementById('registrationModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeRegistrationModal() {
+      const modal = document.getElementById('registrationModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function handleRegistrationSubmit(e) {
+      e.preventDefault();
+      alert('A sua candidatura foi enviada com sucesso ao Balcão Único da Empresa (BUE) de Saurimo. O Governo Provincial da Lunda Sul entrará em contacto nas próximas 48 horas.');
+      closeRegistrationModal();
+      document.getElementById('newCompanyForm').reset();
+    }
+
+    // Close on outside click or escape key
+    window.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape') {
+        closeCompanyModal();
+        closeRegistrationModal();
+      }
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest text-on-surface mt-space-3xl"><div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-space-3xl pb-space-2xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><span class="font-title-md text-title-md text-on-surface uppercase tracking-tight">VisitLundaSul</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Portal Institucional e Oficial de Promoção Turística, Dinamização Cultural e Captação de Investimento Privado do Governo Provincial da Lunda Sul, República de Angola.</p><div class="flex items-center gap-space-sm pt-space-xs"><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/10 text-primary uppercase">Saurimo Capital</span><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary/10 text-secondary uppercase">Terra dos Diamantes</span></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Municípios</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary transition-colors cursor-pointer">Saurimo</li><li class="hover:text-primary transition-colors cursor-pointer">Dala</li><li class="hover:text-primary transition-colors cursor-pointer">Cacolo</li><li class="hover:text-primary transition-colors cursor-pointer">Muconda</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Guias &amp; Investimento</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-secondary transition-colors cursor-pointer">Guia do Investidor 2025</li><li class="hover:text-secondary transition-colors cursor-pointer">Balcão Único BUE Saurimo</li><li class="hover:text-secondary transition-colors cursor-pointer">Roteiros Culturais Chokwe</li><li class="hover:text-secondary transition-colors cursor-pointer">Directório de Hospitalidade</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Contactos Oficiais</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">location_on</span>Palácio do Governo Provincial, Saurimo, Angola</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">call</span>Linha do Turista: (+244) 252 220 100</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">mail</span>invest@lundasul.gov.ao</p></div></div></div><div class="mt-space-2xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant/80"><p>© 2025 República de Angola - Governo Provincial da Lunda Sul. Todos os direitos reservados.</p><div class="flex items-center gap-space-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Termos de Uso</span><span class="hover:text-on-surface transition-colors cursor-pointer">Política de Privacidade</span><span class="hover:text-on-surface transition-colors cursor-pointer">Acessibilidade</span></div></div></div></footer></body></html>

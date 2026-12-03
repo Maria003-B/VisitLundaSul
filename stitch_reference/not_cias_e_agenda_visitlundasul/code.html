@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#f9bc45", "background": "#051329", "on-secondary-container": "#392600", "secondary": "#f9bc45", "inverse-primary": "#006a61", "on-secondary": "#422d00", "on-tertiary-fixed-variant": "#39475f", "surface-variant": "#28354c", "on-primary": "#003732", "primary-container": "#35d6c5", "on-secondary-fixed": "#271900", "tertiary-fixed-dim": "#b8c7e4", "primary-fixed-dim": "#3fdccb", "on-error-container": "#ffdad6", "primary-fixed": "#64f9e7", "tertiary-container": "#b2c1de", "secondary-fixed": "#ffdea8", "surface-bright": "#2c3951", "surface-container-low": "#0d1c32", "on-background": "#d6e3ff", "on-tertiary-fixed": "#0c1c32", "secondary-container": "#bc8708", "outline": "#859491", "on-primary-fixed-variant": "#005049", "surface-tint": "#3fdccb", "on-surface-variant": "#bacac6", "surface-container-lowest": "#010e24", "on-tertiary-container": "#414f67", "on-primary-container": "#005951", "primary": "#5df3e1", "error": "#ffb4ab", "on-error": "#690005", "surface-container-highest": "#28354c", "surface-dim": "#051329", "on-primary-fixed": "#00201c", "inverse-on-surface": "#233148", "tertiary-fixed": "#d5e3ff", "tertiary": "#ceddfa", "error-container": "#93000a", "surface-container-high": "#1d2a41", "surface-container": "#122036", "on-secondary-fixed-variant": "#5e4200", "inverse-surface": "#d6e3ff", "outline-variant": "#3c4a47", "on-surface": "#d6e3ff", "surface": "#051329", "on-tertiary": "#223148" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-2xl": "4rem", "space-md": "1rem", "margin-tablet": "2.5rem", "space-sm": "0.5rem", "space-3xl": "6rem", "gutter": "1.5rem", "margin": "1rem", "space-lg": "1.5rem", "margin-desktop": "5rem", "gutter-desktop": "2rem", "space-xl": "2.5rem" }, "fontFamily": { "title-md": [ "Inter" ], "body-lg": [ "Inter" ], "label-caps": [ "Inter" ], "headline-md": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "body-md": [ "Inter" ], "display-hero-mobile": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "body-sm": [ "Inter" ], "headline-lg-mobile": [ "Playfair Display" ], "display-hero": [ "Playfair Display" ], "button-text": [ "Inter" ] }, "fontSize": { "title-md": [ "18px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "36px", "fontWeight": "500" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "display-hero-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "36px", "fontWeight": "600" } ], "display-hero": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "button-text": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg" data-path="inicio" href="#"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface tracking-tight uppercase">VisitLundaSul</span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase -mt-0.5 tracking-widest">Governo Provincial</span></div></a></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="inicio" href="#">Início</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="explorar" href="#">Explorar</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="investir" href="#">Investir</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="empresas" href="#">Empresas</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="noticias-e-agenda" href="#">Notícias e Agenda</a><a class="px-3.5 py-2 rounded-lg font-button-text text-button-text text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-200" data-path="galeria-multimedia" href="#">Galeria Multimédia</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md shrink-0"><div class="flex items-center p-0.5 rounded-full bg-surface-container-high/80"><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary shadow-sm transition-all" type="button">PT</button><button class="px-2.5 py-1 rounded-full font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" type="button">EN</button></div><button aria-label="Pesquisar directório e serviços" class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed hover:text-on-secondary transition-all shadow-[0_4px_16px_rgba(245,185,66,0.25)]" data-path="explorar" href="#">Descubra a Lunda Sul</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Atmospheric Gradient Arc -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[350px] bg-gradient-to-b from-primary/10 via-secondary/5 to-transparent blur-3xl pointer-events-none rounded-full"></div>
+<!-- Page Header Block -->
+<section class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-lg">
+<div class="flex flex-col gap-space-sm max-w-4xl">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-caps text-label-caps bg-primary/10 text-primary uppercase tracking-widest shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            Gabinete de Comunicação Social
+          </span>
+<span class="text-on-surface-variant font-label-caps text-label-caps uppercase tracking-wider">• Actualizado hoje</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg md:text-display-hero text-on-surface tracking-tight">
+          Notícias &amp; Agenda Provincial
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+          Acompanhe os acontecimentos oficiais, inaugurações, fóruns económicos e o pulsar cultural dos quatro municípios da Lunda Sul: Saurimo, Dala, Cacolo e Muconda.
+        </p>
+</div>
+<!-- Categories & Filters Tab Navigation -->
+<div class="mt-space-xl flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none" id="filter-container">
+<button class="filter-btn active-filter px-4 py-2 rounded-xl font-button-text text-button-text transition-all duration-200 bg-secondary text-on-secondary shadow-md shrink-0" data-filter="all">
+          Todas as Notícias
+        </button>
+<button class="filter-btn px-4 py-2 rounded-xl font-button-text text-button-text transition-all duration-200 bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high shrink-0" data-filter="economia">
+          Economia &amp; Investimento
+        </button>
+<button class="filter-btn px-4 py-2 rounded-xl font-button-text text-button-text transition-all duration-200 bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high shrink-0" data-filter="cultura">
+          Cultura &amp; Tradição
+        </button>
+<button class="filter-btn px-4 py-2 rounded-xl font-button-text text-button-text transition-all duration-200 bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high shrink-0" data-filter="obras">
+          Obras Públicas
+        </button>
+<button class="filter-btn px-4 py-2 rounded-xl font-button-text text-button-text transition-all duration-200 bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high shrink-0" data-filter="desporto">
+          Desporto
+        </button>
+<button class="filter-btn px-4 py-2 rounded-xl font-button-text text-button-text transition-all duration-200 bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high shrink-0" data-filter="comunicados">
+          Comunicados Oficiais
+        </button>
+</div>
+</section>
+<!-- SECTION 2: NOTÍCIA DE DESTAQUE PRINCIPAL -->
+<section class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop py-space-md">
+<article class="relative w-full rounded-2xl bg-surface-container overflow-hidden shadow-2xl transition-all duration-500 hover:shadow-[0_20px_50px_rgba(53,214,197,0.12)] group">
+<div class="grid grid-cols-1 lg:grid-cols-12 min-h-[500px]">
+<!-- Vertical Image Frame (Column Span 7) -->
+<div class="lg:col-span-7 relative min-h-[380px] lg:min-h-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Modern high-voltage electrical substation in Saurimo Lunda Sul at sunset, steel transformers with crystalline turquoise LED status lights, dramatic twilight sky in royal navy and warm amber reflections, clean industrial architecture representing Angola modern infrastructure" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD35hDzvp0fpilofK9zamOFQZtjhxBEc_ObAEygDKY5DxLcvmLTYchR-5V-S1ZwwbxIaUOd8EDHDUO28qds4Ls1XmjlKf2hLZyNX21kJ_0SO26-I-5Pexn7hiXQIGIo6txqRgPN9CoRCxgNNPCNCDNuUpeZqTxx919cx6Qx2Te5BnHwdYQfYdwQt4dqDnMPyHDTlbtyIcnuhli4jtZ8YPnTEdBOhLHNb9h85chnWzY')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/30 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:via-surface-container/20 lg:to-surface-container"></div>
+<div class="absolute top-4 left-4 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary shadow-lg uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[14px]">star</span> Destaque Oficial
+              </span>
+<span class="px-3 py-1 rounded-full font-label-caps text-label-caps bg-surface-container-lowest/80 backdrop-blur-md text-primary uppercase tracking-wider">
+                Obras Públicas &amp; Energia
+              </span>
+</div>
+</div>
+<!-- Editorial Content Panel (Column Span 5) -->
+<div class="lg:col-span-5 p-6 sm:p-8 lg:p-12 flex flex-col justify-between bg-surface-container">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm pb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>02 de Novembro de 2025</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>5 min de leitura</span>
+</div>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-tight">
+                Inauguração da Nova Subestação Eléctrica de Saurimo Garante Estabilidade Energética ao Polo Industrial e Zonas Urbanas
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-4 leading-relaxed">
+                Com capacidade instalada reforçada e integração ao Sistema Eléctrico Nacional, a infra-estrutura marca um salto qualitativo decisivo para o parque industrial de lapidação de diamantes, expansão das redes domiciliárias e atracção de investimentos fabris nos quatro municípios.
+              </p>
+<div class="flex items-center gap-3 pt-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-bold shadow-inner">
+                  LS
+                </div>
+<div class="flex flex-col">
+<span class="font-title-md text-button-text text-on-surface">Redacção Governamental</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Saurimo, República de Angola</span>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-button-text text-button-text bg-primary text-on-primary hover:bg-primary-container transition-all shadow-[0_4px_20px_rgba(93,243,225,0.25)]" href="#">
+<span>Ler Artigo Completo</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<button aria-label="Partilhar Notícia" class="p-2.5 rounded-xl bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+</section>
+<!-- SECTION 3: GRADE DE NOTÍCIAS RECENTES EM CARTÕES VERTICAIS (3:4 ratio) -->
+<section class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop py-space-2xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-space-sm">
+<div>
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-secondary block mb-1">Mural Informativo</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Notícias Recentes da Província</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Cobertura territorial contínua nos municípios de Saurimo, Dala, Cacolo e Muconda.
+        </p>
+</div>
+<!-- Responsive Grid with Vertical Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-desktop" id="news-grid">
+<!-- Card 1: Cultura & Tradição -->
+<article class="news-card group flex flex-col rounded-2xl bg-surface-container overflow-hidden shadow-lg hover:shadow-[0_12px_36px_rgba(53,214,197,0.18)] transition-all duration-300" data-category="cultura">
+<div class="relative w-full aspect-[3/4] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 ease-out group-hover:scale-105" data-alt="Vibrant traditional Chokwe cultural festival dancers in Dala Lunda Sul Angola, performers adorned in authentic ceremonial masks and red patterned textiles under warm sunlight, dynamic motion, high visual contrast" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDndFnEUKP5yZfFZpiXJAJf41uyrvMUAkPgxs0ixc0lIMMJLHBGiVUHBrZsG-JPC6DTGR1-vHlDswm0jBGXtxSy2Q3L-dcqFzo_qobxwblSRV7Z9FbArufKu0iPQRRpEu745dAitdrKkGZYLhq7rChb4I8suKwjsoSxQxRtKUx0OotHlG79NnHnsih0i0OWXNiG8VOSTW-FUD7bwSBBwu60OK0HDuBokGyaIvx6c8A')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/20 backdrop-blur-md text-primary uppercase font-semibold">
+                Cultura &amp; Tradição
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Dala</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">calendar_month</span> 28 Out 2025</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                Festival Provincial da Cultura Chokwe Atrai Comitivas Internacionais a Dala
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Apresentações dos mestres de dança Cikunza, colóquios antropológicos e feira viva de artefactos em madeira afirmam a Lunda Sul como polo do património imaterial centro-africano.
+              </p>
+</div>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors pt-2" href="#">
+<span>Ler cobertura completa</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 2: Economia & Investimento -->
+<article class="news-card group flex flex-col rounded-2xl bg-surface-container overflow-hidden shadow-lg hover:shadow-[0_12px_36px_rgba(245,185,66,0.18)] transition-all duration-300" data-category="economia">
+<div class="relative w-full aspect-[3/4] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 ease-out group-hover:scale-105" data-alt="Young Angolan engineering students in modern diamond processing laboratory and heavy machinery maintenance center in Saurimo, advanced industrial equipment, warm natural lighting and pristine educational environment" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCzHB5KejZz-Gn3i2nNaMQpyHyM5Skeo26qWf-oxutMDUoFln4skQX3vbT4oWATlnKDxd3SL3yTHP5ZQXZ2on19nj3wiWR5zLUlWffqWQK6a5LdPiVcTRNy594wh_Tok9uFfTFDH5xB7Vi4Xr_NbkLv2oB7TayHS21aTZLV-1k_RY7pF37RR2fvxM6fhdLoYQVVAf68g8gPuRRFZH0R84B80az1rj0iP7IG3s8zb_M')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary/20 backdrop-blur-md text-secondary uppercase font-semibold">
+                Economia &amp; Mineração
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Saurimo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">calendar_month</span> 24 Out 2025</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors line-clamp-2">
+                Sociedade Mineira do Luele Conclui Primeira Fase do Centro de Formação Técnico-Profissional
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Mais de 450 jovens da província iniciam especializações em electromecânica, geologia aplicada e segurança mineira de ponta com selo de certificação técnica.
+              </p>
+</div>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors pt-2" href="#">
+<span>Ler cobertura completa</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 3: Desporto -->
+<article class="news-card group flex flex-col rounded-2xl bg-surface-container overflow-hidden shadow-lg hover:shadow-[0_12px_36px_rgba(53,214,197,0.18)] transition-all duration-300" data-category="desporto">
+<div class="relative w-full aspect-[3/4] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 ease-out group-hover:scale-105" data-alt="Lively Angolan football match at Estádio das Mangueiras in Saurimo Lunda Sul, cheering fans in stands, green pitch, evening floodlights creating an energetic stadium atmosphere" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhldSidjVO5b-WnIon3DxwgnIToGgkQkcYEfTR1UKddbcJyaTETpZTTuyeJHzbizsSoffPcYATvKZ2_a7Hvc4A_dEwzTZSKmZ0Y1HMQEu4a6PBoKJ3R9l_wesGt1bPBgZzd1tTPhXzd1JMvLNes7HmmkKieVvJht3m5J6CuB7axNliRmRnrWgKqC--tCWJjgJ_nz-t71aKok0YeihqyRpW7goq4FkINpuEJ5ooBUU')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/20 backdrop-blur-md text-primary uppercase font-semibold">
+                Desporto
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Estádio das Mangueiras</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">calendar_month</span> 20 Out 2025</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                Clube Desportivo da Lunda Sul Vence Clássico do Leste e Lidera o Girabola
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Com casa cheia em Saurimo, os diamantíferos triunfaram por 2-0 num jogo electrizante, consolidando o melhor início de época da história do clube na primeira divisão.
+              </p>
+</div>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors pt-2" href="#">
+<span>Ler cobertura completa</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 4: Obras Públicas & Turismo -->
+<article class="news-card group flex flex-col rounded-2xl bg-surface-container overflow-hidden shadow-lg hover:shadow-[0_12px_36px_rgba(53,214,197,0.18)] transition-all duration-300" data-category="obras">
+<div class="relative w-full aspect-[3/4] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 ease-out group-hover:scale-105" data-alt="Breathtaking Chicapa waterfalls in Lunda Sul Angola, roaring pristine white waters cascading over rocky green forested cliffs with pedestrian suspension bridge view, golden hour sunlight mist" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBH7q9Okq6mVORHakRN9bnlM_GJoH0XzfXkTLkHh79F6o_3gDj12m-kIimEFAP2v4EFezdzBGa6csaao74hlfgvhWGj50KQSSCgWPrTtKyZtsFqHUNISuEz6Qz8c4XXHSWL5CZ4XaCSof44OlI8J19UEYYBNPWUEyYFpuJ3WwUjY_P1X_nTt_GhgUPuUbF4Jaxshp5XnG6ac180iP5I-mqjyww_gQGH59vi5vc21tA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/20 backdrop-blur-md text-primary uppercase font-semibold">
+                Obras &amp; Turismo
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Rio Chicapa</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">calendar_month</span> 15 Out 2025</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                Governo Provincial Inicia Requalificação do Circuito Turístico das Quedas do Chicapa
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Projecto prevê novos passadiços ecológicos, miradouros panorâmicos em madeira sustentável e restaurante típico para dinamizar o ecoturismo regional.
+              </p>
+</div>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors pt-2" href="#">
+<span>Ler cobertura completa</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 5: Economia / Cacolo -->
+<article class="news-card group flex flex-col rounded-2xl bg-surface-container overflow-hidden shadow-lg hover:shadow-[0_12px_36px_rgba(245,185,66,0.18)] transition-all duration-300" data-category="economia">
+<div class="relative w-full aspect-[3/4] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 ease-out group-hover:scale-105" data-alt="Lush agricultural farmland in Cacolo Lunda Sul Angola with organized cassava and cereal crops, modern tractors working fertile soil against an expansive blue sky with white clouds" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDDXD8MbJSP9nEgFV0BXN3qEphDwIIF9wjOTYJibuWUA5gmHc2D4gI_jp7byjUTtTzChDliAHDiFuY8ekrSPbl4Mr_CCyJoXCuIq3UNqlkkr19Zk9ojL7Tezdp-YBDMWl17L8MDDUKwziCkhSbMPBZ095Y7wB21QxlGMRt0eQygClaa-LMRN5SiWaNcd0AK3Klu6kwFj864Hym07nwd-zAWsH7ZLBThAFoGYIlZXtQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary/20 backdrop-blur-md text-secondary uppercase font-semibold">
+                Agroindústria
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Cacolo</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">calendar_month</span> 10 Out 2025</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors line-clamp-2">
+                AIPEX Regista Mais de 12 Manifestações de Interesse para Agroindústria em Cacolo
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Investidores nacionais e internacionais apostam na produção em grande escala de cereais, mandioca e criação de gado no fértil planalto de Cacolo.
+              </p>
+</div>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors pt-2" href="#">
+<span>Ler cobertura completa</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Card 6: Comunicados / Muconda -->
+<article class="news-card group flex flex-col rounded-2xl bg-surface-container overflow-hidden shadow-lg hover:shadow-[0_12px_36px_rgba(53,214,197,0.18)] transition-all duration-300" data-category="comunicados">
+<div class="relative w-full aspect-[3/4] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 ease-out group-hover:scale-105" data-alt="Community health outreach worker and teacher in rural Muconda Lunda Sul Angola, interacting with cheerful village families outside a newly renovated rural clinic, warm afternoon lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_AuJwuUGF5yskCYlS2Lpv4r-fnvJXdCL3sGqlLY_klhWpTohhgtVtbY5-ta7No5Gjs-JZNCscuslSnRCmMXrzEbQdW6OZlAEbeJDb971yEVHFpJYmMW9lAR5LWsFyBEQ6hHl5-nud62jTBkZhnOO6p5rsnjaqxOI1e7xasP1AExQLHxg21BZaeLLTHmHnW0Syd6s20IbsAtVGYMFDJkxBg6hEFTRgtDrf8NdZtOY')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/20 backdrop-blur-md text-primary uppercase font-semibold">
+                Acção Social &amp; Saúde
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Muconda</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">calendar_month</span> 05 Out 2025</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                Missão Comunitária em Muconda Reforça Cuidados de Saúde e Educação Rural
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Programa integrado do Governo Provincial leva brigadas médicas móveis, vacinação infantil e novos módulos didácticos a mais de vinte aldeias do município.
+              </p>
+</div>
+<a class="inline-flex items-center gap-2 font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors pt-2" href="#">
+<span>Ler cobertura completa</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+<!-- SECTION 4: AGENDA OFICIAL COM CALENDÁRIO INTERACTIVO -->
+<section class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop py-space-2xl">
+<div class="rounded-3xl bg-surface-container-low p-6 sm:p-10 lg:p-12 shadow-2xl relative overflow-hidden">
+<!-- Decorative Ambient Light Spots inside Container -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -left-20 -top-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Section Title & Global Actions -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-space-lg">
+<div>
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-primary block mb-1">Planeamento &amp; Presença</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Agenda Oficial da Lunda Sul</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              Marque no seu calendário os grandes fóruns, certames tradicionais e provas desportivas que movimentam a nossa província.
+            </p>
+</div>
+<!-- Calendar Controls / Download -->
+<div class="flex flex-wrap items-center gap-3">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-button-text text-button-text bg-surface-container-high text-on-surface hover:bg-surface-bright transition-all shadow-sm" id="add-to-cal-btn">
+<span class="material-symbols-outlined text-[20px] text-secondary">event_available</span>
+<span>Sincronizar Calendário</span>
+</button>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-all shadow-[0_4px_16px_rgba(245,185,66,0.25)]" href="#">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>Programa Oficial em PDF</span>
+</a>
+</div>
+</div>
+<!-- Grid: Calendar Picker (Left 5 Cols) + Event Cards List (Right 7 Cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Interactive Monthly Calendar Picker -->
+<div class="lg:col-span-5 rounded-2xl bg-surface-container p-6 shadow-md flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">calendar_month</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold" id="cal-month-name">Novembro 2025</h3>
+</div>
+<div class="flex items-center gap-1">
+<button aria-label="Mês Anterior" class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button aria-label="Próximo Mês" class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Calendar Days Header -->
+<div class="grid grid-cols-7 text-center font-label-caps text-label-caps text-on-surface-variant uppercase py-1">
+<span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span>
+</div>
+<!-- Calendar Days Grid (Interactive) -->
+<div class="grid grid-cols-7 gap-1.5 text-center font-body-sm text-body-sm" id="calendar-days">
+<!-- Prior month days -->
+<span class="py-2.5 text-on-surface-variant/30">27</span>
+<span class="py-2.5 text-on-surface-variant/30">28</span>
+<span class="py-2.5 text-on-surface-variant/30">29</span>
+<span class="py-2.5 text-on-surface-variant/30">30</span>
+<span class="py-2.5 text-on-surface-variant/30">31</span>
+<!-- Current month days -->
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">1</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">2</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">3</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">4</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">5</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">6</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">7</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">8</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">9</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">10</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">11</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">12</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">13</button>
+<!-- Event Day 14 (Selected by default) -->
+<button class="cal-day py-2.5 rounded-lg bg-secondary text-on-secondary font-bold shadow-md ring-2 ring-secondary/50 relative">
+                14
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-on-secondary"></span>
+</button>
+<!-- Event Day 15 -->
+<button class="cal-day py-2.5 rounded-lg text-secondary font-semibold hover:bg-surface-container-high relative">
+                15
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-secondary"></span>
+</button>
+<!-- Event Day 16 -->
+<button class="cal-day py-2.5 rounded-lg text-secondary font-semibold hover:bg-surface-container-high relative">
+                16
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-secondary"></span>
+</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">17</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">18</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">19</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">20</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">21</button>
+<!-- Event Day 22 -->
+<button class="cal-day py-2.5 rounded-lg text-primary font-semibold hover:bg-surface-container-high relative">
+                22
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-primary"></span>
+</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">23</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">24</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">25</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">26</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">27</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">28</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">29</button>
+<button class="cal-day py-2.5 rounded-lg text-on-surface hover:bg-surface-container-high transition-colors">30</button>
+</div>
+<!-- Calendar Legend -->
+<div class="pt-3 mt-1 flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span>Economia &amp; Negócios</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span>Cultura &amp; Sociedade</span>
+</div>
+</div>
+<!-- Fast Municipal Filter for Events -->
+<div class="p-4 rounded-xl bg-surface-container-lowest mt-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider block mb-2">Filtrar por Município:</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-md text-body-sm font-medium bg-surface-container text-primary cursor-pointer hover:bg-surface-bright">Todos (4)</span>
+<span class="px-2.5 py-1 rounded-md text-body-sm font-medium bg-surface-container-high text-on-surface-variant cursor-pointer hover:text-on-surface">Saurimo</span>
+<span class="px-2.5 py-1 rounded-md text-body-sm font-medium bg-surface-container-high text-on-surface-variant cursor-pointer hover:text-on-surface">Dala</span>
+<span class="px-2.5 py-1 rounded-md text-body-sm font-medium bg-surface-container-high text-on-surface-variant cursor-pointer hover:text-on-surface">Cacolo</span>
+</div>
+</div>
+</div>
+<!-- Agenda Event Items List (Right 7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<!-- Event Card 1: Destaque Saurimo -->
+<div class="p-5 sm:p-6 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all shadow-md flex flex-col sm:flex-row gap-5 items-start sm:items-center justify-between group">
+<div class="flex items-start gap-4">
+<div class="flex flex-col items-center justify-center w-16 h-18 rounded-xl bg-secondary/15 text-secondary shrink-0 p-2 text-center">
+<span class="font-label-caps text-label-caps uppercase font-bold tracking-wider">NOV</span>
+<span class="font-headline-md text-headline-md font-bold leading-none my-0.5">14</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">16 NOV</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full font-label-caps text-label-caps bg-secondary text-on-secondary uppercase font-semibold">Investimento</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sessão Plenária</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">
+                    Fórum Económico e de Negócios Lunda Sul 2025
+                  </h3>
+<div class="flex flex-wrap items-center gap-4 text-on-surface-variant font-body-sm text-body-sm mt-1">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Saurimo, Hotel Diamante</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">schedule</span> 08:30 - 17:00</span>
+</div>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end gap-2 w-full sm:w-auto shrink-0 justify-end pt-2 sm:pt-0">
+<button class="px-4 py-2 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-colors shadow-sm w-full sm:w-auto text-center">
+                  Inscrever-se
+                </button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Descarregar iCal">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+<!-- Event Card 2: Dala Mukanda -->
+<div class="p-5 sm:p-6 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all shadow-md flex flex-col sm:flex-row gap-5 items-start sm:items-center justify-between group">
+<div class="flex items-start gap-4">
+<div class="flex flex-col items-center justify-center w-16 h-18 rounded-xl bg-primary/15 text-primary shrink-0 p-2 text-center">
+<span class="font-label-caps text-label-caps uppercase font-bold tracking-wider">NOV</span>
+<span class="font-headline-md text-headline-md font-bold leading-none my-0.5">22</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">SÁBADO</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full font-label-caps text-label-caps bg-primary text-on-primary uppercase font-semibold">Cultura</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Feira Provincial</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                    Celebração das Tradições Mukanda e Feira de Artesanato
+                  </h3>
+<div class="flex flex-wrap items-center gap-4 text-on-surface-variant font-body-sm text-body-sm mt-1">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Município de Dala</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">schedule</span> 09:00 - 21:00</span>
+</div>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end gap-2 w-full sm:w-auto shrink-0 justify-end pt-2 sm:pt-0">
+<button class="px-4 py-2 rounded-xl font-button-text text-button-text bg-surface-container-high hover:bg-surface-bright text-on-surface transition-colors shadow-sm w-full sm:w-auto text-center">
+                  Ver Programa
+                </button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Descarregar iCal">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+<!-- Event Card 3: Cacolo Transição Energética -->
+<div class="p-5 sm:p-6 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all shadow-md flex flex-col sm:flex-row gap-5 items-start sm:items-center justify-between group">
+<div class="flex items-start gap-4">
+<div class="flex flex-col items-center justify-center w-16 h-18 rounded-xl bg-tertiary-container/20 text-tertiary-fixed shrink-0 p-2 text-center">
+<span class="font-label-caps text-label-caps uppercase font-bold tracking-wider">DEZ</span>
+<span class="font-headline-md text-headline-md font-bold leading-none my-0.5">02</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">TERÇA</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full font-label-caps text-label-caps bg-surface-bright text-on-surface uppercase font-semibold">Sustentabilidade</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Painel Técnico</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                    Conferência Provincial sobre Transição Energética e Recursos Hídricos
+                  </h3>
+<div class="flex flex-wrap items-center gap-4 text-on-surface-variant font-body-sm text-body-sm mt-1">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span> Auditório Municipal, Cacolo</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">schedule</span> 10:00 - 15:30</span>
+</div>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end gap-2 w-full sm:w-auto shrink-0 justify-end pt-2 sm:pt-0">
+<button class="px-4 py-2 rounded-xl font-button-text text-button-text bg-surface-container-high hover:bg-surface-bright text-on-surface transition-colors shadow-sm w-full sm:w-auto text-center">
+                  Ver Programa
+                </button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Descarregar iCal">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+<!-- Event Card 4: Desporto Taça Rio Chicapa -->
+<div class="p-5 sm:p-6 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all shadow-md flex flex-col sm:flex-row gap-5 items-start sm:items-center justify-between group">
+<div class="flex items-start gap-4">
+<div class="flex flex-col items-center justify-center w-16 h-18 rounded-xl bg-primary/15 text-primary shrink-0 p-2 text-center">
+<span class="font-label-caps text-label-caps uppercase font-bold tracking-wider">DEZ</span>
+<span class="font-headline-md text-headline-md font-bold leading-none my-0.5">10</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">QUARTA</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full font-label-caps text-label-caps bg-primary text-on-primary uppercase font-semibold">Desporto Juvenil</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Grande Final</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+                    Torneio Regional de Futebol Jovem - Taça Rio Chicapa
+                  </h3>
+<div class="flex flex-wrap items-center gap-4 text-on-surface-variant font-body-sm text-body-sm mt-1">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span> Estádio das Mangueiras, Saurimo</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary">schedule</span> 15:30 - 18:00</span>
+</div>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end gap-2 w-full sm:w-auto shrink-0 justify-end pt-2 sm:pt-0">
+<button class="px-4 py-2 rounded-xl font-button-text text-button-text bg-surface-container-high hover:bg-surface-bright text-on-surface transition-colors shadow-sm w-full sm:w-auto text-center">
+                  Bilheteira Livre
+                </button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Descarregar iCal">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: SUBSCRIÇÃO DA NEWSLETTER OFICIAL -->
+<section class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop py-space-xl mb-space-2xl">
+<div class="relative rounded-3xl bg-gradient-to-br from-surface-container via-surface-container to-surface-container-high p-8 sm:p-12 lg:p-16 shadow-2xl overflow-hidden">
+<!-- Sovereign Emblem Gold Accents -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-secondary/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Text Callout -->
+<div class="lg:col-span-7 flex flex-col gap-space-xs">
+<span class="inline-flex items-center gap-2 font-label-caps text-label-caps uppercase tracking-widest text-secondary font-semibold">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+              Boletim Informativo Governamental
+            </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">
+              Receba Directamente os Comunicados Oficiais e Oportunidades da Província
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mt-1">
+              Subscreva a newsletter oficial semanal com resumos executivos de concursos públicos, editais de investimento mineiro e agrícola, além da programação cultural dos 4 municípios.
+            </p>
+</div>
+<!-- Input Action Form -->
+<div class="lg:col-span-5 flex flex-col gap-3">
+<form class="flex flex-col sm:flex-row gap-3 w-full" id="newsletter-form" onsubmit="event.preventDefault(); alert('Subscrição efectuada com sucesso no boletim oficial da Lunda Sul.');">
+<div class="relative flex-1">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-on-surface-variant text-[20px]">alternate_email</span>
+<input class="w-full pl-12 pr-4 py-3.5 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" placeholder="Introduza o seu correio electrónico..." required="" type="email"/>
+</div>
+<button class="px-6 py-3.5 rounded-xl font-button-text text-button-text bg-secondary text-on-secondary hover:bg-secondary-fixed transition-all shadow-[0_4px_16px_rgba(245,185,66,0.3)] shrink-0 font-semibold" type="submit">
+                Subscrever
+              </button>
+</form>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">verified_user</span>
+<span>Dados protegidos pelo Gabinete do Governo Provincial. Cancele a qualquer instante.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<script>
+  // Simple interactive filter for news categories
+  document.addEventListener('DOMContentLoaded', () => {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const newsCards = document.querySelectorAll('.news-card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        // Update active filter style
+        filterButtons.forEach(btn => {
+          btn.classList.remove('bg-secondary', 'text-on-secondary', 'shadow-md');
+          btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        button.classList.add('bg-secondary', 'text-on-secondary', 'shadow-md');
+        button.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+        const filterValue = button.getAttribute('data-filter');
+
+        // Filter news items
+        newsCards.forEach(card => {
+          if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Calendar day selector micro-interaction
+    const days = document.querySelectorAll('.cal-day');
+    days.forEach(day => {
+      day.addEventListener('click', () => {
+        days.forEach(d => {
+          d.classList.remove('bg-secondary', 'text-on-secondary', 'font-bold', 'ring-2', 'ring-secondary/50');
+        });
+        day.classList.add('bg-secondary', 'text-on-secondary', 'font-bold', 'ring-2', 'ring-secondary/50');
+      });
+    });
+
+    // Calendar sync micro-feedback
+    const calSyncBtn = document.getElementById('add-to-cal-btn');
+    if (calSyncBtn) {
+      calSyncBtn.addEventListener('click', () => {
+        const originalHtml = calSyncBtn.innerHTML;
+        calSyncBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] text-primary">check_circle</span> Sincronizado!';
+        setTimeout(() => {
+          calSyncBtn.innerHTML = originalHtml;
+        }, 2200);
+      });
+    }
+  });
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface mt-space-3xl"><div class="max-w-[1440px] mx-auto px-4 sm:px-space-md md:px-margin-tablet lg:px-margin-desktop pt-space-3xl pb-space-2xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="VisitLundaSul Official Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrByRnU1-XARTValtRlsElKRGoiBXvDjpcz3o561sOcaGXPxxcH-poRY2DtparNOS_pK13FCAuk8pBhRy5P0_rNpOh9bLlXPHpK483VgPr_oB3kZlXedhfLWPTYazQ8PnbMsOiMGTzArIgqAot4oKDjQjC3ejMks-q1CU5frHMbdgmXawMgnMYwKRDksGkIPvMAu2zKGuV8rMxk0ilsXS2I4W5da6qTSeS8qH5LKKKL_"/><span class="font-title-md text-title-md text-on-surface uppercase tracking-tight">VisitLundaSul</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Portal Institucional e Oficial de Promoção Turística, Dinamização Cultural e Captação de Investimento Privado do Governo Provincial da Lunda Sul, República de Angola.</p><div class="flex items-center gap-space-sm pt-space-xs"><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-primary/10 text-primary uppercase">Saurimo Capital</span><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-caps text-label-caps bg-secondary/10 text-secondary uppercase">Terra dos Diamantes</span></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Municípios</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary transition-colors cursor-pointer">Saurimo</li><li class="hover:text-primary transition-colors cursor-pointer">Dala</li><li class="hover:text-primary transition-colors cursor-pointer">Cacolo</li><li class="hover:text-primary transition-colors cursor-pointer">Muconda</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Guias &amp; Investimento</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-secondary transition-colors cursor-pointer">Guia do Investidor 2025</li><li class="hover:text-secondary transition-colors cursor-pointer">Balcão Único BUE Saurimo</li><li class="hover:text-secondary transition-colors cursor-pointer">Roteiros Culturais Chokwe</li><li class="hover:text-secondary transition-colors cursor-pointer">Directório de Hospitalidade</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface mb-space-xs font-semibold">Contactos Oficiais</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">location_on</span>Palácio do Governo Provincial, Saurimo, Angola</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">call</span>Linha do Turista: (+244) 252 220 100</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary shrink-0">mail</span>invest@lundasul.gov.ao</p></div></div></div><div class="mt-space-2xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant/80"><p>© 2025 República de Angola - Governo Provincial da Lunda Sul. Todos os direitos reservados.</p><div class="flex items-center gap-space-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Termos de Uso</span><span class="hover:text-on-surface transition-colors cursor-pointer">Política de Privacidade</span><span class="hover:text-on-surface transition-colors cursor-pointer">Acessibilidade</span></div></div></div></footer></body></html>
