@@ -4867,8 +4867,9 @@ body {
   flex-direction: column;
   align-self: stretch;
   justify-content: flex-end;
+  padding-left: 56px;
   padding-top: calc(var(--header-h) + 32px);
-  padding-bottom: 40px;
+  padding-bottom: 176px;
 }
 
 .home-page .home-hero-eyebrow {
@@ -5225,8 +5226,9 @@ body {
 
 @media (max-width: 760px) {
   .home-page .home-hero-content {
+    padding-left: 48px;
     padding-top: calc(var(--header-h) + 20px);
-    padding-bottom: 40px;
+    padding-bottom: 120px;
   }
 
   .home-page .home-hero-description {
