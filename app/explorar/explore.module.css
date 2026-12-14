@@ -207,7 +207,7 @@
 }
 
 .resultCount {
-  margin: 0 0 16px;
+  margin: 0 0 8px;
   color: #5e6a60;
   font-size: 12px;
   font-weight: 600;
@@ -1050,6 +1050,151 @@
 @media (max-width: 639px) {
   .destinationBody {
     gap: 11px;
+  }
+}
+
+.destinationGrid.destinationGridTwo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 900px;
+  margin-inline: auto;
+  --height-control: 30px;
+  --padding-control: 8px;
+}
+
+.destinationGrid.destinationGridTwo .destinationImage {
+  aspect-ratio: 16 / 4;
+}
+
+.destinationGrid.destinationGridTwo .destinationBody {
+  gap: 5px;
+  padding: 6px;
+}
+
+.destinationGrid.destinationGridTwo .destinationMeta {
+  min-height: 20px;
+  gap: 3px;
+}
+
+.destinationGrid.destinationGridTwo .destinationTitle {
+  min-height: 2.2rem;
+  font-size: 17px;
+}
+
+.destinationGrid.destinationGridTwo .destinationDescription {
+  min-height: 2.3rem;
+  font-size: 11px;
+  line-height: 17px;
+  -webkit-line-clamp: 2;
+}
+
+.destinationGrid.destinationGridTwo .destinationFacts {
+  min-height: 0;
+  gap: 4px;
+  padding-top: 6px;
+}
+
+.destinationGrid.destinationGridTwo .destinationFactHeading {
+  min-height: 14px;
+  gap: 2px;
+}
+
+.destinationGrid.destinationGridTwo .destinationFactHeading strong {
+  font-size: 8px;
+}
+
+.destinationGrid.destinationGridTwo .destinationFacts li > span {
+  min-height: 1.5rem;
+  margin-top: 2px;
+  font-size: 10px;
+}
+
+.destinationGrid.destinationGridTwo .destinationTags {
+  min-height: 18px;
+  padding-top: 6px;
+}
+
+.destinationGrid.destinationGridTwo .destinationFooter {
+  padding-top: 6px;
+}
+
+.destinationGrid.destinationGridTwo .destinationFooter > .planVisitButton {
+  height: 30px;
+  min-height: 30px;
+  padding-inline: 8px;
+}
+
+.destinationGrid.destinationGridSingle {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.itineraryGrid.itineraryGridOne {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.itineraryGrid.itineraryGridTwo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.itineraryGrid.itineraryGridThree {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dayPeriods > div {
+  border-left: 1px solid #ded8c8;
+  padding-left: 12px;
+}
+
+.faqList {
+  border-top-color: #e2e8f0;
+}
+
+.faqList details {
+  border-bottom: 0;
+}
+
+.faqList summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  list-style: none;
+}
+
+.faqList summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqChevron {
+  flex: 0 0 auto;
+  color: #426a45;
+  transition: transform 180ms ease;
+}
+
+.faqList details[open] .faqChevron {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 760px) {
+  .itineraryGrid.itineraryGridTwo,
+  .itineraryGrid.itineraryGridThree {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 639px) {
+  .destinationGrid.destinationGridTwo {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: none;
+  }
+
+  .destinationGrid.destinationGridTwo .destinationImage {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faqChevron {
+    transition: none;
   }
 }
 

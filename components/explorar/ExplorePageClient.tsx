@@ -10,6 +10,8 @@ import {
 } from "react";
 import {
   CalendarDays,
+  ChevronDown,
+  MapPin,
   Plane,
   Search,
   Sun,
@@ -40,7 +42,7 @@ import {
 import { Container } from "@/components/ui/Container";
 import styles from "@/app/explorar/explore.module.css";
 import { InvestDeskRequestDialog } from "@/components/sections/InvestDeskRequestDialog";
-import { SupportWhatsAppLink } from "@/components/ui/SupportWhatsAppLink";
+import { getSupportWhatsAppUrl } from "@/app/lib/support";
 import type { BackofficeContentEntry } from "@/app/lib/backoffice-models";
 
 type Filters = {
@@ -157,6 +159,7 @@ function writeFiltersToLocation(filters: Filters) {
 const practicalIcons = {
   access: Plane,
   season: Sun,
+  transport: MapPin,
 } satisfies Record<PracticalInformationIcon, LucideIcon>;
 
 const publishedDestinationCategories: Record<string, { PT: string; EN: string }> = {
@@ -225,6 +228,19 @@ export function ExplorePageClient({
     .replace("{shown}", String(filteredDestinations.length))
     .replace("{total}", String(publicExploreDestinations.length));
   const currentItinerary = itineraries[itineraryDays][itineraryFocus];
+  const visitorSupportWhatsAppUrl = getSupportWhatsAppUrl(
+    language === "PT"
+      ? "Olá VisitLundaSul, gostaria de apoio para planear uma visita à Lunda Sul."
+      : "Hello VisitLundaSul, I would like support planning a visit to Lunda Sul.",
+  );
+  const itineraryGridClass = [
+    styles.itineraryGrid,
+    itineraryDays === 1
+      ? styles.itineraryGridOne
+      : itineraryDays === 2
+        ? styles.itineraryGridTwo
+        : styles.itineraryGridThree,
+  ].join(" ");
   const selectedMunicipality = exploreMunicipalities.find(
     (item) => item.id === filters.municipio,
   );
@@ -375,7 +391,15 @@ export function ExplorePageClient({
           <div
             className={
               filteredDestinations.length > 0
-                ? `${styles.destinationGrid} portfolio-grid`
+                ? [
+                    styles.destinationGrid,
+                    filteredDestinations.length === 2
+                      ? styles.destinationGridTwo
+                      : filteredDestinations.length === 1
+                        ? styles.destinationGridSingle
+                        : "",
+                    "portfolio-grid",
+                  ].filter(Boolean).join(" ")
                 : undefined
             }
             id="destination-results-panel"
@@ -411,7 +435,7 @@ export function ExplorePageClient({
             </h2>
             <div className={`${styles.destinationGrid} portfolio-grid`}>
               {publishedDestinations.map((entry) => (
-                <article className={`${styles.destinationCard} portfolio-card`} key={entry.id}>
+                <article className={`${styles.destinationCard} portfolio-card flex flex-col`} key={entry.id}>
                   <div className={styles.destinationImage}>
                     <Image
                       src={entry.payload.image}
@@ -499,7 +523,7 @@ export function ExplorePageClient({
               </div>
             </div>
             <div
-              className={styles.itineraryGrid}
+              className={itineraryGridClass}
               aria-live="polite"
             >
               {currentItinerary.map((day) => (
@@ -522,9 +546,6 @@ export function ExplorePageClient({
             </div>
             <footer className={styles.itineraryFooter}>
               <p>{content.noReservations[language]}</p>
-              <Link className={styles.planVisitButton} href="/#contato">
-                {content.itinerarySupport[language]}
-              </Link>
             </footer>
           </div>
         </Container>
@@ -551,28 +572,45 @@ export function ExplorePageClient({
       <section className={styles.faqSection} aria-labelledby="explore-faq-title">
         <Container>
           <h2 id="explore-faq-title">{content.faqTitle[language]}</h2>
-          <div className={styles.faqList}>
+          <div className={`${styles.faqList} divide-y divide-slate-200`}>
             {exploreFaq.map((item) => (
               <details key={item.id}>
-                <summary>{item.question[language]}</summary>
+                <summary>
+                  <span>{item.question[language]}</span>
+                  <ChevronDown
+                    className={styles.faqChevron}
+                    size={17}
+                    aria-hidden="true"
+                  />
+                </summary>
                 <p>{item.answer[language]}</p>
               </details>
             ))}
           </div>
           <div className={styles.supportActions}>
-            <InvestDeskRequestDialog
-              className="explore-support-button"
-              initialNature="tourism_general"
-            >
-              {language === "PT" ? "Falar com a Equipa de Apoio ao Visitante" : "Talk to Visitor Support"}
-            </InvestDeskRequestDialog>
+            {visitorSupportWhatsAppUrl ? (
+              <a
+                className="explore-support-button"
+                href={visitorSupportWhatsAppUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {language === "PT" ? "Falar com a Equipa de Apoio ao Visitante" : "Talk to Visitor Support"}
+              </a>
+            ) : (
+              <InvestDeskRequestDialog
+                className="explore-support-button"
+                initialNature="tourism_general"
+              >
+                {language === "PT" ? "Falar com a Equipa de Apoio ao Visitante" : "Talk to Visitor Support"}
+              </InvestDeskRequestDialog>
+            )}
             <InvestDeskRequestDialog
               className="explore-reference-link"
               initialTab="track"
             >
               {language === "PT" ? "Já tem uma referência? Acompanhar pedido" : "Already have a reference? Track your request"}
             </InvestDeskRequestDialog>
-            <SupportWhatsAppLink className="support-whatsapp-link" />
           </div>
         </Container>
       </section>

@@ -6,9 +6,7 @@ import {
   BriefcaseBusiness,
   Factory,
   Hotel,
-  Landmark,
   MapPin,
-  MessageCircle,
   PackageCheck,
   Search,
   Truck,
@@ -17,11 +15,13 @@ import {
 } from "lucide-react";
 import { useEffect, useMemo, useState, type MouseEvent } from "react";
 import {
+  demoBusinessDirectoryItems,
   businessDirectoryItems,
   businessDirectorySectors,
   type BusinessDirectoryItem,
   type BusinessSectorId,
 } from "@/data/business-directory";
+import type { InvestmentSector } from "@/app/lib/submissions";
 import { officialMunicipalityNames } from "@/data/official-municipalities";
 import { SiteShell } from "@/app/components/site-shell";
 import { useLanguage } from "@/app/components/language-provider";
@@ -44,6 +44,26 @@ const sectorIcons: Record<BusinessSectorId, LucideIcon> = {
   support: BriefcaseBusiness,
 };
 
+const investmentSectorIds: BusinessSectorId[] = [
+  "tourism",
+  "mining",
+  "agriculture",
+  "support",
+];
+
+const investmentSectorCardTitles: Partial<Record<BusinessSectorId, { PT: string; EN: string }>> = {
+  agriculture: { PT: "Agroindústria e serviços", EN: "Agro-industry and services" },
+};
+
+const investDeskSectorByBusinessSector: Record<BusinessSectorId, InvestmentSector> = {
+  tourism: "tourism",
+  agriculture: "agroindustry",
+  mining: "mining",
+  logistics: "other",
+  culture: "other",
+  support: "other",
+};
+
 const defaultFilters: DirectoryFilters = {
   query: "",
   municipality: "",
@@ -53,32 +73,26 @@ const defaultFilters: DirectoryFilters = {
 
 const copy = {
   PT: {
-    eyebrow: "Empresas · Lunda Sul",
-    title: "Empresas e entidades",
-    intro: "Descubra empresas e entidades presentes na província, conheça os seus perfis, actividades e localização e envie pedidos através do Invest Desk.",
+    eyebrow: "Empresas & Oportunidades • Lunda Sul",
+    title: "Ecossistema Empresarial e Oportunidades",
+    intro: "Conheça os sectores com potencial de investimento na província e ligue-se a empresas, parceiros e instituições locais.",
     profileUnit: "Perfil",
     profiles: "Perfis",
     sectorUnit: "Sector",
     sectors: "Sectores",
     municipalityUnit: "Município",
     municipalities: "Municípios",
-    viewBusinesses: "Ver empresas",
+    viewBusinesses: "Explorar empresas",
+    scheduleMeeting: "Agendar Reunião / Invest Desk",
     registerAction: "Solicitar Registo de Empresa",
-    benefitsTitle: "Porque estar na montra",
-    profileBenefitTitle: "Perfil próprio",
-    profileBenefit: "Apresente a entidade, a sua descrição e localização num perfil empresarial.",
-    contactBenefitTitle: "Canal de pedidos",
-    contactBenefit: "Encaminhe pedidos de informação ou parceria através do Invest Desk.",
-    presenceBenefitTitle: "Presença institucional",
-    presenceBenefit: "Uma área dedicada à promoção empresarial, turística e de investimento da Lunda Sul.",
-    sectorSectionTitle: "Sectores representados",
-    allSectorsChip: "Todos os sectores",
+    sectorSectionTitle: "Setores com Oportunidade de Investimento",
+    filterSector: "Filtrar empresas",
+    expressInterest: "Manifestar interesse",
     search: "Pesquisar nome ou actividade",
     municipality: "Município",
     allMunicipalities: "Todos os municípios",
     sector: "Sector",
-    allSectors: "Todos os sectores",
-    directory: "Montra empresarial",
+    directory: "Montra Empresarial",
     clear: "Limpar filtros",
     noResults: "Não encontrámos empresas com estes critérios. Experimente alterar a pesquisa ou limpar os filtros.",
     noProfiles: "Não existem perfis públicos para apresentar.",
@@ -86,38 +100,33 @@ const copy = {
     profile: "Perfil Completo",
     closeProfile: "Fechar Perfil",
     requestProposal: "Solicitar Proposta",
-    productsAndServices: "Principais produtos e serviços",
+    areasOfActivity: "Áreas de actuação",
     phone: "Telefone / WhatsApp",
     email: "E-mail comercial",
     website: "Website / Rede social",
+    demoProfile: "Perfil demonstrativo",
   },
   EN: {
-    eyebrow: "Businesses · Lunda Sul",
-    title: "Businesses and organisations",
-    intro: "Discover businesses and organisations in the province, explore their profiles, activities and locations, and send requests through the Invest Desk.",
+    eyebrow: "Businesses & Opportunities • Lunda Sul",
+    title: "Business Ecosystem and Opportunities",
+    intro: "Explore the province's investment sectors and connect with local businesses, partners and institutions.",
     profileUnit: "Profile",
     profiles: "Profiles",
     sectorUnit: "Sector",
     sectors: "Sectors",
     municipalityUnit: "Municipality",
     municipalities: "Municipalities",
-    viewBusinesses: "View businesses",
+    viewBusinesses: "Explore businesses",
+    scheduleMeeting: "Schedule a Meeting / Invest Desk",
     registerAction: "Request Company Registration",
-    benefitsTitle: "Why join the directory",
-    profileBenefitTitle: "Your own profile",
-    profileBenefit: "Present the organisation, its description and location in a business profile.",
-    contactBenefitTitle: "Request channel",
-    contactBenefit: "Route information or partnership requests through the Invest Desk.",
-    presenceBenefitTitle: "Institutional presence",
-    presenceBenefit: "A space dedicated to business, tourism and investment promotion in Lunda Sul.",
-    sectorSectionTitle: "Sectors represented",
-    allSectorsChip: "All sectors",
+    sectorSectionTitle: "Sectors with Investment Opportunities",
+    filterSector: "Filter businesses",
+    expressInterest: "Express interest",
     search: "Search name or activity",
     municipality: "Municipality",
     allMunicipalities: "All municipalities",
     sector: "Sector",
-    allSectors: "All sectors",
-    directory: "Business directory",
+    directory: "Business Directory",
     clear: "Clear filters",
     noResults: "We couldn't find businesses matching these criteria. Try changing your search or clearing the filters.",
     noProfiles: "There are no public profiles to display.",
@@ -125,10 +134,11 @@ const copy = {
     profile: "Full Profile",
     closeProfile: "Close Profile",
     requestProposal: "Request a Proposal",
-    productsAndServices: "Main products and services",
+    areasOfActivity: "Areas of activity",
     phone: "Phone / WhatsApp",
     email: "Business email",
     website: "Website / Social media",
+    demoProfile: "Demonstration profile",
   },
 } as const;
 
@@ -161,8 +171,12 @@ export default function EmpresasPageClient({
   const directoryItems = useMemo(
     () => {
       const itemsById = new Map<string, BusinessDirectoryItem>();
-      for (const item of [...businessDirectoryItems, ...publishedBusinesses]) {
-        if (!item.isDemonstration && !itemsById.has(item.id)) {
+      for (const item of [
+        ...businessDirectoryItems,
+        ...demoBusinessDirectoryItems,
+        ...publishedBusinesses,
+      ]) {
+        if (!itemsById.has(item.id)) {
           itemsById.set(item.id, item);
         }
       }
@@ -178,6 +192,20 @@ export default function EmpresasPageClient({
       }),
     [directoryItems],
   );
+  const investmentSectors = useMemo(
+    () =>
+      investmentSectorIds.flatMap((id) => {
+        const sector = businessDirectorySectors.find((entry) => entry.id === id);
+        if (!sector) return [];
+        return [
+          {
+            ...sector,
+            count: directoryItems.filter((item) => item.sectorId === id).length,
+          },
+        ];
+      }),
+    [directoryItems],
+  );
   const availableSectorIds = useMemo(
     () => representedSectors.map((sector) => sector.id),
     [representedSectors],
@@ -187,7 +215,7 @@ export default function EmpresasPageClient({
   ).size;
   const [filters, setFilters] = useState<DirectoryFilters>(defaultFilters);
   const [filtersReady, setFiltersReady] = useState(false);
-  const [expandedProfileId, setExpandedProfileId] = useState<string | null>(null);
+  const [expandedId, setExpandedId] = useState<string | null>(null);
 
   useEffect(() => {
     const syncFromUrl = () => {
@@ -269,11 +297,6 @@ export default function EmpresasPageClient({
     );
   };
 
-  const benefits = [
-    { Icon: Building2, title: text.profileBenefitTitle, description: text.profileBenefit },
-    { Icon: MessageCircle, title: text.contactBenefitTitle, description: text.contactBenefit },
-    { Icon: Landmark, title: text.presenceBenefitTitle, description: text.presenceBenefit },
-  ];
   const metrics = [
     {
       Icon: Building2,
@@ -301,17 +324,17 @@ export default function EmpresasPageClient({
               <p className="business-redesign-eyebrow">{text.eyebrow}</p>
               <h1 id="business-page-title">{text.title}</h1>
               <p className="business-redesign-hero-intro">{text.intro}</p>
-              <div className="business-redesign-metrics" aria-label={text.directory}>
-                {metrics.map(({ Icon, value, label }) => (
-                  <div className="business-redesign-metric" key={label}>
-                    <Icon size={18} aria-hidden="true" />
-                    <strong>{value}</strong>
-                    <span>{label}</span>
-                  </div>
-                ))}
-              </div>
               <div className="business-redesign-hero-actions">
-                <a className="business-redesign-hero-primary" href="#diretorio" onClick={scrollToDirectory}>
+                <InvestDeskRequestDialog
+                  className="business-redesign-hero-primary"
+                  initialNature="meeting"
+                  initialSector="other"
+                  municipality="Saurimo"
+                >
+                  {text.scheduleMeeting}
+                  <ArrowRight size={16} aria-hidden="true" />
+                </InvestDeskRequestDialog>
+                <a className="business-redesign-hero-secondary" href="#diretorio" onClick={scrollToDirectory}>
                   {text.viewBusinesses}
                   <ArrowRight size={16} aria-hidden="true" />
                 </a>
@@ -324,46 +347,64 @@ export default function EmpresasPageClient({
                 )}
               </div>
             </div>
-          </div>
-        </section>
-
-        <section className="business-redesign-container business-redesign-benefits" aria-labelledby="business-benefits-title">
-          <h2 id="business-benefits-title">{text.benefitsTitle}</h2>
-          <div className="business-redesign-benefit-grid">
-            {benefits.map(({ Icon, title, description }) => (
-              <article className="business-redesign-benefit" key={title}>
-                <Icon size={22} aria-hidden="true" />
-                <h3>{title}</h3>
-                <p>{description}</p>
-              </article>
-            ))}
+            <div className="business-redesign-hero-aside" aria-label={text.directory}>
+              <p>{language === "PT" ? "Visão do ecossistema" : "Ecosystem overview"}</p>
+              <div className="business-redesign-metrics">
+                {metrics.map(({ Icon, value, label }) => (
+                  <div className="business-redesign-metric" key={label}>
+                    <Icon size={18} aria-hidden="true" />
+                    <strong>{value}</strong>
+                    <span>{label}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
         <section className="business-redesign-sectors" aria-labelledby="business-sectors-title">
           <div className="business-redesign-container">
             <h2 id="business-sectors-title">{text.sectorSectionTitle}</h2>
-            <div className="business-redesign-sector-chips" role="group" aria-label={text.sectorSectionTitle}>
-              <button
-                type="button"
-                className={!filters.sector ? "is-active" : ""}
-                aria-pressed={!filters.sector}
-                onClick={() => updateFilter("sector", "")}
-              >
-                {text.allSectorsChip}
-              </button>
-              {representedSectors.map((sector) => (
-                <button
-                  type="button"
-                  className={filters.sector === sector.id ? "is-active" : ""}
-                  aria-pressed={filters.sector === sector.id}
-                  key={sector.id}
-                  onClick={() => updateFilter("sector", sector.id)}
-                >
-                  {sector.title[language]}
-                  <span>{sector.count}</span>
-                </button>
-              ))}
+            <div className="business-redesign-sector-grid">
+              {investmentSectors.map((sector) => {
+                const Icon = sectorIcons[sector.id];
+                return (
+                  <article className="business-redesign-sector-card" key={sector.id}>
+                    <div className="business-redesign-sector-icon">
+                      <Icon size={21} aria-hidden="true" />
+                    </div>
+                    <h3>{investmentSectorCardTitles[sector.id]?.[language] ?? sector.title[language]}</h3>
+                    <p>{sector.opportunity[language]}</p>
+                    <span className="business-redesign-sector-count">
+                      {sector.count} {sector.count === 1 ? text.profileUnit.toLowerCase() : text.profiles.toLowerCase()}
+                    </span>
+                    <div className="business-redesign-sector-actions">
+                      <button
+                        type="button"
+                        aria-pressed={filters.sector === sector.id}
+                        onClick={() => {
+                          updateFilter("sector", sector.id);
+                          document.getElementById("diretorio")?.scrollIntoView({
+                            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+                              ? "auto"
+                              : "smooth",
+                          });
+                        }}
+                      >
+                        {text.filterSector}
+                      </button>
+                      <InvestDeskRequestDialog
+                        className="business-redesign-sector-interest"
+                        subject="business"
+                        initialNature="interest"
+                        initialSector={investDeskSectorByBusinessSector[sector.id]}
+                      >
+                        {text.expressInterest}
+                      </InvestDeskRequestDialog>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -373,7 +414,7 @@ export default function EmpresasPageClient({
             <div>
               <h2>{text.directory}</h2>
             </div>
-            {hasActiveFilters && filteredItems.length > 0 && (
+            {hasActiveFilters && (
               <span className="business-redesign-result-count" role="status" aria-live="polite">
                 {filteredItems.length} {filteredItems.length === 1 ? text.profileUnit.toLowerCase() : text.profiles.toLowerCase()}
               </span>
@@ -398,14 +439,7 @@ export default function EmpresasPageClient({
                 {officialMunicipalityNames.names.map((name) => <option key={name}>{name}</option>)}
               </select>
             </label>
-            <label>
-              <span className="business-redesign-visually-hidden">{text.sector}</span>
-              <select aria-label={text.sector} value={filters.sector} onChange={(event) => updateFilter("sector", event.target.value as BusinessSectorId | "")}>
-                <option value="">{text.allSectors}</option>
-                {representedSectors.map((sector) => <option key={sector.id} value={sector.id}>{sector.title[language]}</option>)}
-              </select>
-            </label>
-            {filteredItems.length > 0 && (
+            {hasActiveFilters && (
               <button type="button" className="business-redesign-clear" onClick={clearFilters}>
                 {text.clear}
               </button>
@@ -413,17 +447,20 @@ export default function EmpresasPageClient({
           </div>
 
           {filteredItems.length ? (
-            <div className="business-redesign-grid portfolio-grid">
+            <div className="business-redesign-grid portfolio-grid items-start">
               {filteredItems.map((item) => {
                 const Icon = sectorIcons[item.sectorId];
                 const sector = businessDirectorySectors.find((entry) => entry.id === item.sectorId);
-                const profileExpanded = expandedProfileId === item.id;
+                const profileExpanded = expandedId === item.id;
                 return (
-                  <article className="business-redesign-card portfolio-card portfolio-card-no-image" key={item.id}>
+                  <article className="business-redesign-card portfolio-card portfolio-card-no-image items-start" key={item.id}>
                     <div className="business-redesign-card-top">
                       <div className="business-redesign-card-icon"><Icon size={22} aria-hidden="true" /></div>
                       <div className="business-redesign-card-meta">
                         {sector && <span className="business-redesign-sector">{sector.title[language]}</span>}
+                        {item.isDemonstration && (
+                          <span className="business-redesign-demo-label">{text.demoProfile}</span>
+                        )}
                         {item.municipality && (
                           <span className="business-redesign-municipality">
                             <MapPin size={14} aria-hidden="true" />
@@ -434,25 +471,6 @@ export default function EmpresasPageClient({
                     </div>
                     <h3 className="portfolio-card-title">{item.name[language]}</h3>
                     <p className="business-redesign-description portfolio-card-description">{item.description[language]}</p>
-                    <div className="business-redesign-card-actions portfolio-card-actions">
-                      <button
-                        type="button"
-                        aria-expanded={profileExpanded}
-                        aria-controls={`business-profile-${item.id}`}
-                        onClick={() => setExpandedProfileId(profileExpanded ? null : item.id)}
-                      >
-                        {profileExpanded ? text.closeProfile : text.profile}
-                      </button>
-                      <InvestDeskRequestDialog
-                        className="business-redesign-proposal"
-                        subject="business"
-                        initialNature="partnership"
-                        institution={item.name[language]}
-                        municipality={item.municipality}
-                      >
-                        {text.requestProposal}
-                      </InvestDeskRequestDialog>
-                    </div>
                     <div
                       className="business-redesign-profile"
                       id={`business-profile-${item.id}`}
@@ -466,7 +484,7 @@ export default function EmpresasPageClient({
                         {item.municipality && <div><dt>{text.municipality}</dt><dd>{item.municipality}</dd></div>}
                         {item.productsAndServices?.[language] && (
                           <div>
-                            <dt>{text.productsAndServices}</dt>
+                            <dt>{text.areasOfActivity}</dt>
                             <dd>{item.productsAndServices[language]}</dd>
                           </div>
                         )}
@@ -503,10 +521,21 @@ export default function EmpresasPageClient({
                           </div>
                         )}
                       </dl>
+                    </div>
+                    <div className="business-redesign-card-actions portfolio-card-actions">
+                      <button
+                        type="button"
+                        aria-expanded={profileExpanded}
+                        aria-controls={`business-profile-${item.id}`}
+                        onClick={() => setExpandedId(profileExpanded ? null : item.id)}
+                      >
+                        {profileExpanded ? text.closeProfile : text.profile}
+                      </button>
                       <InvestDeskRequestDialog
-                        className="business-redesign-profile-proposal"
+                        className="business-redesign-proposal"
                         subject="business"
                         initialNature="partnership"
+                        initialSector={investDeskSectorByBusinessSector[item.sectorId]}
                         institution={item.name[language]}
                         municipality={item.municipality}
                       >

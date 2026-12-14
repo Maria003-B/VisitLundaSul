@@ -52,7 +52,7 @@ export function DestinoCard({
   ].filter(({ value }) => value !== null);
 
   return (
-    <article className={`${styles.destinationCard} portfolio-card`}>
+    <article className={`${styles.destinationCard} portfolio-card flex flex-col`}>
       <div className={styles.destinationImage}>
         <Image
           src={destination.image}
@@ -64,7 +64,7 @@ export function DestinoCard({
           style={{ objectPosition: destination.focal }}
         />
       </div>
-      <div className={styles.destinationBody}>
+      <div className={`${styles.destinationBody} flex flex-1 flex-col`}>
         <div className={styles.destinationMeta}>
           <strong>{municipality?.label[language]}</strong>
           <span aria-hidden="true">·</span>
@@ -95,7 +95,7 @@ export function DestinoCard({
             <span key={tag[language]}>{tag[language]}</span>
           ))}
         </div>
-        <footer className={`${styles.destinationFooter} portfolio-card-actions`}>
+        <footer className={`${styles.destinationFooter} portfolio-card-actions mt-auto`}>
           <Link href={`/explorar/${destination.slug}`}>
             {exploreContent.details[language]}
             <ArrowUpRight size={15} aria-hidden="true" />

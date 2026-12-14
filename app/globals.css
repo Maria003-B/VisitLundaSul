@@ -15817,7 +15817,7 @@ body > .site-footer a:focus-visible {
   margin: 0;
   color: #203b2a;
   font-family: var(--font-serif);
-  font-size: clamp(32px, 4.2vw, 54px);
+  font-size: clamp(38px, 5vw, 64px);
   line-height: 1.08;
 }
 
@@ -16181,7 +16181,7 @@ body > .site-footer a:focus-visible {
   }
 
   .business-page .business-redesign-hero h1 {
-    font-size: clamp(25px, 7vw, 34px);
+    font-size: clamp(32px, 8vw, 42px);
   }
 
   .business-page .business-redesign-hero-intro {
@@ -16270,6 +16270,348 @@ body > .site-footer a:focus-visible {
 @media (max-width: 680px) and (max-height: 600px) {
   .business-page .business-redesign-hero {
     padding-block: 20px;
+  }
+}
+
+.business-page .business-redesign-hero {
+  padding-block: clamp(24px, 3.5vw, 42px);
+  background: #f5f7f3;
+}
+
+.business-page .business-redesign-hero-grid {
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+}
+
+.business-page .business-redesign-hero-content {
+  max-width: 760px;
+}
+
+.business-page .business-redesign-eyebrow {
+  color: #2f5233;
+}
+
+.business-page .business-redesign-hero h1,
+.business-page .business-redesign-sectors h2,
+.business-page .business-redesign-directory h2 {
+  color: #0f172a;
+  font-family: var(--font-sans);
+}
+
+.business-page .business-redesign-hero-intro,
+.business-page .business-redesign-metric span {
+  color: #475569;
+}
+
+.business-page .business-redesign-hero-aside {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgb(15 23 42 / 5%);
+}
+
+.business-page .business-redesign-hero-aside > p {
+  margin: 0 0 12px;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.business-page .business-redesign-metrics {
+  gap: 8px;
+  margin: 0;
+}
+
+.business-page .business-redesign-metric {
+  display: grid;
+  min-height: 88px;
+  grid-template-columns: auto 1fr;
+  align-content: center;
+  gap: 3px 7px;
+  border-color: #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 8px;
+  color: #2f5233;
+}
+
+.business-page .business-redesign-metric strong {
+  color: #0f172a;
+  font-size: 18px;
+}
+
+.business-page .business-redesign-metric span {
+  grid-column: 1 / -1;
+  font-size: 10px;
+}
+
+.business-page .business-redesign-hero-primary {
+  border-color: #2f5233;
+  background: #2f5233;
+}
+
+.business-page .business-redesign-hero-secondary {
+  border-color: #2f5233;
+  color: #2f5233;
+}
+
+.business-page .business-redesign-hero-primary:hover {
+  background: #244027;
+}
+
+.business-page .business-redesign-hero-secondary:hover {
+  background: #f8fafc;
+}
+
+.business-page .business-redesign-sectors {
+  border-block: 1px solid #e2e8f0;
+  padding-block: 34px;
+  background: #f8fafc;
+}
+
+.business-page .business-redesign-sector-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.business-page .business-redesign-sector-card {
+  display: flex;
+  min-width: 0;
+  min-height: 260px;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgb(15 23 42 / 3%);
+}
+
+.business-page .business-redesign-sector-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 9px;
+  background: #f1f5f2;
+  color: #2f5233;
+}
+
+.business-page .business-redesign-sector-card h3 {
+  margin: 14px 0 7px;
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.business-page .business-redesign-sector-card > p {
+  display: -webkit-box;
+  min-height: calc(2 * 1.5em);
+  overflow: hidden;
+  margin: 0;
+  color: #475569;
+  font-size: 12px;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.business-page .business-redesign-sector-count {
+  margin-top: 14px;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.business-page .business-redesign-sector-actions {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.business-page .business-redesign-sector-actions button {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #2f5233;
+  border-radius: 7px;
+  padding: 8px 10px;
+  background: #2f5233;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+}
+
+.business-page .business-redesign-sector-actions button:hover {
+  background: #244027;
+}
+
+.business-page .business-redesign-sector-actions .business-redesign-sector-interest {
+  background: #fff;
+  color: #2f5233;
+}
+
+.business-page .business-redesign-sector-actions .business-redesign-sector-interest:hover {
+  background: #f8fafc;
+}
+
+.business-page .business-redesign-directory {
+  padding-block: 34px 46px;
+}
+
+.business-page .business-redesign-filters {
+  grid-template-columns: minmax(0, 1.4fr) minmax(220px, .8fr) auto;
+  border-color: #e2e8f0;
+  background: #f8fafc;
+}
+
+.business-page .business-redesign-filters select,
+.business-page .business-redesign-search {
+  border-color: #e2e8f0;
+}
+
+.business-page .business-redesign-grid {
+  align-items: start;
+  gap: 24px;
+}
+
+.business-page .business-redesign-card {
+  min-height: 0;
+  align-self: start;
+  border-color: #e2e8f0;
+  background: #fff;
+}
+
+.business-page .business-redesign-card-icon {
+  background: #f1f5f2;
+  color: #2f5233;
+}
+
+.business-page .business-redesign-card-meta {
+  grid-template-columns: 1fr;
+}
+
+.business-page .business-redesign-demo-label {
+  width: fit-content;
+  border-radius: 999px;
+  padding: 3px 7px;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.business-page .business-redesign-card h3 {
+  color: #0f172a;
+}
+
+.business-page .business-redesign-card .business-redesign-description,
+.business-page .business-redesign-profile-description,
+.business-page .business-redesign-profile dd {
+  color: #475569;
+}
+
+.business-page .business-redesign-profile {
+  margin-top: 14px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 14px;
+}
+
+.business-page .business-redesign-profile dl {
+  gap: 12px;
+}
+
+.business-page .business-redesign-profile dt {
+  color: #475569;
+}
+
+.business-page .business-redesign-card-actions button,
+.business-page .business-redesign-proposal {
+  border-color: #2f5233;
+}
+
+.business-page .business-redesign-card-actions button:first-child {
+  background: #fff;
+  color: #2f5233;
+}
+
+.business-page .business-redesign-card-actions button:first-child:hover {
+  background: #f8fafc;
+}
+
+.business-page .business-redesign-proposal {
+  background: #2f5233;
+  color: #fff;
+}
+
+.business-page .business-redesign-proposal:hover {
+  background: #244027;
+}
+
+.business-page :is(
+  .business-redesign-sector-actions button,
+  .business-redesign-sector-interest
+):focus-visible {
+  outline: 3px solid #f5bc45;
+  outline-offset: 3px;
+}
+
+@media (max-width: 960px) {
+  .business-page .business-redesign-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(250px, .75fr);
+    gap: 24px;
+  }
+
+  .business-page .business-redesign-sector-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .business-page .business-redesign-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .business-page .business-redesign-hero-aside {
+    padding: 14px;
+  }
+
+  .business-page .business-redesign-metric {
+    min-height: 72px;
+  }
+
+  .business-page .business-redesign-sector-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .business-page .business-redesign-sector-card {
+    min-height: 0;
+  }
+
+  .business-page .business-redesign-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .business-page .business-redesign-filters > label,
+  .business-page .business-redesign-clear {
+    width: 100%;
+  }
+
+  .business-page .business-redesign-sector-actions {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

@@ -80,10 +80,6 @@ export const exploreContent = {
     PT: "O portal não realiza reservas nem pagamentos online.",
     EN: "The portal does not process online bookings or payments.",
   },
-  itinerarySupport: {
-    PT: "Solicitar Apoio ao Roteiro",
-    EN: "Request Itinerary Support",
-  },
   practicalTitle: {
     PT: "Informação prática para planear a visita",
     EN: "Practical information for planning a visit",

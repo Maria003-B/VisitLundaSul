@@ -57,8 +57,8 @@ using the editorial dashboard; status changes and content edits are recorded
 in the database audit log.
 
 The portal does not contain an official VisitLundaSul WhatsApp number yet. The
-WhatsApp action stays unavailable until `SUPPORT_WHATSAPP_NUMBER` in the
-application configuration is replaced with the verified digits-only number.
+WhatsApp action stays unavailable until `NEXT_PUBLIC_WHATSAPP_NUMBER` is set
+to the verified digits-only number, including Angola's `244` country code.
 Do not use a placeholder phone number in production.
 
 The URL must use HTTPS (HTTP is allowed only for a local development receiver).

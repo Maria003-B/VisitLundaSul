@@ -18,7 +18,6 @@ import {
   type InvestmentSectorId,
 } from "@/data/investment-page";
 import type { InvestmentSector } from "@/app/lib/submissions";
-import { officialMunicipalityNames } from "@/data/official-municipalities";
 import { SiteShell } from "@/app/components/site-shell";
 import { useLanguage } from "@/app/components/language-provider";
 import { InvestDeskRequestDialog } from "@/components/sections/InvestDeskRequestDialog";
@@ -50,23 +49,37 @@ const copy = {
     sectors: "Sectores de interesse",
     sectorsIntro:
       "Áreas com potencial para propostas privadas na província.",
-    opportunities: "Áreas para propostas",
-    opportunitiesIntro:
-      "Descrições sectoriais para orientar a apresentação de propostas ao Invest Desk.",
-    opportunityCount: "áreas sectoriais",
-    municipality: "municípios",
+    strategicSectorCount: "Sectores estratégicos",
+    coveredMunicipalities: "Municípios abrangidos",
+    institutionalSupport: "Acompanhamento institucional",
     allSectors: "Todos os sectores",
     details: "Ver detalhe da área",
-    areaLabel: "Área sectorial",
-    noOpportunities: "Não existem áreas sectoriais publicadas para este sector.",
     detailTitle: "Detalhe da área",
     closeDetails: "Fechar detalhe",
+    processTitle: "Como funciona o processo",
+    processIntro:
+      "Etapas para submissão e acompanhamento de iniciativas privadas através do Invest Desk.",
+    processSteps: [
+      {
+        number: "01",
+        title: "Manifestação de Interesse",
+        description:
+          "Submissão do perfil do investidor e enquadramento da ideia de negócio no portal.",
+      },
+      {
+        number: "02",
+        title: "Análise e Enquadramento",
+        description:
+          "Avaliação técnica pela equipa provincial e identificação de incentivos ou parcerias locais.",
+      },
+      {
+        number: "03",
+        title: "Reunião Institucional",
+        description:
+          "Agendamento de sessão presencial ou virtual com o Invest Desk para apresentação do dossiê.",
+      },
+    ],
     desk: "Invest Desk",
-    formTitle: "Fale com o Invest Desk",
-    formIntro:
-      "Submeta uma manifestação de interesse ou peça uma reunião através do atendimento institucional VisitLundaSul.",
-    meeting: "Marcar uma Reunião",
-    interest: "Manifestar Interesse",
   },
   EN: {
     eyebrow: "Investment · Lunda Sul",
@@ -78,23 +91,37 @@ const copy = {
     sectors: "Sectors of interest",
     sectorsIntro:
       "Areas with potential for private proposals in the province.",
-    opportunities: "Areas open to proposals",
-    opportunitiesIntro:
-      "Sector descriptions to guide the submission of proposals to the Invest Desk.",
-    opportunityCount: "sector areas",
-    municipality: "municipalities",
+    strategicSectorCount: "Strategic sectors",
+    coveredMunicipalities: "Municipalities covered",
+    institutionalSupport: "Institutional support",
     allSectors: "All sectors",
     details: "View area details",
-    areaLabel: "Sector area",
-    noOpportunities: "There are no sector areas published for this sector.",
     detailTitle: "Area details",
     closeDetails: "Close details",
+    processTitle: "How the process works",
+    processIntro:
+      "Steps for submitting and following private initiatives through the Invest Desk.",
+    processSteps: [
+      {
+        number: "01",
+        title: "Expression of Interest",
+        description:
+          "Submit the investor profile and outline the business idea through the portal.",
+      },
+      {
+        number: "02",
+        title: "Review and Guidance",
+        description:
+          "Provincial team technical review and identification of incentives or local partnerships.",
+      },
+      {
+        number: "03",
+        title: "Institutional Meeting",
+        description:
+          "Schedule an in-person or virtual session with the Invest Desk to present the dossier.",
+      },
+    ],
     desk: "Invest Desk",
-    formTitle: "Contact the Invest Desk",
-    formIntro:
-      "Submit an expression of interest or request a meeting through VisitLundaSul institutional support.",
-    meeting: "Schedule a Meeting",
-    interest: "Express Interest",
   },
 } as const;
 
@@ -111,45 +138,70 @@ export default function InvestirPageClient({
   );
   const [activeSector, setActiveSector] = useState<InvestmentSectorId | "all">("all");
   const [selectedListingId, setSelectedListingId] = useState<string | null>(null);
+  const [selectedAreaId, setSelectedAreaId] = useState<InvestmentSectorId | null>(null);
 
   useEffect(() => {
-    const syncListingFromUrl = () => {
-      const requestedId = new URLSearchParams(window.location.search).get("ficha");
-      setSelectedListingId(
-        allListings.some((listing) => listing.id === requestedId)
-          ? requestedId
-          : null,
+    const syncAreaFromUrl = () => {
+      const params = new URLSearchParams(window.location.search);
+      const requestedAreaId = params.get("area");
+      const requestedArea = investmentPageSectors.find(
+        (sector) => sector.id === requestedAreaId,
       );
+      const requestedListingId = params.get("ficha");
+      const requestedListing = allListings.find(
+        (listing) => listing.id === requestedListingId,
+      );
+
+      if (requestedArea) {
+        setSelectedAreaId(requestedArea.id);
+        setSelectedListingId(null);
+      } else if (requestedListing) {
+        setSelectedAreaId(requestedListing.sectorId);
+        setSelectedListingId(requestedListing.id);
+      } else {
+        setSelectedAreaId(null);
+        setSelectedListingId(null);
+      }
     };
 
-    syncListingFromUrl();
-    window.addEventListener("popstate", syncListingFromUrl);
-    return () => window.removeEventListener("popstate", syncListingFromUrl);
+    syncAreaFromUrl();
+    window.addEventListener("popstate", syncAreaFromUrl);
+    return () => window.removeEventListener("popstate", syncAreaFromUrl);
   }, [allListings]);
 
-  const visibleListings = useMemo(
+  const visibleSectors = useMemo(
     () =>
-      allListings.filter(
-        (listing) => activeSector === "all" || listing.sectorId === activeSector,
+      investmentPageSectors.filter(
+        (sector) => activeSector === "all" || sector.id === activeSector,
       ),
-    [activeSector, allListings],
+    [activeSector],
   );
   const selectedListing = allListings.find(
     (listing) => listing.id === selectedListingId,
   );
+  const selectedArea = investmentPageSectors.find(
+    (sector) => sector.id === selectedAreaId,
+  );
 
-  const openListing = (
+  useEffect(() => {
+    if (selectedAreaId) {
+      document.getElementById("ficha-detalhe")?.scrollIntoView();
+    }
+  }, [selectedAreaId]);
+
+  const openArea = (
     event: React.MouseEvent<HTMLAnchorElement>,
-    listingId: string,
+    sectorId: InvestmentSectorId,
   ) => {
     event.preventDefault();
-    window.history.pushState(null, "", `/investir?ficha=${encodeURIComponent(listingId)}`);
-    setSelectedListingId(listingId);
-    document.getElementById("ficha-detalhe")?.scrollIntoView();
+    window.history.pushState(null, "", `/investir?area=${encodeURIComponent(sectorId)}`);
+    setSelectedAreaId(sectorId);
+    setSelectedListingId(null);
   };
 
-  const closeListing = () => {
+  const closeAreaDetails = () => {
     window.history.pushState(null, "", "/investir");
+    setSelectedAreaId(null);
     setSelectedListingId(null);
   };
 
@@ -176,10 +228,31 @@ export default function InvestirPageClient({
                 </InvestDeskRequestDialog>
               </div>
             </div>
-            <div className="invest-redesign-stats" aria-label={text.opportunities}>
-              <div><strong>{investmentPageSectors.length}</strong><span>{text.sectors}</span></div>
-              <div><strong>{allListings.length}</strong><span>{text.opportunityCount}</span></div>
-              <div><strong>{officialMunicipalityNames.names.length}</strong><span>{text.municipality}</span></div>
+            <div className="invest-redesign-stats" aria-label={text.sectors}>
+              <div><strong>{investmentPageSectors.length}</strong><span>{text.strategicSectorCount}</span></div>
+              <div><strong>4</strong><span>{text.coveredMunicipalities}</span></div>
+              <div><strong>100%</strong><span>{text.institutionalSupport}</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section className="invest-redesign-section" id="processo">
+          <div className="invest-redesign-container">
+            <SectionHeader
+              eyebrow={text.desk}
+              title={text.processTitle}
+              description={text.processIntro}
+            />
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+              {text.processSteps.map((step) => (
+                <article className="invest-redesign-sector-card portfolio-card flex flex-col" key={step.number}>
+                  <div className="invest-redesign-sector-copy flex-1">
+                    <span className="invest-redesign-sector-number">{step.number}</span>
+                    <h3 className="portfolio-card-title">{step.title}</h3>
+                    <p className="portfolio-card-description">{step.description}</p>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </section>
@@ -191,40 +264,19 @@ export default function InvestirPageClient({
               title={text.sectors}
               description={text.sectorsIntro}
             />
-            <div className="invest-redesign-sector-grid portfolio-grid">
-              {investmentPageSectors.map((sector) => {
-                const Icon = sectorIcons[sector.id];
-                return (
-                  <article className="invest-redesign-sector-card portfolio-card" key={sector.id}>
-                    <div className="invest-redesign-sector-image">
-                      {sector.image ? (
-                        <Image src={sector.image} alt="" fill priority={sector.number === "01"} sizes="(max-width: 700px) 100vw, 33vw" className="object-contain" quality={90} />
-                      ) : (
-                        <span className="invest-redesign-sector-placeholder"><Icon size={42} aria-hidden="true" /></span>
-                      )}
-                    </div>
-                    <div className="invest-redesign-sector-copy">
-                      <span className="invest-redesign-icon"><Icon size={20} aria-hidden="true" /></span>
-                      <span className="invest-redesign-sector-number">{sector.number}</span>
-                      <h3 className="portfolio-card-title">{sector.title[language]}</h3>
-                      <p className="portfolio-card-description">{sector.summary[language]}</p>
-                    </div>
-                  </article>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
-        <section className="invest-redesign-section invest-redesign-listings" id="oportunidades">
-          <div className="invest-redesign-container">
-            <SectionHeader
-              eyebrow={language === "PT" ? "Propostas" : "Proposals"}
-              title={text.opportunities}
-              description={text.opportunitiesIntro}
-            />
-            <div className="invest-redesign-filter-row" role="group" aria-label={text.sectors}>
-              <button type="button" aria-pressed={activeSector === "all"} onClick={() => setActiveSector("all")}>{text.allSectors}</button>
+            <div
+              className="invest-redesign-filter-row"
+              id="oportunidades"
+              role="group"
+              aria-label={text.sectors}
+            >
+              <button
+                type="button"
+                aria-pressed={activeSector === "all"}
+                onClick={() => setActiveSector("all")}
+              >
+                {text.allSectors}
+              </button>
               {investmentPageSectors.map((sector) => (
                 <button
                   type="button"
@@ -236,85 +288,71 @@ export default function InvestirPageClient({
                 </button>
               ))}
             </div>
-            {visibleListings.length ? (
-              <div className="invest-redesign-listing-grid portfolio-grid">
-                {visibleListings.map((listing) => {
-                  const sector = investmentPageSectors.find((item) => item.id === listing.sectorId);
-                  const ListingIcon = sectorIcons[listing.sectorId];
-                  return (
-                    <article className="invest-redesign-listing-card portfolio-card portfolio-card-no-image" key={listing.id}>
-                      <div className="invest-redesign-listing-top">
-                        <span className="invest-redesign-listing-icon" aria-hidden="true">
-                          <ListingIcon size={17} />
-                        </span>
-                        <span>{text.areaLabel}</span>
-                      </div>
-                      <p className="invest-redesign-listing-sector">{sector?.title[language]}</p>
-                      <h3 className="portfolio-card-title">{listing.title[language]}</h3>
-                      <p className="portfolio-card-description">{listing.summary[language]}</p>
-                      <div className="invest-redesign-listing-actions portfolio-card-actions">
-                        <a href={`/investir?ficha=${encodeURIComponent(listing.id)}`} onClick={(event) => openListing(event, listing.id)}>
+            <div className="invest-redesign-sector-grid portfolio-grid">
+              {visibleSectors.map((sector) => {
+                const Icon = sectorIcons[sector.id];
+                return (
+                  <article className="invest-redesign-sector-card portfolio-card flex flex-col" key={sector.id}>
+                    <div className="invest-redesign-sector-image">
+                      {sector.image ? (
+                        <Image src={sector.image} alt="" fill priority={sector.number === "01"} sizes="(max-width: 700px) 100vw, 33vw" className="object-contain" quality={90} />
+                      ) : (
+                        <span className="invest-redesign-sector-placeholder"><Icon size={42} aria-hidden="true" /></span>
+                      )}
+                    </div>
+                    <div className="invest-redesign-sector-copy flex-1">
+                      <span className="invest-redesign-icon"><Icon size={20} aria-hidden="true" /></span>
+                      <span className="invest-redesign-sector-number">{sector.number}</span>
+                      <h3 className="portfolio-card-title">{sector.title[language]}</h3>
+                      <p className="portfolio-card-description">{sector.summary[language]}</p>
+                      <div className="invest-redesign-listing-actions portfolio-card-actions mt-auto w-full">
+                        <a
+                          href={`/investir?area=${encodeURIComponent(sector.id)}#ficha-detalhe`}
+                          onClick={(event) => openArea(event, sector.id)}
+                        >
                           {text.details}<ArrowRight size={15} aria-hidden="true" />
                         </a>
                         <InvestDeskRequestDialog
                           className="invest-redesign-listing-request"
-                          initialSector={getRequestSector(listing.sectorId)}
+                          initialNature="interest"
+                          initialSector={getRequestSector(sector.id)}
                         >
                           {text.contact}
                         </InvestDeskRequestDialog>
                       </div>
-                    </article>
-                  );
-                })}
-              </div>
-            ) : (
-              <p className="invest-redesign-empty">{text.noOpportunities}</p>
-            )}
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
           </div>
         </section>
 
-        {selectedListing && (
+        {selectedArea && (
           <section className="invest-redesign-detail-section" id="ficha-detalhe" aria-labelledby="investment-detail-title">
             <div className="invest-redesign-container">
               <article className="invest-redesign-detail">
                 <div>
                   <p className="invest-redesign-eyebrow">
-                    {text.detailTitle} · {investmentPageSectors.find((sector) => sector.id === selectedListing.sectorId)?.title[language]}
+                    {text.detailTitle} · {selectedArea.title[language]}
                   </p>
-                  <h2 id="investment-detail-title">{selectedListing.title[language]}</h2>
-                  <p>{selectedListing.summary[language]}</p>
+                  <h2 id="investment-detail-title">
+                    {selectedListing?.title[language] ?? selectedArea.title[language]}
+                  </h2>
+                  <p>{selectedListing?.summary[language] ?? selectedArea.summary[language]}</p>
                 </div>
-                <button type="button" className="invest-redesign-button invest-redesign-button-outline" onClick={closeListing}>{text.closeDetails}</button>
+                <button
+                  type="button"
+                  className="invest-redesign-button invest-redesign-button-outline"
+                  onClick={closeAreaDetails}
+                >
+                  {text.closeDetails}
+                </button>
               </article>
             </div>
           </section>
         )}
 
-        <section className="invest-redesign-form-section" id="invest-desk">
-          <div className="invest-redesign-container invest-redesign-form-grid">
-            <div>
-              <SectionHeader
-                eyebrow={text.desk}
-                title={text.formTitle}
-                description={text.formIntro}
-              />
-            </div>
-            <div className="invest-redesign-form-entry-actions">
-              <InvestDeskRequestDialog
-                className="invest-redesign-button invest-redesign-button-gold"
-                initialNature="interest"
-              >
-                {text.interest}<ArrowRight size={15} aria-hidden="true" />
-              </InvestDeskRequestDialog>
-              <InvestDeskRequestDialog
-                className="invest-redesign-button invest-redesign-button-outline"
-                initialNature="meeting"
-              >
-                {text.meeting}
-              </InvestDeskRequestDialog>
-            </div>
-          </div>
-        </section>
       </div>
     </SiteShell>
   );
